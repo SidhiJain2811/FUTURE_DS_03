@@ -138,12 +138,12 @@ def _render_kpi_card(label: str, value: str, note: str = "", accent: str = "blue
 def _style_plotly(fig: go.Figure, height: int = 340) -> go.Figure:
     fig.update_layout(
         height=height,
-        margin=dict(l=16, r=18, t=38, b=18),
+        margin=dict(l=16, r=28, t=58, b=22),
         paper_bgcolor="#FFFFFF",
         plot_bgcolor="#FFFFFF",
         font=dict(family="Inter, Segoe UI, sans-serif", size=12, color="#1E293B"),
-        title=dict(font=dict(size=14, color="#0F1C2E"), x=0.01, xanchor="left"),
-        legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1.0, font=dict(size=11)),
+        title=dict(font=dict(size=14, color="#0F1C2E"), x=0.01, xanchor="left", y=0.96, yanchor="top"),
+        legend=dict(orientation="h", yanchor="bottom", y=1.01, xanchor="left", x=0.0, font=dict(size=11)),
         xaxis=dict(gridcolor=PALETTE["grid"], linecolor="#CBD5E1", zeroline=False),
         yaxis=dict(gridcolor=PALETTE["grid"], linecolor="#CBD5E1", zeroline=False),
     )
@@ -620,14 +620,16 @@ def _page_overview(
                 go.Funnel(
                     y=funnel.stage_table["Stage"],
                     x=funnel.stage_table["Count"],
-                    textposition="inside",
+                    textposition="auto",
                     textinfo="value+percent initial",
+                    constraintext="outside",
                     marker=dict(color=["#1D4ED8", "#2563EB", "#4361EE", "#5B4AE3", "#6D28D9", "#4C1D95"][: len(funnel.stage_table)]),
                     hovertemplate="<b>%{y}</b><br>Count: %{x:,.0f}<br>% of first stage: %{percentInitial:.2%}<extra></extra>",
                 )
             )
             fig.update_layout(title="Funnel Stage Progression")
             _style_plotly(fig, height=345)
+            fig.update_layout(margin=dict(l=16, r=52, t=54, b=20))
             st.plotly_chart(fig, width="stretch")
         else:
             st.info("Funnel visualization requires at least two mapped stages with valid data.")
@@ -652,7 +654,13 @@ def _page_overview(
                 )
                 fig_ch.update_traces(textposition="outside", cliponaxis=False)
                 _style_plotly(fig_ch, height=345)
-                fig_ch.update_layout(xaxis_title=metric_col.title(), yaxis_title="")
+                max_ch = float(ct[metric_col].max()) if ct[metric_col].notna().any() else 1.0
+                fig_ch.update_layout(
+                    xaxis_title=metric_col.title(),
+                    yaxis_title="",
+                    xaxis=dict(range=[0, max_ch * 1.24]),
+                    coloraxis_colorbar=dict(title="L2C %", thickness=12, len=0.72),
+                )
                 st.plotly_chart(fig_ch, width="stretch")
         else:
             st.info("Map a Marketing Channel column to compare channel contribution.")
@@ -737,13 +745,15 @@ def _page_funnel(funnel: FunnelSummary, meta: dict, filtered_rows: int) -> None:
             go.Funnel(
                 y=funnel.stage_table["Stage"],
                 x=funnel.stage_table["Count"],
-                textposition="inside",
+                textposition="auto",
                 textinfo="value+percent previous+percent initial",
+                constraintext="outside",
                 marker=dict(color=["#1D4ED8", "#2563EB", "#4361EE", "#5B4AE3", "#6D28D9", "#4C1D95"][: len(funnel.stage_table)]),
             )
         )
         fig.update_layout(title="Interactive Conversion Funnel")
         _style_plotly(fig, height=390)
+        fig.update_layout(margin=dict(l=16, r=58, t=54, b=22))
         st.plotly_chart(fig, width="stretch")
 
     with right:
@@ -920,7 +930,12 @@ def _page_channels(
                 )
                 fig_cr.update_traces(textposition="outside", cliponaxis=False)
                 _style_plotly(fig_cr, height=340)
-                fig_cr.update_layout(yaxis_title="")
+                max_cr = float(cr_df["Lead-to-Customer (%)"].max()) if not cr_df.empty else 10.0
+                fig_cr.update_layout(
+                    yaxis_title="",
+                    xaxis=dict(range=[0, max_cr * 1.25]),
+                    margin=dict(l=16, r=42, t=58, b=22),
+                )
                 st.plotly_chart(fig_cr, width="stretch")
             else:
                 st.info("Lead-to-Customer conversion requires both Leads and Customers columns.")
@@ -956,7 +971,7 @@ def _page_channels(
                     fig_fin = go.Figure()
                     fig_fin.add_trace(go.Bar(x=comp["Channel"], y=comp["marketing_cost"], name="Marketing Cost", marker_color="#94A3B8"))
                     fig_fin.add_trace(go.Bar(x=comp["Channel"], y=comp["revenue"], name="Revenue", marker_color=PALETTE["purple"]))
-                    fig_fin.update_layout(title="Marketing Spend vs. Attributed Revenue", barmode="group", yaxis_title="USD")
+                    fig_fin.update_layout(title="Spend vs. Attributed Revenue", barmode="group", yaxis_title="USD")
                     _style_plotly(fig_fin, height=330)
                     st.plotly_chart(fig_fin, width="stretch")
                 elif channel_result.revenue_available:

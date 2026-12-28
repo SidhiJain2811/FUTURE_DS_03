@@ -1,0 +1,2201 @@
+date,channel,campaign,visitors,leads,mqls,sqls,opportunities,customers,marketing_cost,revenue
+2025-01-01,Organic Search,Product Comparison Pages,264,12,3,1,1,1,38.71,4932.71
+2025-01-01,Paid Search,Brand Search,234,6,3,2,0,0,291.27,0.0
+2025-01-01,Social Media,Paid Social Awareness,270,6,2,0,0,0,189.8,0.0
+2025-01-01,Email Marketing,Monthly Newsletter,122,7,3,1,1,1,26.32,4553.08
+2025-01-01,Referral,Customer Referrals,62,0,0,0,0,0,30.26,0.0
+2025-01-01,Direct Traffic,Brand Direct,110,3,3,2,1,0,0.0,0.0
+2025-01-02,Organic Search,SEO Core Blog,291,5,4,1,1,0,42.86,0.0
+2025-01-02,Paid Search,Non-Brand Solutions,208,9,3,0,0,0,544.16,0.0
+2025-01-02,Social Media,LinkedIn Lead Gen,327,9,2,0,0,0,245.77,0.0
+2025-01-02,Email Marketing,Lifecycle Nurture,103,11,7,2,1,0,20.51,0.0
+2025-01-02,Referral,Partner Program,80,3,3,2,2,1,37.76,4330.03
+2025-01-02,Direct Traffic,Brand Direct,102,2,0,0,0,0,0.0,0.0
+2025-01-03,Organic Search,Product Comparison Pages,255,11,6,1,0,0,32.18,0.0
+2025-01-03,Paid Search,Brand Search,236,12,4,2,2,2,248.73,7031.73
+2025-01-03,Social Media,Paid Social Awareness,295,14,2,0,0,0,188.98,0.0
+2025-01-03,Email Marketing,Monthly Newsletter,125,12,4,2,0,0,25.38,0.0
+2025-01-03,Referral,Customer Referrals,40,5,2,2,1,0,16.28,0.0
+2025-01-03,Direct Traffic,Brand Direct,113,3,2,2,0,0,0.0,0.0
+2025-01-04,Organic Search,SEO Core Blog,169,12,9,6,3,1,25.09,3407.77
+2025-01-04,Paid Search,Non-Brand Solutions,119,7,1,1,1,1,278.28,4043.25
+2025-01-04,Social Media,LinkedIn Lead Gen,213,7,2,1,1,0,168.03,0.0
+2025-01-04,Email Marketing,Lifecycle Nurture,76,6,4,3,2,1,15.79,3498.8
+2025-01-04,Referral,Partner Program,47,0,0,0,0,0,21.88,0.0
+2025-01-04,Direct Traffic,Brand Direct,56,0,0,0,0,0,0.0,0.0
+2025-01-05,Organic Search,Product Comparison Pages,180,4,4,3,1,0,24.26,0.0
+2025-01-05,Paid Search,Brand Search,149,3,1,1,1,0,155.32,0.0
+2025-01-05,Social Media,Paid Social Awareness,196,5,3,2,1,0,143.85,0.0
+2025-01-05,Email Marketing,Monthly Newsletter,78,4,3,2,2,0,16.56,0.0
+2025-01-05,Referral,Customer Referrals,34,4,3,2,1,0,15.98,0.0
+2025-01-05,Direct Traffic,Brand Direct,61,2,2,2,2,0,0.0,0.0
+2025-01-06,Organic Search,SEO Core Blog,294,17,8,4,2,1,41.81,4246.82
+2025-01-06,Paid Search,Non-Brand Solutions,220,15,4,2,1,0,600.22,0.0
+2025-01-06,Social Media,LinkedIn Lead Gen,345,11,1,0,0,0,243.35,0.0
+2025-01-06,Email Marketing,Lifecycle Nurture,115,11,7,4,4,2,23.07,9602.59
+2025-01-06,Referral,Partner Program,76,4,1,1,0,0,32.62,0.0
+2025-01-06,Direct Traffic,Brand Direct,117,5,4,4,3,0,0.0,0.0
+2025-01-07,Organic Search,Product Comparison Pages,277,2,1,1,1,1,41.91,4907.99
+2025-01-07,Paid Search,Brand Search,255,7,4,3,1,0,312.19,0.0
+2025-01-07,Social Media,Paid Social Awareness,251,12,2,0,0,0,205.08,0.0
+2025-01-07,Email Marketing,Monthly Newsletter,123,9,3,2,1,0,27.39,0.0
+2025-01-07,Referral,Customer Referrals,56,1,1,1,1,0,26.03,0.0
+2025-01-07,Direct Traffic,Brand Direct,100,3,2,1,0,0,0.0,0.0
+2025-01-08,Organic Search,SEO Core Blog,280,10,6,3,1,0,42.65,0.0
+2025-01-08,Paid Search,Non-Brand Solutions,199,5,3,1,1,0,430.91,0.0
+2025-01-08,Social Media,LinkedIn Lead Gen,350,10,1,1,0,0,242.13,0.0
+2025-01-08,Email Marketing,Lifecycle Nurture,114,8,6,5,2,1,27.54,5335.05
+2025-01-08,Referral,Partner Program,57,1,1,1,0,0,22.87,0.0
+2025-01-08,Direct Traffic,Brand Direct,97,3,3,1,0,0,0.0,0.0
+2025-01-09,Organic Search,Product Comparison Pages,260,7,5,3,1,1,37.59,3529.03
+2025-01-09,Paid Search,Brand Search,231,6,4,1,1,1,264.73,4750.38
+2025-01-09,Social Media,Paid Social Awareness,293,12,6,2,2,1,228.54,2510.33
+2025-01-09,Email Marketing,Monthly Newsletter,108,7,2,2,1,0,21.16,0.0
+2025-01-09,Referral,Customer Referrals,65,4,3,3,1,1,26.02,3767.24
+2025-01-09,Direct Traffic,Brand Direct,82,3,1,0,0,0,0.0,0.0
+2025-01-10,Organic Search,SEO Core Blog,251,13,6,6,2,0,38.71,0.0
+2025-01-10,Paid Search,Non-Brand Solutions,201,9,3,2,1,1,561.23,4737.57
+2025-01-10,Social Media,LinkedIn Lead Gen,326,24,6,4,1,0,218.88,0.0
+2025-01-10,Email Marketing,Lifecycle Nurture,112,12,8,3,2,1,26.44,4949.39
+2025-01-10,Referral,Partner Program,71,3,1,1,0,0,31.76,0.0
+2025-01-10,Direct Traffic,Brand Direct,111,5,3,2,1,0,0.0,0.0
+2025-01-11,Organic Search,Product Comparison Pages,191,4,2,2,2,0,28.39,0.0
+2025-01-11,Paid Search,Brand Search,138,5,1,1,1,0,171.86,0.0
+2025-01-11,Social Media,Paid Social Awareness,197,5,2,0,0,0,159.13,0.0
+2025-01-11,Email Marketing,Monthly Newsletter,58,2,2,2,2,1,12.03,5231.41
+2025-01-11,Referral,Customer Referrals,38,3,3,1,0,0,17.07,0.0
+2025-01-11,Direct Traffic,Brand Direct,63,3,2,1,1,0,0.0,0.0
+2025-01-12,Organic Search,SEO Core Blog,168,8,3,3,1,0,26.76,0.0
+2025-01-12,Paid Search,Non-Brand Solutions,146,5,2,1,1,0,396.05,0.0
+2025-01-12,Social Media,LinkedIn Lead Gen,198,7,2,1,1,0,154.96,0.0
+2025-01-12,Email Marketing,Lifecycle Nurture,69,7,4,0,0,0,14.06,0.0
+2025-01-12,Referral,Partner Program,36,1,0,0,0,0,17.96,0.0
+2025-01-12,Direct Traffic,Brand Direct,63,3,2,2,1,0,0.0,0.0
+2025-01-13,Organic Search,Product Comparison Pages,265,10,4,3,2,1,41.67,3881.66
+2025-01-13,Paid Search,Brand Search,223,6,3,3,3,2,244.22,8791.09
+2025-01-13,Social Media,Paid Social Awareness,290,5,3,1,0,0,199.75,0.0
+2025-01-13,Email Marketing,Monthly Newsletter,104,7,3,2,2,1,23.61,3796.38
+2025-01-13,Referral,Customer Referrals,54,4,4,4,4,3,22.52,15880.88
+2025-01-13,Direct Traffic,,112,3,2,2,0,0,0.0,0.0
+2025-01-14,Organic Search,SEO Core Blog,305,11,7,5,4,1,43.73,3451.94
+2025-01-14,Paid Search,Non-Brand Solutions,197,12,6,3,2,1,517.8,3221.23
+2025-01-14,Social Media,LinkedIn Lead Gen,311,6,2,1,0,0,250.83,0.0
+2025-01-14,Email Marketing,Lifecycle Nurture,106,13,10,8,4,3,22.46,12955.53
+2025-01-14,Referral,Partner Program,70,4,2,2,1,1,32.07,4789.63
+2025-01-14,Direct Traffic,Brand Direct,100,4,2,1,1,0,0.0,0.0
+2025-01-15,Organic Search,Product Comparison Pages,249,4,2,2,2,1,32.91,3536.32
+2025-01-15,Paid Search,Brand Search,219,7,5,2,0,0,261.58,0.0
+2025-01-15,Social Media,Paid Social Awareness,276,17,5,1,0,0,197.81,0.0
+2025-01-15,Email Marketing,Monthly Newsletter,146,10,6,4,2,2,34.49,8733.91
+2025-01-15,Referral,Customer Referrals,58,4,3,2,1,0,23.02,0.0
+2025-01-15,Direct Traffic,Brand Direct,101,2,2,0,0,0,0.0,0.0
+2025-01-16,Organic Search,SEO Core Blog,274,10,3,3,3,1,34.87,3196.64
+2025-01-16,Paid Search,Non-Brand Solutions,193,9,5,0,0,0,479.6,0.0
+2025-01-16,Social Media,LinkedIn Lead Gen,304,12,2,1,1,1,216.33,3562.12
+2025-01-16,Email Marketing,Lifecycle Nurture,116,11,4,3,3,0,25.35,0.0
+2025-01-16,Referral,Partner Program,75,7,6,3,1,0,36.17,0.0
+2025-01-16,Direct Traffic,Brand Direct,98,4,2,2,2,0,0.0,0.0
+2025-01-17,Organic Search,Product Comparison Pages,236,16,7,4,1,0,30.97,0.0
+2025-01-17,Paid Search,Brand Search,246,12,7,6,3,0,279.75,0.0
+2025-01-17,Social Media,Paid Social Awareness,303,11,2,1,0,0,192.04,0.0
+2025-01-17,Email Marketing,Monthly Newsletter,115,6,4,1,1,0,26.73,0.0
+2025-01-17,Referral,Customer Referrals,52,2,2,2,2,0,24.31,0.0
+2025-01-17,Direct Traffic,Brand Direct,96,1,0,0,0,0,0.0,0.0
+2025-01-18,Organic Search,SEO Core Blog,188,9,5,5,4,2,28.68,7312.99
+2025-01-18,Paid Search,Non-Brand Solutions,131,6,3,1,1,0,312.37,0.0
+2025-01-18,Social Media,LinkedIn Lead Gen,206,13,3,1,0,0,155.93,0.0
+2025-01-18,Email Marketing,Lifecycle Nurture,70,4,3,2,1,0,16.86,0.0
+2025-01-18,Referral,Partner Program,54,1,1,1,1,1,21.55,6214.58
+2025-01-18,Direct Traffic,Brand Direct,77,0,0,0,0,0,0.0,0.0
+2025-01-19,Organic Search,Product Comparison Pages,171,6,4,1,1,1,26.39,3447.65
+2025-01-19,Paid Search,Brand Search,154,3,1,1,1,0,161.3,0.0
+2025-01-19,Social Media,Paid Social Awareness,195,6,0,0,0,0,142.55,0.0
+2025-01-19,Email Marketing,Monthly Newsletter,78,6,3,2,2,0,16.64,0.0
+2025-01-19,Referral,Customer Referrals,28,3,3,1,1,0,12.84,0.0
+2025-01-19,Direct Traffic,Brand Direct,62,4,3,2,1,0,0.0,0.0
+2025-01-20,Organic Search,SEO Core Blog,287,15,10,3,1,1,45.55,4463.16
+2025-01-20,Paid Search,Non-Brand Solutions,239,12,8,4,2,0,574.89,0.0
+2025-01-20,Social Media,LinkedIn Lead Gen,304,12,4,0,0,0,204.33,0.0
+2025-01-20,Email Marketing,Lifecycle Nurture,109,6,5,4,1,1,22.36,4106.81
+2025-01-20,Referral,Partner Program,71,4,3,1,0,0,,0.0
+2025-01-20,Direct Traffic,Brand Direct,95,4,3,3,3,1,0.0,4254.02
+2025-01-21,Organic Search,Product Comparison Pages,254,10,6,3,1,1,35.63,4000.73
+2025-01-21,Paid Search,Brand Search,239,13,6,4,3,1,310.51,3916.99
+2025-01-21,Social Media,Paid Social Awareness,287,13,2,0,0,0,192.51,0.0
+2025-01-21,Email Marketing,Monthly Newsletter,129,8,2,2,1,1,30.2,3833.36
+2025-01-21,Referral,Customer Referrals,56,2,2,1,1,1,27.52,4195.74
+2025-01-21,Direct Traffic,Brand Direct,117,2,1,0,0,0,0.0,0.0
+2025-01-22,Organic Search,SEO Core Blog,283,9,5,2,1,1,45.15,2412.71
+2025-01-22,Paid Search,Non-Brand Solutions,222,3,1,1,0,0,494.0,0.0
+2025-01-22,Social Media,LinkedIn Lead Gen,318,24,9,2,1,0,234.64,0.0
+2025-01-22,Email Marketing,Lifecycle Nurture,102,3,2,1,1,0,25.08,0.0
+2025-01-22,Referral,Partner Program,57,2,0,0,0,0,24.34,0.0
+2025-01-22,Direct Traffic,Brand Direct,104,4,3,2,1,0,0.0,0.0
+2025-01-23,Organic Search,Product Comparison Pages,240,6,2,2,1,1,35.18,3725.77
+2025-01-23,Paid Search,Brand Search,236,11,3,1,1,1,302.88,4292.96
+2025-01-23,Social Media,Paid Social Awareness,279,7,1,1,0,0,185.23,0.0
+2025-01-23,Email Marketing,Monthly Newsletter,130,12,6,5,4,2,26.12,9757.31
+2025-01-23,Referral,Customer Referrals,64,4,2,2,2,1,29.71,5048.14
+2025-01-23,Direct Traffic,Brand Direct,98,3,2,1,0,0,0.0,0.0
+2025-01-24,Organic Search,SEO Core Blog,285,18,10,7,5,3,38.24,12044.94
+2025-01-24,Paid Search,Non-Brand Solutions,216,6,3,0,0,0,513.62,0.0
+2025-01-24,Social Media,LinkedIn Lead Gen,357,20,5,3,3,0,278.27,0.0
+2025-01-24,Email Marketing,Lifecycle Nurture,101,10,6,4,3,0,24.68,0.0
+2025-01-24,Referral,Partner Program,76,3,1,1,1,0,30.73,0.0
+2025-01-24,Direct Traffic,Brand Direct,93,4,1,1,1,0,0.0,0.0
+2025-01-25,Organic Search,Product Comparison Pages,146,3,1,0,0,0,22.54,0.0
+2025-01-25,Paid Search,Brand Search,130,4,3,2,1,0,155.8,0.0
+2025-01-25,Social Media,Paid Social Awareness,166,8,1,0,0,0,112.09,0.0
+2025-01-25,Email Marketing,Monthly Newsletter,77,7,3,2,0,0,17.07,0.0
+2025-01-25,Referral,Customer Referrals,38,0,0,0,0,0,17.34,0.0
+2025-01-25,Direct Traffic,Brand Direct,67,2,1,1,1,1,0.0,2896.09
+2025-01-26,Organic Search,SEO Core Blog,169,7,3,0,0,0,23.9,0.0
+2025-01-26,Paid Search,Non-Brand Solutions,141,5,1,1,0,0,351.31,0.0
+2025-01-26,Social Media,LinkedIn Lead Gen,217,7,3,1,0,0,174.3,0.0
+2025-01-26,Email Marketing,Lifecycle Nurture,77,5,3,2,2,0,15.74,0.0
+2025-01-26,Referral,Partner Program,51,4,4,3,3,0,23.67,0.0
+2025-01-26,Direct Traffic,Brand Direct,57,1,1,1,0,0,0.0,0.0
+2025-01-27,Organic Search,Product Comparison Pages,257,10,6,4,2,0,32.09,0.0
+2025-01-27,Paid Search,Brand Search,234,8,4,1,1,0,253.99,0.0
+2025-01-27,Social Media,Paid Social Awareness,249,9,3,0,0,0,201.1,0.0
+2025-01-27,Email Marketing,Monthly Newsletter,151,17,8,7,5,2,34.17,7551.57
+2025-01-27,Referral,Customer Referrals,45,3,3,2,2,1,22.78,6299.48
+2025-01-27,Direct Traffic,Brand Direct,97,5,3,2,0,0,0.0,0.0
+2025-01-28,Organic Search,SEO Core Blog,273,9,5,4,1,1,38.07,3418.25
+2025-01-28,Paid Search,Non-Brand Solutions,216,10,2,2,2,0,537.5,0.0
+2025-01-28,Social Media,LinkedIn Lead Gen,323,12,1,0,0,0,232.26,0.0
+2025-01-28,Email Marketing,Lifecycle Nurture,106,7,7,5,5,4,20.66,18824.22
+2025-01-28,Referral,Partner Program,71,2,1,1,1,1,30.81,4125.14
+2025-01-28,Direct Traffic,Brand Direct,93,2,2,0,0,0,0.0,0.0
+2025-01-29,Organic Search,Product Comparison Pages,255,8,5,2,1,0,34.21,0.0
+2025-01-29,Paid Search,Brand Search,226,10,4,2,1,0,243.16,0.0
+2025-01-29,Social Media,Paid Social Awareness,318,11,1,0,0,0,249.52,0.0
+2025-01-29,Email Marketing,Monthly Newsletter,148,12,9,5,4,0,36.51,0.0
+2025-01-29,Referral,Customer Referrals,54,2,2,2,2,0,21.95,0.0
+2025-01-29,Direct Traffic,Brand Direct,126,3,1,0,0,0,0.0,0.0
+2025-01-30,Organic Search,SEO Core Blog,290,10,8,4,2,1,44.16,5110.57
+2025-01-30,Paid Search,Non-Brand Solutions,228,9,3,1,0,0,530.83,0.0
+2025-01-30,Social Media,LinkedIn Lead Gen,362,13,2,0,0,0,253.21,0.0
+2025-01-30,Email Marketing,Lifecycle Nurture,111,6,3,1,1,1,25.2,4333.52
+2025-01-30,Referral,Partner Program,83,6,3,3,3,0,41.97,0.0
+2025-01-30,Direct Traffic,Brand Direct,122,4,2,2,1,0,0.0,0.0
+2025-01-31,Organic Search,Product Comparison Pages,284,14,10,6,5,1,42.28,4530.02
+2025-01-31,Paid Search,Brand Search,234,14,9,3,2,0,262.62,0.0
+2025-01-31,Social Media,Paid Social Awareness,279,8,2,1,0,0,207.46,0.0
+2025-01-31,Email Marketing,Monthly Newsletter,144,8,2,2,2,1,33.84,3360.11
+2025-01-31,Referral,Customer Referrals,62,6,6,5,4,1,27.01,6545.41
+2025-01-31,Direct Traffic,Brand Direct,97,5,2,1,1,0,0.0,0.0
+2025-02-01,Organic Search,SEO Core Blog,195,7,3,2,2,0,28.27,0.0
+2025-02-01,Paid Search,Non-Brand Solutions,112,4,1,1,1,0,247.2,0.0
+2025-02-01,Social Media,LinkedIn Lead Gen,198,8,1,0,0,0,141.33,0.0
+2025-02-01,Email Marketing,Lifecycle Nurture,74,5,4,2,1,1,17.86,4044.82
+2025-02-01,Referral,Partner Program,51,3,2,0,0,0,21.09,0.0
+2025-02-01,Direct Traffic,Brand Direct,76,4,2,1,1,0,0.0,0.0
+2025-02-02,Organic Search,Product Comparison Pages,154,3,2,1,1,0,19.24,0.0
+2025-02-02,Paid Search,Brand Search,130,5,2,2,2,1,162.36,4570.2
+2025-02-02,Social Media,Paid Social Awareness,204,8,1,1,1,0,133.35,0.0
+2025-02-02,Email Marketing,Monthly Newsletter,72,7,5,5,3,1,16.54,4339.31
+2025-02-02,Referral,Customer Referrals,44,2,0,0,0,0,20.45,0.0
+2025-02-02,Direct Traffic,Brand Direct,71,8,3,2,2,1,0.0,4482.66
+2025-02-03,Organic Search,SEO Core Blog,302,14,8,6,3,1,38.2,5224.19
+2025-02-03,Paid Search,Non-Brand Solutions,198,10,4,3,2,0,444.92,0.0
+2025-02-03,Social Media,LinkedIn Lead Gen,318,14,1,1,1,0,237.72,0.0
+2025-02-03,Email Marketing,Lifecycle Nurture,136,12,8,6,4,2,33.72,8998.81
+2025-02-03,Referral,Partner Program,85,5,5,4,4,2,35.8,11149.7
+2025-02-03,Direct Traffic,Brand Direct,103,2,0,0,0,0,0.0,0.0
+2025-02-04,Organic Search,Product Comparison Pages,274,11,10,6,4,1,38.82,4751.17
+2025-02-04,Paid Search,Brand Search,235,9,3,1,1,1,257.86,5585.5
+2025-02-04,Social Media,Paid Social Awareness,291,13,3,1,0,0,220.06,0.0
+2025-02-04,Email Marketing,Monthly Newsletter,128,10,6,5,5,1,26.21,4350.99
+2025-02-04,Referral,Customer Referrals,58,3,1,1,1,0,25.73,0.0
+2025-02-04,Direct Traffic,Brand Direct,104,4,1,1,1,1,0.0,2744.73
+2025-02-05,Organic Search,SEO Core Blog,309,8,4,1,1,0,42.82,0.0
+2025-02-05,Paid Search,Non-Brand Solutions,213,7,3,1,1,0,570.88,0.0
+2025-02-05,Social Media,LinkedIn Lead Gen,319,14,3,2,1,1,227.21,3492.15
+2025-02-05,Email Marketing,Lifecycle Nurture,118,8,7,3,2,1,28.28,4262.45
+2025-02-05,Referral,Partner Program,53,4,3,2,2,1,23.1,4619.37
+2025-02-05,Direct Traffic,Brand Direct,120,3,2,2,0,0,0.0,0.0
+2025-02-06,Organic Search,Product Comparison Pages,251,14,6,3,2,0,38.34,0.0
+2025-02-06,Paid Search,Brand Search,252,10,5,3,2,0,292.94,0.0
+2025-02-06,Social Media,Paid Social Awareness,296,11,1,1,0,0,237.02,0.0
+2025-02-06,Email Marketing,Monthly Newsletter,128,8,5,3,1,1,27.42,3916.92
+2025-02-06,Referral,Customer Referrals,52,0,0,0,0,0,21.96,0.0
+2025-02-06,Direct Traffic,Brand Direct,114,5,2,1,0,0,0.0,0.0
+2025-02-07,Organic Search,SEO Core Blog,325,7,5,2,2,2,40.62,7610.27
+2025-02-07,Paid Search,Non-Brand Solutions,217,6,1,0,0,0,497.8,0.0
+2025-02-07,Social Media,LinkedIn Lead Gen,348,19,6,2,0,0,258.26,0.0
+2025-02-07,Email Marketing,Lifecycle Nurture,114,10,7,3,2,1,23.27,4071.09
+2025-02-07,Referral,Partner Program,73,4,2,0,0,0,31.37,0.0
+2025-02-07,Direct Traffic,Brand Direct,113,8,5,2,2,1,0.0,4729.02
+2025-02-08,Organic Search,Product Comparison Pages,169,5,5,3,2,1,22.25,4450.1
+2025-02-08,Paid Search,Brand Search,163,6,2,0,0,0,197.16,0.0
+2025-02-08,Social Media,Paid Social Awareness,182,6,1,0,0,0,119.54,0.0
+2025-02-08,Email Marketing,Monthly Newsletter,77,2,1,1,1,0,17.24,0.0
+2025-02-08,Referral,Customer Referrals,28,2,2,2,2,1,13.09,7319.84
+2025-02-08,Direct Traffic,Brand Direct,60,1,1,1,0,0,0.0,0.0
+2025-02-09,Organic Search,SEO Core Blog,189,6,4,3,3,3,23.34,11882.9
+2025-02-09,Paid Search,Non-Brand Solutions,136,5,3,1,0,0,334.09,0.0
+2025-02-09,Social Media,LinkedIn Lead Gen,205,2,0,0,0,0,161.16,0.0
+2025-02-09,Email Marketing,Lifecycle Nurture,60,3,1,1,1,0,12.77,0.0
+2025-02-09,Referral,Partner Program,35,4,1,1,1,0,16.21,0.0
+2025-02-09,Direct Traffic,Brand Direct,59,0,0,0,0,0,0.0,0.0
+2025-02-10,Organic Search,Product Comparison Pages,287,13,7,4,4,0,37.88,0.0
+2025-02-10,Paid Search,Brand Search,212,9,6,3,2,0,276.62,0.0
+2025-02-10,Social Media,Paid Social Awareness,268,8,0,0,0,0,208.66,0.0
+2025-02-10,Email Marketing,Monthly Newsletter,130,10,4,2,1,0,27.59,0.0
+2025-02-10,Referral,Customer Referrals,53,3,3,2,1,1,21.39,5224.08
+2025-02-10,Direct Traffic,Brand Direct,114,1,1,0,0,0,0.0,0.0
+2025-02-11,Organic Search,SEO Core Blog,293,12,5,1,0,0,44.45,0.0
+2025-02-11,Paid Search,Non-Brand Solutions,216,7,2,1,0,0,517.14,0.0
+2025-02-11,Social Media,LinkedIn Lead Gen,335,14,0,0,0,0,272.71,0.0
+2025-02-11,Email Marketing,Lifecycle Nurture,121,13,7,5,4,2,28.69,9094.37
+2025-02-11,Referral,Partner Program,68,7,4,3,3,1,28.28,5825.37
+2025-02-11,Direct Traffic,Brand Direct,116,3,2,2,1,0,0.0,0.0
+2025-02-12,Organic Search,Product Comparison Pages,264,8,6,4,3,1,33.76,3906.74
+2025-02-12,Paid Search,Brand Search,276,9,4,1,1,0,293.59,0.0
+2025-02-12,Social Media,Paid Social Awareness,313,15,2,1,0,0,209.22,0.0
+2025-02-12,Email Marketing,Monthly Newsletter,121,11,3,3,2,0,24.73,0.0
+2025-02-12,Referral,Customer Referrals,46,4,1,1,1,0,23.26,0.0
+2025-02-12,Direct Traffic,Brand Direct,100,1,1,1,1,0,0.0,0.0
+2025-02-13,Organic Search,SEO Core Blog,307,11,7,4,1,1,42.48,4233.69
+2025-02-13,Paid Search,Non-Brand Solutions,183,6,4,1,1,0,433.09,0.0
+2025-02-13,Social Media,LinkedIn Lead Gen,326,15,5,1,0,0,233.37,0.0
+2025-02-13,Email Marketing,Lifecycle Nurture,95,3,0,0,0,0,19.94,0.0
+2025-02-13,Referral,Partner Program,65,5,4,2,1,0,33.13,0.0
+2025-02-13,Direct Traffic,Brand Direct,109,1,1,0,0,0,0.0,0.0
+2025-02-14,Organic Search,Product Comparison Pages,218,4,3,2,0,0,27.97,0.0
+2025-02-14,Paid Search,Brand Search,250,15,7,2,2,0,267.26,0.0
+2025-02-14,Social Media,Paid Social Awareness,302,7,1,0,0,0,219.14,0.0
+2025-02-14,Email Marketing,Monthly Newsletter,127,9,8,6,0,0,29.81,0.0
+2025-02-14,Referral,Customer Referrals,42,2,0,0,0,0,21.24,0.0
+2025-02-14,Direct Traffic,Brand Direct,109,1,1,0,0,0,0.0,0.0
+2025-02-15,Organic Search,SEO Core Blog,195,10,4,3,3,0,26.63,0.0
+2025-02-15,Paid Search,Non-Brand Solutions,128,5,2,2,1,1,324.04,4339.01
+2025-02-15,Social Media,LinkedIn Lead Gen,209,3,1,0,0,0,151.23,0.0
+2025-02-15,Email Marketing,Lifecycle Nurture,74,4,2,1,1,0,18.11,0.0
+2025-02-15,Referral,Partner Program,36,0,0,0,0,0,18.11,0.0
+2025-02-15,Direct Traffic,Brand Direct,67,3,2,1,0,0,0.0,0.0
+2025-02-16,Organic Search,Product Comparison Pages,160,6,6,2,2,1,20.11,4791.57
+2025-02-16,paid search,Brand Search,154,10,3,0,0,0,186.19,0.0
+2025-02-16,Social Media,Paid Social Awareness,168,4,1,0,0,0,133.19,0.0
+2025-02-16,Email Marketing,Monthly Newsletter,91,6,3,1,0,0,20.55,0.0
+2025-02-16,Referral,Customer Referrals,33,1,1,1,1,1,14.37,5457.64
+2025-02-16,Direct Traffic,Brand Direct,75,3,3,3,1,0,0.0,0.0
+2025-02-17,Organic Search,SEO Core Blog,313,5,2,1,1,0,43.66,0.0
+2025-02-17,Paid Search,Non-Brand Solutions,215,9,6,3,1,0,559.41,0.0
+2025-02-17,Social Media,LinkedIn Lead Gen,354,12,3,2,0,0,278.39,0.0
+2025-02-17,Email Marketing,Lifecycle Nurture,118,11,6,3,2,1,27.44,4767.57
+2025-02-17,Referral,Partner Program,83,3,2,1,1,0,33.92,0.0
+2025-02-17,Direct Traffic,Brand Direct,96,1,0,0,0,0,0.0,0.0
+2025-02-18,Organic Search,Product Comparison Pages,241,7,5,1,0,0,31.67,0.0
+2025-02-18,Paid Search,Brand Search,236,20,10,5,3,2,273.99,7978.59
+2025-02-18,Social Media,Paid Social Awareness,296,16,7,4,3,1,195.33,2433.2
+2025-02-18,Email Marketing,Monthly Newsletter,126,11,5,2,2,2,30.16,10066.75
+2025-02-18,Referral,Customer Referrals,67,4,4,0,0,0,33.35,0.0
+2025-02-18,Direct Traffic,Brand Direct,106,3,3,1,1,0,0.0,0.0
+2025-02-19,Organic Search,SEO Core Blog,289,12,8,5,3,1,44.39,4315.08
+2025-02-19,Paid Search,Non-Brand Solutions,215,11,2,1,0,0,472.01,0.0
+2025-02-19,Social Media,LinkedIn Lead Gen,359,15,1,0,0,0,230.94,0.0
+2025-02-19,Email Marketing,Lifecycle Nurture,119,6,5,3,2,0,25.88,0.0
+2025-02-19,Referral,Partner Program,80,7,5,3,3,1,35.05,4329.9
+2025-02-19,Direct Traffic,Brand Direct,102,6,3,3,3,1,0.0,5007.46
+2025-02-20,Organic Search,Product Comparison Pages,234,10,8,7,4,1,29.23,3898.76
+2025-02-20,Paid Search,Brand Search,241,10,2,1,1,1,298.54,6217.69
+2025-02-20,Social Media,Paid Social Awareness,310,15,6,2,2,1,242.8,2359.67
+2025-02-20,Email Marketing,Monthly Newsletter,119,13,9,7,6,3,26.04,14383.22
+2025-02-20,Referral,Customer Referrals,60,3,3,3,2,1,26.17,5316.34
+2025-02-20,Direct Traffic,Brand Direct,103,1,1,0,0,0,0.0,0.0
+2025-02-21,Organic Search,SEO Core Blog,304,14,7,3,1,0,46.7,0.0
+2025-02-21,Paid Search,Non-Brand Solutions,241,16,6,3,2,0,605.92,0.0
+2025-02-21,Social Media,LinkedIn Lead Gen,349,14,0,0,0,0,234.63,0.0
+2025-02-21,Email Marketing,Lifecycle Nurture,105,4,2,1,1,0,22.92,0.0
+2025-02-21,Referral,Partner Program,66,5,3,2,1,0,28.67,0.0
+2025-02-21,Direct Traffic,Brand Direct,129,4,2,1,1,0,0.0,0.0
+2025-02-22,Organic Search,Product Comparison Pages,170,7,4,2,2,0,23.21,0.0
+2025-02-22,Paid Search,Brand Search,150,8,4,2,1,1,166.34,4967.92
+2025-02-22,Social Media,Paid Social Awareness,176,6,0,0,0,0,115.46,0.0
+2025-02-22,Email Marketing,Monthly Newsletter,86,3,1,1,0,0,19.19,0.0
+2025-02-22,Referral,Customer Referrals,38,2,2,2,1,0,18.02,0.0
+2025-02-22,Direct Traffic,Brand Direct,69,2,1,1,1,0,0.0,0.0
+2025-02-23,Organic Search,SEO Core Blog,176,10,5,2,0,0,25.09,0.0
+2025-02-23,Paid Search,Non-Brand Solutions,137,5,2,1,0,0,311.57,0.0
+2025-02-23,Social Media,LinkedIn Lead Gen,200,10,1,0,0,0,142.65,0.0
+2025-02-23,Email Marketing,Lifecycle Nurture,75,11,9,6,3,1,14.91,4681.22
+2025-02-23,Referral,Partner Program,42,1,1,1,1,1,17.06,4583.02
+2025-02-23,Direct Traffic,Brand Direct,70,0,0,0,0,0,0.0,0.0
+2025-02-24,Organic Search,Product Comparison Pages,246,19,12,7,7,2,33.35,7042.51
+2025-02-24,Paid Search,Brand Search,239,10,4,1,1,1,244.94,3718.7
+2025-02-24,Social Media,Paid Social Awareness,299,7,1,0,0,0,239.95,0.0
+2025-02-24,Email Marketing,Monthly Newsletter,133,13,9,5,3,2,28.63,8336.53
+2025-02-24,Referral,Customer Referrals,66,4,3,2,0,0,31.3,0.0
+2025-02-24,Direct Traffic,Brand Direct,110,6,5,2,1,0,0.0,0.0
+2025-02-25,Organic Search,SEO Core Blog,275,11,8,4,3,1,40.38,3310.96
+2025-02-25,Paid Search,Non-Brand Solutions,197,7,3,3,1,0,437.4,0.0
+2025-02-25,Social Media,LinkedIn Lead Gen,356,10,3,1,1,0,245.94,0.0
+2025-02-25,Email Marketing,Lifecycle Nurture,128,11,7,3,2,0,29.1,0.0
+2025-02-25,Referral,Partner Program,80,9,5,0,0,0,33.11,0.0
+2025-02-25,Direct Traffic,Brand Direct,109,6,3,2,2,1,0.0,3474.29
+2025-02-26,Organic Search,Product Comparison Pages,275,5,3,3,2,0,39.26,0.0
+2025-02-26,Paid Search,Brand Search,243,4,0,0,0,0,278.68,0.0
+2025-02-26,Social Media,Paid Social Awareness,281,14,4,0,0,0,199.3,0.0
+2025-02-26,Email Marketing,Monthly Newsletter,129,12,9,6,1,1,30.33,4386.17
+2025-02-26,Referral,Customer Referrals,65,6,5,3,1,1,27.87,5013.29
+2025-02-26,Direct Traffic,Brand Direct,94,1,1,1,0,0,0.0,0.0
+2025-02-27,Organic Search,SEO Core Blog,282,7,5,4,3,0,44.76,0.0
+2025-02-27,Paid Search,Non-Brand Solutions,222,7,2,1,0,0,514.8,0.0
+2025-02-27,Social Media,LinkedIn Lead Gen,409,20,3,2,1,1,295.61,3151.88
+2025-02-27,Email Marketing,Lifecycle Nurture,118,4,1,1,1,0,23.05,0.0
+2025-02-27,Referral,Partner Program,69,8,7,4,3,2,33.43,8855.46
+2025-02-27,Direct Traffic,Brand Direct,99,5,3,1,1,0,0.0,0.0
+2025-02-28,Organic Search,Product Comparison Pages,286,13,9,4,3,1,40.78,3674.09
+2025-02-28,Paid Search,Brand Search,245,11,2,1,0,0,286.06,0.0
+2025-02-28,Social Media,Paid Social Awareness,314,5,3,2,2,0,202.41,0.0
+2025-02-28,Email Marketing,Monthly Newsletter,117,9,4,1,1,0,22.77,0.0
+2025-02-28,Referral,Customer Referrals,68,4,2,1,1,0,27.47,0.0
+2025-02-28,Direct Traffic,Brand Direct,114,5,3,1,1,1,0.0,3796.59
+2025-03-01,Organic Search,SEO Core Blog,205,6,5,4,3,0,31.94,0.0
+2025-03-01,Paid Search,Non-Brand Solutions,141,9,4,2,2,0,362.68,0.0
+2025-03-01,Social Media,LinkedIn Lead Gen,229,10,3,2,0,0,165.17,0.0
+2025-03-01,Email Marketing,Lifecycle Nurture,79,8,5,2,2,1,15.36,4379.93
+2025-03-01,Referral,Partner Program,48,3,2,2,2,0,24.07,0.0
+2025-03-01,Direct Traffic,Brand Direct,84,3,2,1,1,1,0.0,2774.9
+2025-03-02,Organic Search,Product Comparison Pages,178,7,5,3,2,0,25.71,0.0
+2025-03-02,Paid Search,Brand Search,166,12,3,2,2,0,200.15,0.0
+2025-03-02,Social media ,Paid Social Awareness,211,10,2,1,1,0,138.12,0.0
+2025-03-02,Email Marketing,Monthly Newsletter,82,8,7,4,3,2,15.96,7765.06
+2025-03-02,Referral,Customer Referrals,41,2,1,1,0,0,16.82,0.0
+2025-03-02,Direct Traffic,Brand Direct,63,1,1,0,0,0,0.0,0.0
+2025-03-03,Organic Search,SEO Core Blog,343,14,7,4,3,1,48.54,3124.01
+2025-03-03,Paid Search,Non-Brand Solutions,242,8,1,1,1,0,633.62,0.0
+2025-03-03,Social Media,LinkedIn Lead Gen,362,5,1,1,0,0,277.05,0.0
+2025-03-03,Email Marketing,Lifecycle Nurture,114,8,7,4,1,0,27.6,0.0
+2025-03-03,Referral,Partner Program,67,3,1,0,0,0,34.22,0.0
+2025-03-03,Direct Traffic,Brand Direct,125,7,2,1,1,1,0.0,3512.74
+2025-03-04,Organic Search,Product Comparison Pages,268,10,3,1,0,0,35.14,0.0
+2025-03-04,Paid Search,Brand Search,290,13,4,2,1,1,348.85,4368.88
+2025-03-04,Social Media,Paid Social Awareness,300,11,2,0,0,0,208.39,0.0
+2025-03-04,Email Marketing,Monthly Newsletter,132,7,6,4,2,0,33.07,0.0
+2025-03-04,Referral,Customer Referrals,80,4,2,2,1,0,37.06,0.0
+2025-03-04,Direct Traffic,Brand Direct,106,3,2,0,0,0,0.0,0.0
+2025-03-05,Organic Search,SEO Core Blog,319,8,7,3,3,0,49.46,0.0
+2025-03-05,Paid Search,Non-Brand Solutions,267,15,7,3,1,0,699.3,0.0
+2025-03-05,Social Media,LinkedIn Lead Gen,398,15,4,3,1,0,274.3,0.0
+2025-03-05,Email Marketing,Lifecycle Nurture,104,5,4,1,1,0,23.15,0.0
+2025-03-05,Referral,Partner Program,66,3,3,1,1,0,33.21,0.0
+2025-03-05,Direct Traffic,Brand Direct,114,5,4,2,2,0,0.0,0.0
+2025-03-06,Organic Search,Product Comparison Pages,254,10,8,4,2,1,35.13,5187.69
+2025-03-06,Paid Search,Brand Search,269,13,5,3,1,0,272.58,0.0
+2025-03-06,Social Media,Paid Social Awareness,323,10,1,0,0,0,264.98,0.0
+2025-03-06,Email Marketing,Monthly Newsletter,160,16,8,4,4,3,33.87,12334.77
+2025-03-06,Referral,Customer Referrals,76,3,2,1,1,0,34.7,0.0
+2025-03-06,Direct Traffic,Brand Direct,125,4,1,1,0,0,0.0,0.0
+2025-03-07,Organic Search,SEO Core Blog,316,11,8,3,2,1,47.44,4764.58
+2025-03-07,Paid Search,Non-Brand Solutions,251,6,4,1,1,0,646.03,0.0
+2025-03-07,Social Media,LinkedIn Lead Gen,351,15,2,2,1,0,255.6,0.0
+2025-03-07,Email Marketing,Lifecycle Nurture,138,11,7,4,3,1,31.33,4517.74
+2025-03-07,Referral,Partner Program,78,4,4,3,1,0,37.23,0.0
+2025-03-07,Direct Traffic,Brand Direct,110,2,1,1,0,0,0.0,0.0
+2025-03-08,Organic Search,Product Comparison Pages,180,9,5,4,3,1,24.71,4941.82
+2025-03-08,Paid Search,Brand Search,163,9,4,1,0,0,188.08,0.0
+2025-03-08,Social Media,Paid Social Awareness,199,9,3,2,1,0,153.07,0.0
+2025-03-08,Email Marketing,Monthly Newsletter,92,3,0,0,0,0,20.61,0.0
+2025-03-08,Referral,Customer Referrals,48,4,4,3,3,2,20.37,10555.07
+2025-03-08,Direct Traffic,Brand Direct,65,1,0,0,0,0,0.0,0.0
+2025-03-09,Organic Search,SEO Core Blog,201,7,6,2,1,0,30.7,0.0
+2025-03-09,Paid Search,Non-Brand Solutions,168,5,1,1,0,0,373.24,0.0
+2025-03-09,Social Media,LinkedIn Lead Gen,246,8,2,1,1,0,157.89,0.0
+2025-03-09,Email Marketing,Lifecycle Nurture,76,6,5,4,4,1,16.83,5278.61
+2025-03-09,Referral,Partner Program,47,5,3,2,1,0,23.3,0.0
+2025-03-09,Direct Traffic,Brand Direct,55,1,1,0,0,0,0.0,0.0
+2025-03-10,Organic Search,Product Comparison Pages,273,8,0,0,0,0,35.92,0.0
+2025-03-10,Paid Search,Brand Search,288,12,5,3,1,0,296.23,0.0
+2025-03-10,Social Media,Paid Social Awareness,307,8,2,0,0,0,210.39,0.0
+2025-03-10,Email Marketing,Monthly Newsletter,141,9,2,1,1,0,31.99,0.0
+2025-03-10,Referral,Customer Referrals,64,4,3,3,2,1,32.79,4820.59
+2025-03-10,Direct Traffic,Brand Direct,126,7,4,2,1,0,0.0,0.0
+2025-03-11,Organic Search,SEO Core Blog,330,12,5,1,0,0,41.3,0.0
+2025-03-11,Paid Search,Non-Brand Solutions,235,9,4,2,0,0,652.85,0.0
+2025-03-11,Social Media,LinkedIn Lead Gen,364,13,3,0,0,0,246.13,0.0
+2025-03-11,Email Marketing,Lifecycle Nurture,135,8,6,2,0,0,28.27,0.0
+2025-03-11,Referral,Partner Program,80,3,3,2,2,2,32.86,10019.01
+2025-03-11,Direct Traffic,Brand Direct,127,2,1,0,0,0,0.0,0.0
+2025-03-12,Organic Search,Product Comparison Pages,247,5,2,1,1,0,38.22,0.0
+2025-03-12,Paid Search,Brand Search,295,15,7,1,1,0,321.24,0.0
+2025-03-12,Social Media,Paid Social Awareness,308,9,0,0,0,0,248.76,0.0
+2025-03-12,Email Marketing,Monthly Newsletter,120,6,3,2,2,0,23.93,0.0
+2025-03-12,Referral,Customer Referrals,68,4,4,3,1,0,30.15,0.0
+2025-03-12,Direct Traffic,Brand Direct,127,1,0,0,0,0,0.0,0.0
+2025-03-13,Organic Search,SEO Core Blog,307,8,4,3,1,0,40.71,0.0
+2025-03-13,Paid Search,Non-Brand Solutions,250,13,5,3,3,0,546.92,0.0
+2025-03-13,Social Media,LinkedIn Lead Gen,367,16,6,3,2,1,244.75,2744.0
+2025-03-13,Email Marketing,Lifecycle Nurture,150,11,8,5,3,1,36.44,4908.48
+2025-03-13,Referral,Partner Program,84,4,4,2,2,1,43.08,5527.51
+2025-03-13,Direct Traffic,Brand Direct,109,2,1,1,0,0,0.0,0.0
+2025-03-14,Organic Search,Product Comparison Pages,282,10,9,6,2,0,42.6,0.0
+2025-03-14,Paid Search,Brand Search,283,10,5,4,3,2,335.68,10421.76
+2025-03-14,Social Media,Paid Social Awareness,340,11,4,2,0,0,253.34,0.0
+2025-03-14,Email Marketing,Monthly Newsletter,138,11,8,4,3,2,29.21,11167.26
+2025-03-14,Referral,Customer Referrals,69,3,3,3,2,0,33.61,0.0
+2025-03-14,Direct Traffic,Brand Direct,102,6,4,3,2,0,0.0,0.0
+2025-03-15,Organic Search,SEO Core Blog,216,6,5,2,2,1,28.72,4446.57
+2025-03-15,Paid Search,Non-Brand Solutions,142,6,4,1,1,0,390.5,0.0
+2025-03-15,Social Media,LinkedIn Lead Gen,244,15,3,1,1,0,163.93,0.0
+2025-03-15,Email Marketing,Lifecycle Nurture,96,8,5,4,3,1,18.62,5539.5
+2025-03-15,Referral,Partner Program,54,4,2,2,2,1,21.73,6161.71
+2025-03-15,Direct Traffic,Brand Direct,84,1,1,1,1,0,0.0,0.0
+2025-03-16,Organic Search,Product Comparison Pages,135,4,1,1,0,0,18.17,0.0
+2025-03-16,Paid Search,Brand Search,177,10,7,1,1,0,212.26,0.0
+2025-03-16,Social Media,Paid Social Awareness,226,7,2,1,0,0,147.85,0.0
+2025-03-16,Email Marketing,Monthly Newsletter,80,5,3,2,2,2,19.2,8397.68
+2025-03-16,Referral,Customer Referrals,42,4,2,2,2,1,19.34,5988.14
+2025-03-16,Direct Traffic,Brand Direct,80,0,0,0,0,0,0.0,0.0
+2025-03-17,Organic Search,SEO Core Blog,322,16,9,7,5,1,50.6,4862.23
+2025-03-17,Paid Search,Non-Brand Solutions,243,13,2,2,2,1,655.59,4572.78
+2025-03-17,Social Media,LinkedIn Lead Gen,389,17,7,2,1,0,289.04,0.0
+2025-03-17,Email Marketing,Lifecycle Nurture,128,9,5,1,1,0,29.16,0.0
+2025-03-17,Referral,Partner Program,75,5,3,3,1,0,33.59,0.0
+2025-03-17,Direct Traffic,Brand Direct,114,0,0,0,0,0,0.0,0.0
+2025-03-18,Organic Search,Product Comparison Pages,293,6,3,2,2,0,43.68,0.0
+2025-03-18,Paid Search,Brand Search,233,12,5,2,2,0,297.34,0.0
+2025-03-18,Social Media,Paid Social Awareness,326,10,4,0,0,0,252.12,0.0
+2025-03-18,Email Marketing,Monthly Newsletter,139,6,3,1,0,0,31.8,0.0
+2025-03-18,Referral,Customer Referrals,77,5,5,3,1,0,35.75,0.0
+2025-03-18,Direct Traffic,Brand Direct,118,2,0,0,0,0,0.0,0.0
+2025-03-19,Organic Search,SEO Core Blog,333,16,11,4,4,0,41.79,0.0
+2025-03-19,Paid Search,Non-Brand Solutions,249,15,4,3,0,0,645.66,0.0
+2025-03-19,Social Media,LinkedIn Lead Gen,349,26,3,0,0,0,225.61,0.0
+2025-03-19,Email Marketing,Lifecycle Nurture,139,12,5,4,3,0,34.48,0.0
+2025-03-19,Referral,Partner Program,80,5,3,1,1,1,40.75,5855.33
+2025-03-19,Direct Traffic,Brand Direct,129,4,2,2,0,0,0.0,0.0
+2025-03-20,Organic Search,Product Comparison Pages,287,11,5,2,1,0,42.75,0.0
+2025-03-20,Paid Search,Brand Search,274,20,10,6,2,1,315.22,5080.88
+2025-03-20,Social Media,Paid Social Awareness,339,14,3,1,0,0,253.2,0.0
+2025-03-20,Email Marketing,Monthly Newsletter,151,12,6,2,2,1,33.76,4562.08
+2025-03-20,Referral,Customer Referrals,62,3,1,1,1,0,,0.0
+2025-03-20,Direct Traffic,Brand Direct,131,3,2,2,1,0,0.0,0.0
+2025-03-21,Organic Search,SEO Core Blog,322,11,4,3,0,0,49.79,0.0
+2025-03-21,Paid Search,Non-Brand Solutions,240,9,1,1,1,0,537.05,0.0
+2025-03-21,Social Media,LinkedIn Lead Gen,359,9,1,0,0,0,239.32,0.0
+2025-03-21,Email Marketing,Lifecycle Nurture,131,6,2,2,2,0,32.6,0.0
+2025-03-21,Referral,Partner Program,79,2,2,1,0,0,31.54,0.0
+2025-03-21,Direct Traffic,Brand Direct,107,5,2,2,2,0,0.0,0.0
+2025-03-22,Organic Search,Product Comparison Pages,172,9,6,6,5,1,26.32,4932.3
+2025-03-22,Paid Search,Brand Search,189,7,2,1,1,1,230.42,5494.27
+2025-03-22,Social Media,Paid Social Awareness,190,5,1,0,0,0,132.73,0.0
+2025-03-22,Email Marketing,Monthly Newsletter,88,5,3,1,1,0,18.6,0.0
+2025-03-22,Referral,Customer Referrals,46,2,1,1,0,0,23.43,0.0
+2025-03-22,Direct Traffic,Brand Direct,68,1,1,0,0,0,0.0,0.0
+2025-03-23,Organic Search,SEO Core Blog,202,3,0,0,0,0,28.44,0.0
+2025-03-23,Paid Search,Non-Brand Solutions,131,10,4,3,1,0,329.93,0.0
+2025-03-23,Social Media,LinkedIn Lead Gen,221,10,4,2,0,0,165.93,0.0
+2025-03-23,Email Marketing,Lifecycle Nurture,66,6,2,0,0,0,13.28,0.0
+2025-03-23,Referral,Partner Program,58,6,4,4,0,0,28.92,0.0
+2025-03-23,Direct Traffic,Brand Direct,90,2,2,0,0,0,0.0,0.0
+2025-03-24,Organic Search,Product Comparison Pages,290,6,3,2,2,0,37.14,0.0
+2025-03-24,Paid Search,Brand Search,276,15,4,1,1,0,290.57,0.0
+2025-03-24,Social Media,Paid Social Awareness,361,9,2,0,0,0,233.37,0.0
+2025-03-24,Email Marketing,Monthly Newsletter,157,10,8,5,4,0,31.44,0.0
+2025-03-24,Referral,Customer Referrals,70,4,2,2,2,2,31.24,10563.41
+2025-03-24,Direct Traffic,Brand Direct,106,1,1,1,1,1,0.0,4102.41
+2025-03-25,Organic Search,SEO Core Blog,293,10,6,6,5,2,43.83,8195.34
+2025-03-25,Paid Search,Non-Brand Solutions,222,7,1,1,0,0,524.78,0.0
+2025-03-25,Social Media,LinkedIn Lead Gen,413,20,3,0,0,0,296.57,0.0
+2025-03-25,Email Marketing,Lifecycle Nurture,96,9,6,2,1,0,22.42,0.0
+2025-03-25,Referral,Partner Program,74,10,8,5,3,2,31.02,12857.0
+2025-03-25,Direct Traffic,Brand Direct,113,5,1,1,0,0,0.0,0.0
+2025-03-26,Organic Search,Product Comparison Pages,269,11,6,5,4,0,41.42,0.0
+2025-03-26,Paid Search,Brand Search,267,8,4,2,2,0,310.9,0.0
+2025-03-26,Social Media,Paid Social Awareness,305,11,5,3,1,0,231.43,0.0
+2025-03-26,Email Marketing,Monthly Newsletter,156,8,3,3,1,0,37.64,0.0
+2025-03-26,Referral,Customer Referrals,59,6,4,2,0,0,24.32,0.0
+2025-03-26,Direct Traffic,Brand Direct,119,5,0,0,0,0,0.0,0.0
+2025-03-27,Organic Search,SEO Core Blog,330,6,4,2,2,0,45.34,0.0
+2025-03-27,Paid Search,Non-Brand Solutions,212,9,4,2,0,0,590.9,0.0
+2025-03-27,Social Media,LinkedIn Lead Gen,355,16,7,2,0,0,272.94,0.0
+2025-03-27,Email Marketing,Lifecycle Nurture,106,7,6,2,1,0,24.81,0.0
+2025-03-27,Referral,Partner Program,77,4,4,4,3,1,34.43,4547.37
+2025-03-27,Direct Traffic,Brand Direct,121,3,2,1,0,0,0.0,0.0
+2025-03-28,Organic Search,Product Comparison Pages,313,12,6,3,1,0,41.68,0.0
+2025-03-28,Paid Search,Brand Search,273,14,5,3,1,0,293.06,0.0
+2025-03-28,Social Media,Paid Social Awareness,334,9,3,0,0,0,230.14,0.0
+2025-03-28,Email Marketing,Monthly Newsletter,159,12,7,6,5,4,32.62,18054.15
+2025-03-28,Referral,Customer Referrals,70,3,1,1,1,1,35.6,4474.87
+2025-03-28,Direct Traffic,Brand Direct,126,5,1,1,1,1,0.0,3460.67
+2025-03-29,Organic Search,SEO Core Blog,211,4,1,1,1,0,33.04,0.0
+2025-03-29,Paid Search,Non-Brand Solutions,153,5,3,3,1,0,397.13,0.0
+2025-03-29,Social Media,LinkedIn Lead Gen,238,8,2,1,0,0,183.04,0.0
+2025-03-29,Email Marketing,Lifecycle Nurture,78,6,5,2,1,1,16.89,5285.35
+2025-03-29,Referral,Partner Program,39,2,2,2,1,1,16.61,4772.45
+2025-03-29,Direct Traffic,Brand Direct,70,1,1,1,0,0,0.0,0.0
+2025-03-30,Organic Search,Product Comparison Pages,205,11,9,8,5,1,26.59,4205.81
+2025-03-30,Paid Search,Brand Search,157,8,3,2,0,0,174.96,0.0
+2025-03-30,Social Media,Paid Social Awareness,184,10,2,0,0,0,136.8,0.0
+2025-03-30,Email Marketing,Monthly Newsletter,90,5,3,1,1,0,21.87,0.0
+2025-03-30,Referral,Customer Referrals,37,1,0,0,0,0,15.28,0.0
+2025-03-30,Direct Traffic,Brand Direct,88,2,2,1,1,1,0.0,4644.0
+2025-03-31,Organic Search,SEO Core Blog,335,12,7,2,1,1,43.44,5428.97
+2025-03-31,Paid Search,Non-Brand Solutions,227,15,5,3,0,0,539.89,0.0
+2025-03-31,Social Media,LinkedIn Lead Gen,366,12,1,0,0,0,282.06,0.0
+2025-03-31,Email Marketing,Lifecycle Nurture,108,4,2,1,0,0,21.68,0.0
+2025-03-31,Referral,Partner Program,75,3,3,2,0,0,35.33,0.0
+2025-03-31,Direct Traffic,Brand Direct,124,5,4,1,1,1,0.0,4261.96
+2025-04-01,Organic Search,Product Comparison Pages,274,6,5,4,0,0,40.43,0.0
+2025-04-01,Paid Search,Brand Search,275,12,7,3,3,0,337.14,0.0
+2025-04-01,Social Media,Paid Social Awareness,350,16,3,1,0,0,250.31,0.0
+2025-04-01,Email Marketing,Monthly Newsletter,160,12,8,6,2,1,35.33,5150.33
+2025-04-01,Referral,Customer Referrals,76,3,1,1,0,0,31.18,0.0
+2025-04-01,Direct Traffic,Brand Direct,120,3,2,0,0,0,0.0,0.0
+2025-04-02,Organic Search,SEO Core Blog,323,15,7,4,3,0,44.78,0.0
+2025-04-02,Paid Search,Non-Brand Solutions,234,12,7,5,4,0,593.47,0.0
+2025-04-02,Social Media,LinkedIn Lead Gen,399,15,0,0,0,0,259.89,0.0
+2025-04-02,Email Marketing,Lifecycle Nurture,107,7,7,3,2,1,26.13,4668.22
+2025-04-02,Referral,Partner Program,70,7,6,3,1,0,32.49,0.0
+2025-04-02,Direct Traffic,Brand Direct,120,3,1,0,0,0,0.0,0.0
+2025-04-03,Organic Search,Product Comparison Pages,285,6,3,1,0,0,39.0,0.0
+2025-04-03,Paid Search,Brand Search,266,13,7,3,2,1,299.38,4455.02
+2025-04-03,Social Media,Paid Social Awareness,348,15,2,0,0,0,227.39,0.0
+2025-04-03,Email Marketing,Monthly Newsletter,143,7,2,0,0,0,31.69,0.0
+2025-04-03,Referral,Customer Referrals,69,5,4,3,3,0,32.46,0.0
+2025-04-03,Direct Traffic,Brand Direct,129,2,1,0,0,0,0.0,0.0
+2025-04-04,Organic Search,SEO Core Blog,346,10,6,5,1,0,49.28,0.0
+2025-04-04,Paid Search,Non-Brand Solutions,232,10,5,2,2,0,548.7,0.0
+2025-04-04,Social Media,LinkedIn Lead Gen,392,15,5,4,1,0,294.04,0.0
+2025-04-04,Email Marketing,Lifecycle Nurture,119,5,1,0,0,0,29.49,0.0
+2025-04-04,Referral,Partner Program,74,4,2,1,1,1,35.08,6458.2
+2025-04-04,Direct Traffic,Brand Direct,117,4,1,1,1,1,0.0,3804.99
+2025-04-05,Organic Search,Product Comparison Pages,192,8,3,3,1,0,27.82,0.0
+2025-04-05,Paid Search,Brand Search,168,9,6,5,3,1,184.49,3715.84
+2025-04-05,Social Media,Paid Social Awareness,204,5,1,0,0,0,149.79,0.0
+2025-04-05,Email Marketing,Monthly Newsletter,80,7,5,3,1,1,18.71,3868.71
+2025-04-05,Referral,Customer Referrals,61,3,2,2,2,2,27.86,11539.15
+2025-04-05,Direct Traffic,Brand Direct,83,4,1,1,1,0,0.0,0.0
+2025-04-06,Organic Search,SEO Core Blog,206,7,2,1,1,0,29.97,0.0
+2025-04-06,Paid Search,Non-Brand Solutions,169,5,1,0,0,0,443.87,0.0
+2025-04-06,Social Media,LinkedIn Lead Gen,248,6,4,1,0,0,202.61,0.0
+2025-04-06,Email Marketing,Lifecycle Nurture,71,2,0,0,0,0,14.32,0.0
+2025-04-06,Referral,Partner Program,51,0,0,0,0,0,21.83,0.0
+2025-04-06,Direct Traffic,Brand Direct,59,3,2,1,1,1,0.0,3428.23
+2025-04-07,Organic Search,Product Comparison Pages,308,9,4,3,2,1,47.33,4046.02
+2025-04-07,Paid Search,Brand Search,284,11,1,0,0,0,335.97,0.0
+2025-04-07,Social Media,Paid Social Awareness,297,11,2,2,1,0,238.02,0.0
+2025-04-07,Email Marketing,Monthly Newsletter,139,10,9,4,0,0,29.43,0.0
+2025-04-07,Referral,Customer Referrals,67,4,4,3,3,2,27.76,12026.36
+2025-04-07,Direct Traffic,Brand Direct,131,6,4,2,1,0,0.0,0.0
+2025-04-08,Organic Search,SEO Core Blog,353,21,13,8,4,1,52.71,3856.92
+2025-04-08,Paid Search,Non-Brand Solutions,241,11,6,0,0,0,537.33,0.0
+2025-04-08,Social Media,LinkedIn Lead Gen,373,16,1,0,0,0,259.02,0.0
+2025-04-08,Email Marketing,Lifecycle Nurture,112,6,4,1,0,0,26.2,0.0
+2025-04-08,Referral,Partner Program,83,0,0,0,0,0,42.41,0.0
+2025-04-08,Direct Traffic,Brand Direct,125,1,1,0,0,0,0.0,0.0
+2025-04-09,Organic Search,Product Comparison Pages,300,7,3,2,2,0,44.16,0.0
+2025-04-09,Paid Search,Brand Search,251,8,3,1,0,0,312.7,0.0
+2025-04-09,Social Media,Paid Social Awareness,326,16,3,2,2,0,254.57,0.0
+2025-04-09,email,Monthly Newsletter,147,13,8,4,2,1,35.41,5007.65
+2025-04-09,Referral,Customer Referrals,50,6,3,3,2,1,23.64,6253.29
+2025-04-09,Direct Traffic,Brand Direct,130,2,2,1,0,0,0.0,0.0
+2025-04-10,Organic Search,SEO Core Blog,317,14,6,3,1,0,46.67,0.0
+2025-04-10,Paid Search,Non-Brand Solutions,261,11,6,2,2,0,614.49,0.0
+2025-04-10,Social Media,LinkedIn Lead Gen,362,16,1,0,0,0,292.4,0.0
+2025-04-10,Email Marketing,Lifecycle Nurture,133,10,6,2,1,1,30.64,3524.13
+2025-04-10,Referral,Partner Program,79,2,1,1,1,0,40.09,0.0
+2025-04-10,Direct Traffic,Brand Direct,124,5,2,1,0,0,0.0,0.0
+2025-04-11,Organic Search,Product Comparison Pages,310,7,2,2,1,0,39.84,0.0
+2025-04-11,Paid Search,Brand Search,272,10,2,1,1,0,296.48,0.0
+2025-04-11,Social Media,Paid Social Awareness,347,14,10,4,1,0,220.75,0.0
+2025-04-11,Email Marketing,Monthly Newsletter,174,9,5,2,1,1,38.28,4197.23
+2025-04-11,Referral,Customer Referrals,56,3,3,3,1,1,26.86,5113.97
+2025-04-11,Direct Traffic,Brand Direct,104,5,2,2,1,0,0.0,0.0
+2025-04-12,Organic Search,SEO Core Blog,210,6,3,2,1,0,29.56,0.0
+2025-04-12,Paid Search,Non-Brand Solutions,154,12,3,2,2,0,377.23,0.0
+2025-04-12,Social Media,LinkedIn Lead Gen,237,7,3,2,1,0,161.89,0.0
+2025-04-12,Email Marketing,Lifecycle Nurture,66,4,2,1,1,0,15.55,0.0
+2025-04-12,Referral,Partner Program,52,3,1,1,1,0,20.95,0.0
+2025-04-12,Direct Traffic,Brand Direct,73,1,1,1,1,0,0.0,0.0
+2025-04-13,Organic Search,Product Comparison Pages,152,6,5,1,0,0,24.13,0.0
+2025-04-13,Paid Search,Brand Search,176,4,0,0,0,0,224.64,0.0
+2025-04-13,Social Media,Paid Social Awareness,218,9,2,1,0,0,150.09,0.0
+2025-04-13,Email Marketing,Monthly Newsletter,78,8,4,1,0,0,15.44,0.0
+2025-04-13,Referral,Customer Referrals,40,5,5,4,4,2,17.61,11871.58
+2025-04-13,Direct Traffic,Brand Direct,80,4,1,0,0,0,0.0,0.0
+2025-04-14,Organic Search,SEO Core Blog,325,12,4,2,0,0,49.25,0.0
+2025-04-14,Paid Search,Non-Brand Solutions,210,13,7,3,2,1,565.74,3815.5
+2025-04-14,Social Media,LinkedIn Lead Gen,399,13,5,0,0,0,315.42,0.0
+2025-04-14,Email Marketing,Lifecycle Nurture,126,10,10,3,2,2,26.75,7947.04
+2025-04-14,Referral,Partner Program,71,3,1,1,1,1,34.57,5519.94
+2025-04-14,Direct Traffic,Brand Direct,124,5,4,1,0,0,0.0,0.0
+2025-04-15,Organic Search,Product Comparison Pages,288,8,3,0,0,0,42.5,0.0
+2025-04-15,Paid Search,Brand Search,274,14,7,3,1,0,297.55,0.0
+2025-04-15,Social Media,Paid Social Awareness,339,10,1,0,0,0,255.55,0.0
+2025-04-15,Email Marketing,Monthly Newsletter,142,8,4,2,2,0,31.88,0.0
+2025-04-15,Referral,Customer Referrals,77,3,3,1,1,0,31.86,0.0
+2025-04-15,Direct Traffic,Brand Direct,127,2,1,1,1,0,0.0,0.0
+2025-04-16,Organic Search,SEO Core Blog,353,14,6,5,2,2,45.04,7070.66
+2025-04-16,Paid Search,Non-Brand Solutions,244,10,5,3,0,0,633.53,0.0
+2025-04-16,Social Media,LinkedIn Lead Gen,342,18,4,2,1,0,249.02,0.0
+2025-04-16,Email Marketing,Lifecycle Nurture,116,10,7,3,3,1,27.34,5693.47
+2025-04-16,Referral,Partner Program,90,3,3,3,2,2,35.96,10538.9
+2025-04-16,Direct Traffic,Brand Direct,129,3,1,1,1,0,0.0,0.0
+2025-04-17,Organic Search,Product Comparison Pages,309,9,5,2,2,1,46.41,3205.9
+2025-04-17,Paid Search,Brand Search,299,12,4,1,0,0,351.49,0.0
+2025-04-17,Social Media,Paid Social Awareness,356,11,2,1,1,0,258.88,0.0
+2025-04-17,Email Marketing,Monthly Newsletter,153,6,3,3,3,0,35.29,0.0
+2025-04-17,Referral,Customer Referrals,86,4,4,3,2,1,43.22,3142.0
+2025-04-17,Direct Traffic,Brand Direct,109,4,4,2,0,0,0.0,0.0
+2025-04-18,Organic Search,SEO Core Blog,319,13,3,2,0,0,50.68,0.0
+2025-04-18,Paid Search,Non-Brand Solutions,263,12,5,2,2,0,567.82,0.0
+2025-04-18,Social Media,LinkedIn Lead Gen,396,10,3,0,0,0,267.87,0.0
+2025-04-18,Email Marketing,Lifecycle Nurture,116,6,4,3,2,2,26.81,7538.06
+2025-04-18,Referral,Partner Program,83,2,2,1,1,0,41.11,0.0
+2025-04-18,Direct Traffic,Brand Direct,104,2,2,0,0,0,0.0,0.0
+2025-04-19,Organic Search,Product Comparison Pages,206,11,4,3,1,1,29.59,3616.01
+2025-04-19,Paid Search,Brand Search,154,5,2,2,0,0,168.65,0.0
+2025-04-19,Social Media,Paid Social Awareness,220,12,6,3,0,0,149.31,0.0
+2025-04-19,Email Marketing,Monthly Newsletter,99,7,5,4,3,2,24.61,7050.56
+2025-04-19,Referral,Customer Referrals,40,0,0,0,0,0,19.89,0.0
+2025-04-19,Direct Traffic,Brand Direct,75,3,1,1,1,1,0.0,3847.49
+2025-04-20,Organic Search,SEO Core Blog,221,13,5,3,1,1,29.1,4767.95
+2025-04-20,Paid Search,Non-Brand Solutions,138,3,1,0,0,0,337.01,0.0
+2025-04-20,Social Media,LinkedIn Lead Gen,229,8,3,0,0,0,164.93,0.0
+2025-04-20,Email Marketing,Lifecycle Nurture,66,3,3,3,2,0,13.46,0.0
+2025-04-20,Referral,Partner Program,55,1,0,0,0,0,25.65,0.0
+2025-04-20,Direct Traffic,Brand Direct,80,5,4,2,1,0,0.0,0.0
+2025-04-21,Organic Search,Product Comparison Pages,298,15,9,5,3,2,45.65,8685.27
+2025-04-21,Paid Search,Brand Search,280,12,4,1,0,0,304.77,0.0
+2025-04-21,Social Media,Paid Social Awareness,319,11,3,1,0,0,214.94,0.0
+2025-04-21,Email Marketing,Monthly Newsletter,135,9,6,3,0,0,27.7,0.0
+2025-04-21,Referral,Customer Referrals,66,5,5,3,2,0,31.97,0.0
+2025-04-21,Direct Traffic,Brand Direct,123,7,4,1,0,0,0.0,0.0
+2025-04-22,Organic Search,SEO Core Blog,312,13,9,6,1,0,41.85,0.0
+2025-04-22,Paid Search,Non-Brand Solutions,236,11,5,2,2,1,595.1,5196.88
+2025-04-22,Social Media,LinkedIn Lead Gen,406,15,3,1,1,0,273.11,0.0
+2025-04-22,Email Marketing,Lifecycle Nurture,146,7,5,4,1,0,36.15,0.0
+2025-04-22,Referral,Partner Program,69,3,2,1,1,1,29.34,5364.48
+2025-04-22,Direct Traffic,Brand Direct,125,5,2,0,0,0,0.0,0.0
+2025-04-23,Organic Search,Product Comparison Pages,277,9,2,2,1,1,37.37,4995.68
+2025-04-23,Paid Search,Brand Search,282,8,3,2,1,0,286.11,0.0
+2025-04-23,Social Media,Paid Social Awareness,347,12,2,0,0,0,234.1,0.0
+2025-04-23,Email Marketing,Monthly Newsletter,144,10,7,3,3,0,32.39,0.0
+2025-04-23,Referral,Customer Referrals,82,4,2,0,0,0,40.79,0.0
+2025-04-23,Direct Traffic,Brand Direct,113,5,4,4,3,2,0.0,8934.78
+2025-04-24,Organic Search,SEO Core Blog,351,14,6,3,3,2,54.52,8634.95
+2025-04-24,Paid Search,Non-Brand Solutions,243,7,2,2,1,1,542.43,4574.77
+2025-04-24,Social Media,LinkedIn Lead Gen,377,15,3,1,1,0,273.92,0.0
+2025-04-24,Email Marketing,Lifecycle Nurture,128,6,1,1,1,0,29.92,0.0
+2025-04-24,referral,Partner Program,61,5,3,3,1,1,25.5,4244.92
+2025-04-24,Direct Traffic,Brand Direct,138,4,3,2,1,0,0.0,0.0
+2025-04-25,Organic Search,Product Comparison Pages,283,17,9,7,5,0,43.95,0.0
+2025-04-25,Paid Search,Brand Search,285,13,9,5,3,2,290.3,9050.14
+2025-04-25,Social Media,Paid Social Awareness,310,9,5,0,0,0,251.67,0.0
+2025-04-25,Email Marketing,Monthly Newsletter,163,16,10,6,4,2,34.92,7734.84
+2025-04-25,Referral,Customer Referrals,66,2,2,1,1,1,32.11,4882.27
+2025-04-25,Direct Traffic,Brand Direct,146,6,5,1,1,1,0.0,3531.93
+2025-04-26,Organic Search,SEO Core Blog,226,10,5,1,1,0,35.74,0.0
+2025-04-26,Paid Search,Non-Brand Solutions,149,5,1,0,0,0,413.09,0.0
+2025-04-26,Social Media,LinkedIn Lead Gen,240,13,4,2,0,0,193.95,0.0
+2025-04-26,Email Marketing,Lifecycle Nurture,86,9,6,6,1,0,20.32,0.0
+2025-04-26,Referral,Partner Program,50,4,2,1,0,0,24.11,0.0
+2025-04-26,Direct Traffic,Brand Direct,72,1,1,1,1,1,0.0,4091.71
+2025-04-27,Organic Search,Product Comparison Pages,214,12,10,5,3,1,26.38,5450.16
+2025-04-27,Paid Search,Brand Search,170,7,3,2,2,1,205.05,3672.72
+2025-04-27,Social media ,Paid Social Awareness,208,6,2,0,0,0,160.81,0.0
+2025-04-27,Email Marketing,Monthly Newsletter,84,6,5,2,1,1,20.76,4187.73
+2025-04-27,Referral,Customer Referrals,37,0,0,0,0,0,15.96,0.0
+2025-04-27,Direct Traffic,Brand Direct,91,3,3,3,2,1,0.0,3987.57
+2025-04-28,Organic Search,SEO Core Blog,301,9,6,3,0,0,47.82,0.0
+2025-04-28,Paid Search,Non-Brand Solutions,221,6,3,1,0,0,606.51,0.0
+2025-04-28,Social Media,LinkedIn Lead Gen,353,15,6,1,1,0,275.03,0.0
+2025-04-28,Email Marketing,Lifecycle Nurture,132,6,3,3,1,0,31.79,0.0
+2025-04-28,Referral,Partner Program,79,1,1,1,1,0,33.23,0.0
+2025-04-28,Direct Traffic,Brand Direct,118,2,0,0,0,0,0.0,0.0
+2025-04-29,Organic Search,Product Comparison Pages,288,12,11,7,4,2,40.65,7111.37
+2025-04-29,Paid Search,Brand Search,279,13,5,2,1,0,327.18,0.0
+2025-04-29,Social Media,Paid Social Awareness,329,6,0,0,0,0,253.07,0.0
+2025-04-29,Email Marketing,Monthly Newsletter,148,14,9,6,3,0,30.94,0.0
+2025-04-29,Referral,Customer Referrals,59,4,3,2,1,1,23.91,4172.8
+2025-04-29,Direct Traffic,Brand Direct,132,3,1,0,0,0,0.0,0.0
+2025-04-30,Organic Search,SEO Core Blog,326,12,8,3,2,1,47.2,3710.59
+2025-04-30,Paid Search,Non-Brand Solutions,247,8,2,1,1,1,671.06,5529.53
+2025-04-30,Social Media,LinkedIn Lead Gen,377,19,4,2,2,1,306.4,2996.76
+2025-04-30,Email Marketing,Lifecycle Nurture,152,6,4,2,2,0,30.62,0.0
+2025-04-30,Referral,Partner Program,68,5,4,1,1,0,31.28,0.0
+2025-04-30,Direct Traffic,Brand Direct,112,3,1,0,0,0,0.0,0.0
+2025-05-01,Organic Search,Product Comparison Pages,300,7,4,2,2,0,40.28,0.0
+2025-05-01,Paid Search,Brand Search,302,12,8,1,1,0,375.78,0.0
+2025-05-01,Social Media,Paid Social Awareness,349,12,2,0,0,0,232.56,0.0
+2025-05-01,Email Marketing,Monthly Newsletter,156,10,5,4,3,1,34.05,4248.79
+2025-05-01,Referral,Customer Referrals,69,6,3,2,2,2,30.39,11072.31
+2025-05-01,Direct Traffic,Brand Direct,116,6,4,2,2,0,0.0,0.0
+2025-05-02,Organic Search,SEO Core Blog,355,8,5,3,2,1,48.54,5115.22
+2025-05-02,Paid Search,Non-Brand Solutions,250,9,5,2,1,1,624.09,5734.46
+2025-05-02,Social media ,LinkedIn Lead Gen,382,11,0,0,0,0,307.74,0.0
+2025-05-02,Email Marketing,Lifecycle Nurture,134,10,5,2,0,0,26.19,0.0
+2025-05-02,Referral,Partner Program,76,2,2,1,0,0,35.81,0.0
+2025-05-02,Direct Traffic,Brand Direct,138,1,1,1,1,1,0.0,3976.09
+2025-05-03,Organic Search,Product Comparison Pages,202,8,6,2,1,1,30.97,4087.97
+2025-05-03,Paid Search,Brand Search,153,7,3,2,1,0,161.21,0.0
+2025-05-03,Social Media,Paid Social Awareness,207,4,1,0,0,0,134.61,0.0
+2025-05-03,Email Marketing,Monthly Newsletter,94,9,6,6,3,1,22.43,5753.67
+2025-05-03,Referral,Customer Referrals,45,4,3,2,1,1,21.44,4757.23
+2025-05-03,Direct Traffic,Brand Direct,74,1,0,0,0,0,0.0,0.0
+2025-05-04,Organic Search,SEO Core Blog,191,8,4,3,2,1,26.23,3843.29
+2025-05-04,Paid Search,Non-Brand Solutions,154,9,3,2,0,0,367.81,0.0
+2025-05-04,Social Media,LinkedIn Lead Gen,245,12,3,2,2,0,194.67,0.0
+2025-05-04,Email Marketing,Lifecycle Nurture,102,6,5,3,3,1,23.4,4062.08
+2025-05-04,Referral,Partner Program,41,2,2,2,2,0,17.92,0.0
+2025-05-04,Direct Traffic,Brand Direct,78,5,4,2,0,0,0.0,0.0
+2025-05-05,Organic Search,Product Comparison Pages,306,10,8,5,2,0,47.75,0.0
+2025-05-05,Paid Search,Brand Search,280,10,4,1,0,0,334.27,0.0
+2025-05-05,Social Media,Paid Social Awareness,353,12,2,0,0,0,261.02,0.0
+2025-05-05,Email Marketing,Monthly Newsletter,136,6,4,4,3,0,32.13,0.0
+2025-05-05,Referral,Customer Referrals,86,2,1,0,0,0,41.95,0.0
+2025-05-05,Direct Traffic,Brand Direct,118,1,0,0,0,0,0.0,0.0
+2025-05-06,Organic Search,SEO Core Blog,357,7,4,4,3,2,56.47,9104.58
+2025-05-06,Paid Search,Non-Brand Solutions,238,9,5,2,1,2,594.88,0.0
+2025-05-06,Social Media,LinkedIn Lead Gen,420,25,6,1,0,0,333.17,0.0
+2025-05-06,Email Marketing,Lifecycle Nurture,145,11,7,6,6,4,35.95,14517.31
+2025-05-06,Referral,Partner Program,66,4,3,2,2,0,33.35,0.0
+2025-05-06,Direct Traffic,Brand Direct,129,4,2,1,0,0,0.0,0.0
+2025-05-07,Organic Search,Product Comparison Pages,289,10,5,1,1,0,43.39,0.0
+2025-05-07,Paid Search,Brand Search,269,12,5,0,0,0,320.58,0.0
+2025-05-07,Social Media,Paid Social Awareness,346,14,5,2,1,0,273.38,0.0
+2025-05-07,Email Marketing,Monthly Newsletter,135,9,5,2,2,1,28.53,3145.48
+2025-05-07,Referral,Customer Referrals,73,3,2,1,0,0,35.88,0.0
+2025-05-07,Direct Traffic,Brand Direct,133,2,0,0,0,0,0.0,0.0
+2025-05-08,Organic Search,SEO Core Blog,345,11,7,4,1,0,53.64,0.0
+2025-05-08,Paid Search,Non-Brand Solutions,260,11,5,3,2,1,671.19,5053.96
+2025-05-08,Social Media,LinkedIn Lead Gen,399,17,4,2,1,0,324.65,0.0
+2025-05-08,Email Marketing,Lifecycle Nurture,141,11,4,4,3,2,28.41,8941.73
+2025-05-08,Referral,Partner Program,89,5,3,3,2,1,45.12,4167.21
+2025-05-08,Direct Traffic,Brand Direct,117,3,2,0,0,0,0.0,0.0
+2025-05-09,Organic Search,Product Comparison Pages,284,11,7,3,1,0,36.61,0.0
+2025-05-09,Paid Search,Brand Search,265,9,2,0,0,0,297.09,0.0
+2025-05-09,Social Media,Paid Social Awareness,354,22,12,5,3,2,284.25,6632.48
+2025-05-09,Email Marketing,Monthly Newsletter,163,7,6,5,3,0,36.96,0.0
+2025-05-09,Referral,Customer Referrals,72,5,3,3,3,2,31.55,10671.4
+2025-05-09,Direct Traffic,Brand Direct,143,4,2,2,2,1,0.0,3754.76
+2025-05-10,Organic Search,SEO Core Blog,215,10,4,0,0,0,33.95,0.0
+2025-05-10,Paid Search,Non-Brand Solutions,152,5,3,1,1,0,341.86,0.0
+2025-05-10,Social Media,LinkedIn Lead Gen,252,12,1,0,0,0,185.93,0.0
+2025-05-10,Email Marketing,Lifecycle Nurture,73,5,2,1,1,1,14.63,3936.17
+2025-05-10,Referral,Partner Program,54,5,3,2,2,0,27.15,0.0
+2025-05-10,Direct Traffic,Brand Direct,82,1,0,0,0,0,0.0,0.0
+2025-05-11,Organic Search,Product Comparison Pages,189,7,5,3,0,0,25.81,0.0
+2025-05-11,Paid Search,Brand Search,205,7,3,0,0,0,243.95,0.0
+2025-05-11,Social Media,Paid Social Awareness,224,15,5,1,1,0,182.55,0.0
+2025-05-11,Email Marketing,Monthly Newsletter,84,2,1,1,1,0,20.41,0.0
+2025-05-11,Referral,Customer Referrals,43,1,0,0,0,0,21.06,0.0
+2025-05-11,Direct Traffic,Brand Direct,68,4,4,3,1,1,0.0,3357.24
+2025-05-12,Organic Search,SEO Core Blog,366,21,12,6,4,1,45.46,5259.68
+2025-05-12,Paid Search,Non-Brand Solutions,235,12,3,1,0,0,515.35,0.0
+2025-05-12,Social Media,LinkedIn Lead Gen,394,14,2,0,0,0,321.76,0.0
+2025-05-12,Email Marketing,Lifecycle Nurture,120,9,5,2,1,0,26.58,0.0
+2025-05-12,Referral,Partner Program,73,1,0,0,0,0,33.02,0.0
+2025-05-12,Direct Traffic,Brand Direct,120,3,2,2,0,0,0.0,0.0
+2025-05-13,Organic Search,Product Comparison Pages,280,5,2,1,1,1,42.58,4615.43
+2025-05-13,Paid Search,Brand Search,306,18,8,4,1,0,332.06,0.0
+2025-05-13,Social Media,Paid Social Awareness,366,13,3,1,0,0,257.52,0.0
+2025-05-13,Email Marketing,Monthly Newsletter,156,13,9,5,4,2,32.2,8758.61
+2025-05-13,Referral,Customer Referrals,62,6,5,5,3,1,24.97,5771.85
+2025-05-13,Direct Traffic,Brand Direct,99,4,3,3,1,0,0.0,0.0
+2025-05-14,Organic Search,SEO Core Blog,350,11,1,0,0,0,53.56,0.0
+2025-05-14,Paid Search,Non-Brand Solutions,270,11,6,3,1,0,704.37,0.0
+2025-05-14,Social Media,LinkedIn Lead Gen,415,14,7,1,1,0,327.8,0.0
+2025-05-14,Email Marketing,Lifecycle Nurture,124,6,4,3,1,0,27.56,0.0
+2025-05-14,Referral,Partner Program,69,7,5,2,0,0,27.68,0.0
+2025-05-14,Direct Traffic,Brand Direct,136,2,0,0,0,0,0.0,0.0
+2025-05-15,Organic Search,Product Comparison Pages,320,9,4,3,2,0,50.08,0.0
+2025-05-15,Paid Search,Brand Search,285,15,8,5,1,0,349.14,0.0
+2025-05-15,Social Media,Paid Social Awareness,341,14,3,0,0,0,256.53,0.0
+2025-05-15,Email Marketing,Monthly Newsletter,164,9,6,2,1,0,32.65,0.0
+2025-05-15,Referral,Customer Referrals,69,4,1,1,0,0,33.02,0.0
+2025-05-15,Direct Traffic,Brand Direct,142,5,1,1,1,1,0.0,3565.83
+2025-05-16,Organic Search,SEO Core Blog,342,14,7,4,3,0,42.26,0.0
+2025-05-16,Paid Search,Non-Brand Solutions,239,10,3,2,2,1,531.31,4597.44
+2025-05-16,Social Media,LinkedIn Lead Gen,379,18,8,4,1,0,266.35,0.0
+2025-05-16,Email Marketing,Lifecycle Nurture,114,6,4,2,2,0,23.1,0.0
+2025-05-16,Referral,Partner Program,77,3,2,2,2,1,32.88,6052.47
+2025-05-16,Direct Traffic,Brand Direct,112,9,3,3,2,1,0.0,3228.31
+2025-05-17,Organic Search,Product Comparison Pages,216,8,7,4,3,1,29.98,4486.39
+2025-05-17,Paid Search,Brand Search,186,8,5,0,0,0,209.81,0.0
+2025-05-17,Social Media,Paid Social Awareness,235,6,3,2,0,0,171.98,0.0
+2025-05-17,Email Marketing,Monthly Newsletter,108,5,3,1,1,0,26.82,0.0
+2025-05-17,Referral,Customer Referrals,47,5,3,3,2,1,18.81,5741.58
+2025-05-17,Direct Traffic,Brand Direct,67,3,1,1,0,0,0.0,0.0
+2025-05-18,Organic Search,SEO Core Blog,235,7,2,1,1,0,29.58,0.0
+2025-05-18,Paid Search,Non-Brand Solutions,144,3,0,0,0,0,397.62,0.0
+2025-05-18,Social Media,LinkedIn Lead Gen,226,6,2,0,0,0,174.31,0.0
+2025-05-18,Email Marketing,Lifecycle Nurture,85,1,1,1,1,0,19.74,0.0
+2025-05-18,Referral,Partner Program,50,2,2,1,0,0,20.66,0.0
+2025-05-18,Direct Traffic,Brand Direct,80,1,0,0,0,0,0.0,0.0
+2025-05-19,Organic Search,Product Comparison Pages,278,13,8,7,5,3,40.42,12959.1
+2025-05-19,Paid Search,Brand Search,255,8,6,2,2,0,310.09,0.0
+2025-05-19,Social Media,Paid Social Awareness,349,17,4,1,0,0,237.99,0.0
+2025-05-19,Email Marketing,Monthly Newsletter,142,2,1,0,0,0,27.49,0.0
+2025-05-19,Referral,Customer Referrals,78,6,4,4,3,2,33.94,10394.41
+2025-05-19,Direct Traffic,Brand Direct,116,2,1,0,0,0,0.0,0.0
+2025-05-20,Organic Search,SEO Core Blog,335,7,6,3,1,1,45.01,4041.25
+2025-05-20,Paid Search,Non-Brand Solutions,242,15,4,1,1,0,556.17,0.0
+2025-05-20,Social Media,LinkedIn Lead Gen,405,15,2,1,1,1,-145.5,2088.77
+2025-05-20,Email Marketing,Lifecycle Nurture,117,12,9,4,3,1,27.6,4758.78
+2025-05-20,Referral,Partner Program,73,5,4,4,4,1,33.8,3065.71
+2025-05-20,Direct Traffic,Brand Direct,132,4,3,2,1,0,0.0,0.0
+2025-05-21,Organic Search,Product Comparison Pages,285,14,6,6,2,2,38.33,7595.79
+2025-05-21,Paid Search,Brand Search,343,16,8,3,2,1,423.27,5259.25
+2025-05-21,Social Media,Paid Social Awareness,352,16,6,1,0,0,237.46,0.0
+2025-05-21,Email Marketing,Monthly Newsletter,159,18,15,10,6,2,35.53,9630.14
+2025-05-21,Referral,Customer Referrals,72,6,4,4,2,1,33.3,5382.66
+2025-05-21,Direct Traffic,Brand Direct,123,6,2,1,1,1,0.0,3474.11
+2025-05-22,Organic Search,SEO Core Blog,352,6,3,0,0,0,49.41,0.0
+2025-05-22,Paid Search,Non-Brand Solutions,220,7,3,2,2,0,559.92,0.0
+2025-05-22,Social Media,LinkedIn Lead Gen,380,25,9,3,1,0,279.52,0.0
+2025-05-22,Email Marketing,Lifecycle Nurture,109,7,4,3,2,0,25.0,0.0
+2025-05-22,Referral,Partner Program,73,3,3,2,1,0,33.04,0.0
+2025-05-22,Direct Traffic,Brand Direct,123,9,5,4,4,4,0.0,15913.35
+2025-05-23,Organic Search,Product Comparison Pages,297,10,5,4,3,2,44.76,7749.77
+2025-05-23,Paid Search,Brand Search,285,10,3,2,0,0,365.66,0.0
+2025-05-23,Social Media,Paid Social Awareness,357,19,8,1,1,0,274.12,0.0
+2025-05-23,Email Marketing,Monthly Newsletter,134,12,5,3,1,1,30.44,3981.86
+2025-05-23,Referral,Customer Referrals,71,3,3,1,1,1,30.91,5264.41
+2025-05-23,Direct Traffic,Brand Direct,136,4,3,0,0,0,0.0,0.0
+2025-05-24,Organic Search,SEO Core Blog,220,7,4,3,3,1,31.18,3305.92
+2025-05-24,Paid Search,Non-Brand Solutions,153,12,5,3,2,0,352.07,0.0
+2025-05-24,Social Media,LinkedIn Lead Gen,247,13,5,2,1,1,192.0,2429.13
+2025-05-24,Email Marketing,Lifecycle Nurture,72,5,4,1,1,1,16.32,5037.88
+2025-05-24,Referral,Partner Program,54,5,5,1,1,1,27.02,5672.62
+2025-05-24,Direct Traffic,Brand Direct,74,4,2,1,1,1,0.0,3856.49
+2025-05-25,Organic Search,Product Comparison Pages,203,5,2,1,0,0,32.34,0.0
+2025-05-25,Paid Search,Brand Search,190,7,2,0,0,0,237.48,0.0
+2025-05-25,Social Media,Paid Social Awareness,207,10,3,1,1,1,158.2,2846.39
+2025-05-25,Email Marketing,Monthly Newsletter,103,13,9,6,6,3,25.12,12654.55
+2025-05-25,Referral,Customer Referrals,36,2,2,1,1,0,16.85,0.0
+2025-05-25,Direct Traffic,Brand Direct,73,0,0,0,0,0,0.0,0.0
+2025-05-26,Organic Search,SEO Core Blog,348,6,1,0,0,0,50.62,0.0
+2025-05-26,Paid Search,Non-Brand Solutions,260,6,5,2,1,0,716.42,0.0
+2025-05-26,Social Media,LinkedIn Lead Gen,413,21,5,2,0,0,282.18,0.0
+2025-05-26,Email Marketing,Lifecycle Nurture,135,9,6,2,1,1,31.05,4608.63
+2025-05-26,Referral,Partner Program,73,7,5,3,2,1,35.26,4853.9
+2025-05-26,Direct Traffic,Brand Direct,124,2,0,0,0,0,0.0,0.0
+2025-05-27,Organic Search,Product Comparison Pages,313,7,3,0,0,0,40.23,0.0
+2025-05-27,Paid Search,Brand Search,286,17,6,3,2,0,314.5,0.0
+2025-05-27,Social Media,Paid Social Awareness,337,14,1,1,0,0,273.91,0.0
+2025-05-27,Email Marketing,Monthly Newsletter,130,7,4,2,1,0,30.26,0.0
+2025-05-27,Referral,Customer Referrals,65,5,2,1,0,0,27.37,0.0
+2025-05-27,Direct Traffic,Brand Direct,143,5,3,1,0,0,0.0,0.0
+2025-05-28,Organic Search,SEO Core Blog,333,14,8,6,3,0,41.65,0.0
+2025-05-28,Paid Search,Non-Brand Solutions,245,10,5,2,0,0,544.73,0.0
+2025-05-28,Social Media,LinkedIn Lead Gen,419,23,5,1,0,0,284.45,0.0
+2025-05-28,Email Marketing,Lifecycle Nurture,144,16,8,6,4,1,29.9,4981.94
+2025-05-28,Referral,Partner Program,85,9,6,4,1,1,41.64,5219.49
+2025-05-28,Direct Traffic,Brand Direct,126,3,1,0,0,0,0.0,0.0
+2025-05-29,Organic Search,Product Comparison Pages,327,14,8,6,4,3,48.14,11801.94
+2025-05-29,Paid Search,Brand Search,282,17,9,2,1,1,303.78,4170.37
+2025-05-29,Social Media,Paid Social Awareness,346,20,4,2,1,0,248.44,0.0
+2025-05-29,Email Marketing,Monthly Newsletter,137,8,6,3,3,1,33.54,6024.16
+2025-05-29,Referral,Customer Referrals,75,6,5,3,2,2,38.2,7983.05
+2025-05-29,Direct Traffic,Brand Direct,137,6,2,2,1,0,0.0,0.0
+2025-05-30,Organic Search,SEO Core Blog,322,17,9,4,1,1,44.1,4306.57
+2025-05-30,Paid Search,Non-Brand Solutions,248,14,6,4,1,0,593.1,0.0
+2025-05-30,Social Media,LinkedIn Lead Gen,380,19,4,1,1,0,281.8,0.0
+2025-05-30,Email Marketing,Lifecycle Nurture,119,6,4,3,3,1,29.55,5139.94
+2025-05-30,Referral,Partner Program,65,5,3,1,0,0,31.31,0.0
+2025-05-30,Direct Traffic,Brand Direct,129,4,2,2,2,0,0.0,0.0
+2025-05-31,Organic Search,Product Comparison Pages,187,7,3,1,1,0,26.58,0.0
+2025-05-31,Paid Search,Brand Search,159,7,2,1,1,0,206.28,0.0
+2025-05-31,Social Media,Paid Social Awareness,209,4,0,0,0,0,143.48,0.0
+2025-05-31,Email Marketing,Monthly Newsletter,93,5,5,2,2,1,18.75,4498.37
+2025-05-31,Referral,Customer Referrals,38,0,0,0,0,0,19.08,0.0
+2025-05-31,Direct Traffic,Brand Direct,91,1,1,0,0,0,0.0,0.0
+2025-06-01,Organic Search,SEO Core Blog,-12,10,8,4,3,1,30.19,4827.39
+2025-06-01,Paid Search,Non-Brand Solutions,146,6,1,1,1,0,325.68,0.0
+2025-06-01,Social Media,LinkedIn Lead Gen,235,10,1,0,0,0,181.25,0.0
+2025-06-01,Email Marketing,Lifecycle Nurture,63,2,1,0,0,0,12.66,0.0
+2025-06-01,Referral,Partner Program,49,1,1,1,0,0,21.53,0.0
+2025-06-01,Direct Traffic,Brand Direct,76,1,0,0,0,0,0.0,0.0
+2025-06-02,Organic Search,Product Comparison Pages,287,6,6,3,2,1,36.79,4604.02
+2025-06-02,Paid Search,Brand Search,233,14,5,2,1,0,249.73,0.0
+2025-06-02,Social Media,Paid Social Awareness,314,10,2,1,0,0,202.59,0.0
+2025-06-02,Email Marketing,Monthly Newsletter,121,4,3,0,0,0,24.84,0.0
+2025-06-02,Referral,Customer Referrals,48,1,1,0,0,0,21.83,0.0
+2025-06-02,Direct Traffic,Brand Direct,97,6,4,1,1,0,0.0,0.0
+2025-06-03,Organic Search,SEO Core Blog,339,16,9,3,1,0,52.57,0.0
+2025-06-03,Paid Search,Non-Brand Solutions,223,7,2,0,0,0,579.15,0.0
+2025-06-03,Social Media,LinkedIn Lead Gen,348,13,2,1,1,0,282.81,0.0
+2025-06-03,Email Marketing,Lifecycle Nurture,116,3,2,2,2,0,27.08,0.0
+2025-06-03,Referral,Partner Program,74,4,4,4,3,1,37.29,6184.29
+2025-06-03,Direct Traffic,Brand Direct,100,5,3,3,2,0,0.0,0.0
+2025-06-04,Organic Search,Product Comparison Pages,273,6,1,0,0,0,36.49,0.0
+2025-06-04,Paid Search,Brand Search,268,12,4,2,1,0,327.51,0.0
+2025-06-04,Social Media,Paid Social Awareness,312,16,2,1,0,0,207.77,0.0
+2025-06-04,Email Marketing,Monthly Newsletter,140,9,7,6,4,2,33.26,8049.84
+2025-06-04,Referral,Customer Referrals,81,5,5,2,2,0,32.41,0.0
+2025-06-04,Direct Traffic,Brand Direct,123,4,1,0,0,0,0.0,0.0
+2025-06-05,Organic Search,SEO Core Blog,309,6,5,4,3,3,42.2,12241.38
+2025-06-05,Paid Search,Non-Brand Solutions,224,13,6,4,3,0,494.6,0.0
+2025-06-05,Social Media,LinkedIn Lead Gen,322,15,6,2,1,0,261.57,0.0
+2025-06-05,Email Marketing,Lifecycle Nurture,133,6,5,2,2,1,28.75,4188.12
+2025-06-05,Referral,Partner Program,74,7,5,2,2,1,30.37,5253.78
+2025-06-05,Direct Traffic,Brand Direct,113,3,2,2,2,1,0.0,4852.49
+2025-06-06,Organic Search,Product Comparison Pages,281,11,7,5,2,0,39.0,0.0
+2025-06-06,Paid Search,Brand Search,280,14,5,1,1,0,319.45,0.0
+2025-06-06,Social Media,Paid Social Awareness,328,14,2,0,0,0,235.82,0.0
+2025-06-06,Email Marketing,Monthly Newsletter,145,13,10,5,3,1,32.68,3956.48
+2025-06-06,Referral,Customer Referrals,71,7,4,4,3,2,33.69,9679.01
+2025-06-06,Direct Traffic,Brand Direct,112,1,1,0,0,0,0.0,0.0
+2025-06-07,Organic Search,SEO Core Blog,186,6,6,3,1,0,25.2,0.0
+2025-06-07,Paid Search,Non-Brand Solutions,129,7,3,1,1,0,333.27,0.0
+2025-06-07,Social media ,LinkedIn Lead Gen,237,6,1,1,0,0,182.46,0.0
+2025-06-07,Email Marketing,Lifecycle Nurture,59,4,2,1,1,0,13.32,0.0
+2025-06-07,Referral,Partner Program,40,3,0,0,0,0,19.45,0.0
+2025-06-07,Direct Traffic,Brand Direct,71,3,1,1,1,0,0.0,0.0
+2025-06-08,Organic Search,Product Comparison Pages,186,5,3,2,0,0,29.43,0.0
+2025-06-08,Paid Search,Brand Search,180,6,3,2,1,1,221.56,4188.89
+2025-06-08,Social Media,Paid Social Awareness,214,10,2,0,0,0,156.44,0.0
+2025-06-08,Email Marketing,Monthly Newsletter,70,5,4,1,1,0,17.49,0.0
+2025-06-08,Referral,Customer Referrals,30,1,1,0,0,0,14.34,0.0
+2025-06-08,Direct Traffic,Brand Direct,64,5,3,1,1,0,0.0,0.0
+2025-06-09,Organic Search,SEO Core Blog,315,10,7,4,2,1,45.31,3685.37
+2025-06-09,Paid Search,Non-Brand Solutions,221,9,2,2,1,0,507.83,0.0
+2025-06-09,Social Media,LinkedIn Lead Gen,357,15,1,0,0,0,250.37,0.0
+2025-06-09,Email Marketing,Lifecycle Nurture,143,10,6,3,1,1,32.8,4111.71
+2025-06-09,referral,Partner Program,65,4,4,2,1,1,30.86,6800.44
+2025-06-09,Direct Traffic,Brand Direct,116,8,2,1,0,0,0.0,0.0
+2025-06-10,Organic Search,Product Comparison Pages,264,12,5,2,1,0,33.39,0.0
+2025-06-10,Paid Search,Brand Search,241,10,6,5,5,3,289.67,15413.56
+2025-06-10,Social Media,Paid Social Awareness,332,7,1,1,0,0,224.22,0.0
+2025-06-10,Email Marketing,Monthly Newsletter,138,15,9,6,5,1,28.43,3552.59
+2025-06-10,Referral,Customer Referrals,67,3,1,1,1,1,33.97,4100.41
+2025-06-10,Direct Traffic,Brand Direct,113,4,2,1,1,0,0.0,0.0
+2025-06-11,Organic Search,SEO Core Blog,306,8,5,3,2,1,44.46,4315.04
+2025-06-11,Paid Search,Non-Brand Solutions,244,19,10,4,3,0,642.32,0.0
+2025-06-11,Social Media,,377,17,4,2,0,0,264.22,0.0
+2025-06-11,Email Marketing,Lifecycle Nurture,126,6,5,4,3,2,27.59,9689.59
+2025-06-11,Referral,Partner Program,81,4,4,3,3,1,36.99,6797.87
+2025-06-11,Direct Traffic,Brand Direct,125,3,1,0,0,0,0.0,0.0
+2025-06-12,Organic Search,Product Comparison Pages,265,7,5,3,2,1,41.53,4144.37
+2025-06-12,Paid Search,Brand Search,282,14,5,2,1,1,300.12,4628.35
+2025-06-12,Social Media,Paid Social Awareness,303,12,1,0,0,0,214.17,0.0
+2025-06-12,Email Marketing,Monthly Newsletter,156,8,6,3,1,0,34.77,0.0
+2025-06-12,Referral,Customer Referrals,57,2,1,1,1,1,28.73,4736.28
+2025-06-12,Direct Traffic,Brand Direct,101,3,1,1,1,0,0.0,0.0
+2025-06-13,Organic Search,SEO Core Blog,312,11,5,2,1,1,39.42,4534.71
+2025-06-13,Paid Search,Non-Brand Solutions,238,5,5,5,3,2,562.19,8440.71
+2025-06-13,Social Media,LinkedIn Lead Gen,381,8,2,0,0,0,269.37,0.0
+2025-06-13,Email Marketing,Lifecycle Nurture,119,5,3,2,1,1,27.79,5276.88
+2025-06-13,Referral,Partner Program,69,4,4,3,2,0,30.48,0.0
+2025-06-13,Direct Traffic,Brand Direct,123,11,7,6,4,1,0.0,3658.31
+2025-06-14,Organic Search,Product Comparison Pages,192,9,4,2,2,0,26.51,0.0
+2025-06-14,Paid Search,Brand Search,176,3,2,1,1,0,229.72,0.0
+2025-06-14,Social Media,Paid Social Awareness,185,3,3,1,1,0,150.14,0.0
+2025-06-14,Email Marketing,Monthly Newsletter,82,5,4,1,1,0,16.69,0.0
+2025-06-14,Referral,Customer Referrals,33,1,1,1,1,1,16.36,5209.19
+2025-06-14,Direct Traffic,Brand Direct,76,3,2,2,2,1,0.0,3653.94
+2025-06-15,Organic Search,SEO Core Blog,175,12,6,3,3,0,24.81,0.0
+2025-06-15,Paid Search,Non-Brand Solutions,160,11,2,0,0,0,414.57,0.0
+2025-06-15,Social Media,LinkedIn Lead Gen,243,9,4,1,1,0,159.7,0.0
+2025-06-15,Email Marketing,Lifecycle Nurture,82,8,8,4,3,0,19.26,0.0
+2025-06-15,Referral,Partner Program,36,0,0,0,0,0,14.86,0.0
+2025-06-15,Direct Traffic,Brand Direct,84,1,1,0,0,0,0.0,0.0
+2025-06-16,Organic Search,Product Comparison Pages,280,14,10,7,3,1,41.56,3789.33
+2025-06-16,Paid Search,Brand Search,249,14,4,1,1,0,301.76,0.0
+2025-06-16,Social Media,Paid Social Awareness,312,15,6,1,1,0,228.82,0.0
+2025-06-16,Email Marketing,Monthly Newsletter,136,8,5,4,4,1,28.42,4273.88
+2025-06-16,Referral,Customer Referrals,69,4,2,1,0,0,28.15,0.0
+2025-06-16,Direct Traffic,Brand Direct,131,2,2,0,0,0,0.0,0.0
+2025-06-17,Organic Search,SEO Core Blog,320,9,3,0,0,0,51.0,0.0
+2025-06-17,Paid Search,Non-Brand Solutions,196,9,6,4,3,0,441.8,0.0
+2025-06-17,Social Media,LinkedIn Lead Gen,347,18,5,2,1,0,257.9,0.0
+2025-06-17,Email Marketing,Lifecycle Nurture,128,8,7,4,3,1,29.7,4715.74
+2025-06-17,Referral,Partner Program,78,7,6,4,2,2,36.64,12002.5
+2025-06-17,Direct Traffic,Brand Direct,105,3,1,1,0,0,0.0,0.0
+2025-06-18,Organic Search,Product Comparison Pages,276,7,4,4,2,1,40.46,3884.63
+2025-06-18,Paid Search,Brand Search,249,11,6,2,1,0,317.21,0.0
+2025-06-18,Social Media,Paid Social Awareness,304,9,2,0,0,0,240.59,0.0
+2025-06-18,Email Marketing,Monthly Newsletter,148,7,3,2,1,1,33.47,4744.01
+2025-06-18,Referral,Customer Referrals,64,2,1,1,0,0,26.96,0.0
+2025-06-18,Direct Traffic,Brand Direct,116,7,4,3,3,2,0.0,7376.28
+2025-06-19,Organic Search,SEO Core Blog,332,15,6,3,1,0,42.16,0.0
+2025-06-19,Paid Search,Non-Brand Solutions,215,15,7,4,2,0,540.09,0.0
+2025-06-19,Social Media,LinkedIn Lead Gen,360,20,5,2,1,0,257.17,0.0
+2025-06-19,Email Marketing,Lifecycle Nurture,128,4,2,1,0,0,27.78,0.0
+2025-06-19,Referral,Partner Program,60,3,2,0,0,0,26.22,0.0
+2025-06-19,Direct Traffic,Brand Direct,106,8,3,2,1,0,0.0,0.0
+2025-06-20,Organic Search,Product Comparison Pages,278,10,5,4,2,1,43.07,3920.16
+2025-06-20,Paid Search,Brand Search,257,18,9,5,1,0,318.1,0.0
+2025-06-20,Social Media,Paid Social Awareness,326,16,2,1,1,0,223.37,0.0
+2025-06-20,Email Marketing,Monthly Newsletter,148,15,9,6,5,4,32.37,17328.24
+2025-06-20,Referral,Customer Referrals,65,4,3,1,1,0,26.76,0.0
+2025-06-20,Direct Traffic,Brand Direct,125,3,2,0,0,0,0.0,0.0
+2025-06-21,Organic Search,SEO Core Blog,195,5,4,3,3,0,28.33,0.0
+2025-06-21,Paid Search,Non-Brand Solutions,138,6,3,2,0,0,308.02,0.0
+2025-06-21,Social media ,LinkedIn Lead Gen,229,5,1,1,0,0,179.68,0.0
+2025-06-21,Email Marketing,Lifecycle Nurture,80,6,3,2,1,0,17.07,0.0
+2025-06-21,Referral,Partner Program,42,3,3,2,2,0,17.1,0.0
+2025-06-21,Direct Traffic,Brand Direct,60,3,1,1,0,0,0.0,0.0
+2025-06-22,Organic Search,Product Comparison Pages,169,7,6,3,3,1,23.32,3463.46
+2025-06-22,Paid Search,Brand Search,187,6,4,1,1,0,213.17,0.0
+2025-06-22,Social Media,Paid Social Awareness,211,4,1,0,0,0,144.34,0.0
+2025-06-22,Email Marketing,Monthly Newsletter,92,3,3,1,0,0,20.89,0.0
+2025-06-22,Referral,Customer Referrals,41,3,2,1,1,2,19.27,0.0
+2025-06-22,Direct Traffic,Brand Direct,85,3,1,0,0,0,0.0,0.0
+2025-06-23,Organic Search,SEO Core Blog,329,19,13,7,5,1,51.95,3476.89
+2025-06-23,Paid Search,Non-Brand Solutions,220,7,3,2,2,0,526.69,0.0
+2025-06-23,Social Media,LinkedIn Lead Gen,368,11,5,2,1,1,248.49,2914.95
+2025-06-23,Email Marketing,Lifecycle Nurture,121,4,2,2,0,0,27.79,0.0
+2025-06-23,Referral,Partner Program,52,4,2,2,1,1,21.52,5554.37
+2025-06-23,Direct Traffic,Brand Direct,133,5,3,3,2,1,0.0,4397.98
+2025-06-24,Organic Search,Product Comparison Pages,301,10,3,1,1,0,43.55,0.0
+2025-06-24,Paid Search,Brand Search,253,11,6,1,0,0,313.91,0.0
+2025-06-24,Social Media,Paid Social Awareness,331,11,2,0,0,0,267.61,0.0
+2025-06-24,Email Marketing,Monthly Newsletter,138,10,4,3,3,0,27.32,0.0
+2025-06-24,Referral,Customer Referrals,67,4,1,1,0,0,29.26,0.0
+2025-06-24,Direct Traffic,Brand Direct,123,6,3,2,0,0,0.0,0.0
+2025-06-25,Organic Search,SEO Core Blog,316,11,8,5,2,1,48.04,4021.01
+2025-06-25,Paid Search,Non-Brand Solutions,230,8,3,1,0,0,500.87,0.0
+2025-06-25,Social Media,LinkedIn Lead Gen,332,9,1,1,0,0,253.41,0.0
+2025-06-25,Email Marketing,Lifecycle Nurture,138,7,5,4,3,1,33.35,3993.71
+2025-06-25,Referral,Partner Program,72,5,3,2,2,1,36.83,5340.1
+2025-06-25,Direct Traffic,Brand Direct,108,3,2,1,1,0,0.0,0.0
+2025-06-26,Organic Search,Product Comparison Pages,274,8,3,3,1,1,34.72,3080.27
+2025-06-26,Paid Search,Brand Search,241,15,7,6,2,0,264.18,0.0
+2025-06-26,Social Media,Paid Social Awareness,306,11,2,1,1,0,241.28,0.0
+2025-06-26,Email Marketing,Monthly Newsletter,114,5,4,1,0,0,26.78,0.0
+2025-06-26,Referral,Customer Referrals,63,4,3,1,1,0,30.56,0.0
+2025-06-26,Direct Traffic,Brand Direct,114,1,1,0,0,0,0.0,0.0
+2025-06-27,Organic Search,SEO Core Blog,318,13,9,7,6,0,40.39,0.0
+2025-06-27,Paid Search,Non-Brand Solutions,247,13,4,2,0,0,563.76,0.0
+2025-06-27,Social Media,LinkedIn Lead Gen,375,11,4,1,1,0,258.55,0.0
+2025-06-27,Email Marketing,Lifecycle Nurture,132,5,4,0,0,0,26.7,0.0
+2025-06-27,Referral,Partner Program,75,7,4,2,2,0,29.9,0.0
+2025-06-27,Direct Traffic,Brand Direct,107,2,2,1,0,0,0.0,0.0
+2025-06-28,Organic Search,Product Comparison Pages,162,3,2,2,2,0,21.04,0.0
+2025-06-28,Paid Search,Brand Search,170,4,2,2,1,0,216.29,0.0
+2025-06-28,Social Media,Paid Social Awareness,218,11,2,0,0,0,155.28,0.0
+2025-06-28,Email Marketing,Monthly Newsletter,84,9,6,4,4,2,19.2,9116.5
+2025-06-28,Referral,Customer Referrals,44,3,2,2,2,1,20.78,3217.96
+2025-06-28,Direct Traffic,Brand Direct,66,1,0,0,0,0,0.0,0.0
+2025-06-29,Organic Search,SEO Core Blog,187,13,5,2,1,1,23.15,3235.21
+2025-06-29,Paid Search,Non-Brand Solutions,152,6,1,0,0,0,377.15,0.0
+2025-06-29,Social Media,LinkedIn Lead Gen,238,11,3,0,0,0,178.42,0.0
+2025-06-29,Email Marketing,Lifecycle Nurture,95,6,4,0,0,0,19.7,0.0
+2025-06-29,Referral,Partner Program,53,2,2,2,1,1,26.98,5323.22
+2025-06-29,Direct Traffic,Brand Direct,77,1,0,0,0,0,0.0,0.0
+2025-06-30,Organic Search,Product Comparison Pages,284,11,7,4,4,0,43.03,0.0
+2025-06-30,Paid Search,Brand Search,269,6,2,1,1,0,341.94,0.0
+2025-06-30,Social Media,Paid Social Awareness,332,7,0,0,0,0,220.12,0.0
+2025-06-30,Email Marketing,Monthly Newsletter,152,12,7,4,2,0,30.16,0.0
+2025-06-30,Referral,Customer Referrals,63,0,0,0,0,0,27.16,0.0
+2025-06-30,Direct Traffic,Brand Direct,109,4,4,4,1,0,0.0,0.0
+2025-07-01,Organic Search,SEO Core Blog,303,10,7,3,2,1,48.3,4009.61
+2025-07-01,Paid Search,Non-Brand Solutions,226,5,1,1,1,0,584.66,0.0
+2025-07-01,Social Media,LinkedIn Lead Gen,299,11,1,0,0,0,230.7,0.0
+2025-07-01,Email Marketing,Lifecycle Nurture,101,9,6,4,1,0,21.54,0.0
+2025-07-01,Referral,Partner Program,89,6,4,3,3,0,39.39,0.0
+2025-07-01,Direct Traffic,Brand Direct,117,7,5,2,2,0,0.0,0.0
+2025-07-02,Organic Search,Product Comparison Pages,256,11,9,5,2,0,38.41,0.0
+2025-07-02,Paid Search,Brand Search,220,12,3,2,1,1,245.66,5058.03
+2025-07-02,Social Media,Paid Social Awareness,276,14,2,2,1,0,206.88,0.0
+2025-07-02,Email Marketing,Monthly Newsletter,122,5,2,1,1,0,29.08,0.0
+2025-07-02,Referral,Customer Referrals,53,2,2,0,0,0,23.1,0.0
+2025-07-02,Direct Traffic,Brand Direct,90,3,2,2,1,0,0.0,0.0
+2025-07-03,Organic Search,SEO Core Blog,295,7,4,2,2,0,46.84,0.0
+2025-07-03,Paid Search,Non-Brand Solutions,192,10,4,1,0,0,421.38,0.0
+2025-07-03,Social Media,LinkedIn Lead Gen,307,18,1,1,1,0,202.76,0.0
+2025-07-03,Email Marketing,Lifecycle Nurture,105,3,2,1,0,0,25.48,0.0
+2025-07-03,Referral,Partner Program,62,4,3,2,1,0,29.32,0.0
+2025-07-03,Direct Traffic,Brand Direct,110,3,2,1,1,0,0.0,0.0
+2025-07-04,Organic Search,Product Comparison Pages,238,13,8,5,3,0,30.03,0.0
+2025-07-04,Paid Search,Brand Search,248,14,4,3,0,0,284.86,0.0
+2025-07-04,Social Media,Paid Social Awareness,270,8,1,0,0,0,214.28,0.0
+2025-07-04,Email Marketing,Monthly Newsletter,111,7,5,3,3,2,23.18,8113.86
+2025-07-04,Referral,Customer Referrals,55,4,4,3,3,1,25.51,4129.97
+2025-07-04,Direct Traffic,Brand Direct,109,7,2,0,0,0,0.0,0.0
+2025-07-05,Organic Search,SEO Core Blog,183,3,2,1,1,0,25.16,0.0
+2025-07-05,Paid Search,Non-Brand Solutions,125,3,0,0,0,0,295.89,0.0
+2025-07-05,Social Media,LinkedIn Lead Gen,193,3,0,0,0,0,125.73,0.0
+2025-07-05,Email Marketing,Lifecycle Nurture,69,2,0,0,0,0,13.99,0.0
+2025-07-05,Referral,Partner Program,36,2,2,2,2,0,17.13,0.0
+2025-07-05,Direct Traffic,Brand Direct,73,2,2,1,1,1,0.0,4727.31
+2025-07-06,Organic Search,Product Comparison Pages,160,7,4,2,0,0,24.72,0.0
+2025-07-06,Paid Search,Brand Search,148,7,5,2,0,0,168.62,0.0
+2025-07-06,Social Media,Paid Social Awareness,169,7,1,0,0,0,128.03,0.0
+2025-07-06,Email Marketing,Monthly Newsletter,75,9,5,2,1,0,17.07,0.0
+2025-07-06,Referral,Customer Referrals,41,4,3,2,1,1,17.43,5308.34
+2025-07-06,Direct Traffic,Brand Direct,48,1,1,1,1,0,0.0,0.0
+2025-07-07,Organic Search,SEO Core Blog,296,11,6,1,0,0,39.3,0.0
+2025-07-07,Paid Search,Non-Brand Solutions,231,7,3,1,0,0,504.27,0.0
+2025-07-07,Social Media,LinkedIn Lead Gen,329,17,4,1,1,0,254.4,0.0
+2025-07-07,Email Marketing,Lifecycle Nurture,94,9,5,4,3,2,19.9,10578.54
+2025-07-07,Referral,Partner Program,66,4,4,2,0,0,28.91,0.0
+2025-07-07,Direct Traffic,Brand Direct,104,4,1,0,0,0,0.0,0.0
+2025-07-08,Organic Search,,245,8,4,0,0,0,38.21,0.0
+2025-07-08,Paid Search,Brand Search,248,17,8,4,3,1,275.71,3452.85
+2025-07-08,Social Media,Paid Social Awareness,297,15,3,1,0,0,236.74,0.0
+2025-07-08,Email Marketing,Monthly Newsletter,129,8,5,3,2,1,27.37,5264.47
+2025-07-08,Referral,Customer Referrals,61,4,2,1,0,0,30.53,0.0
+2025-07-08,Direct Traffic,Brand Direct,115,2,2,2,1,1,0.0,4227.21
+2025-07-09,Organic Search,SEO Core Blog,298,13,4,1,0,0,47.11,0.0
+2025-07-09,Paid Search,Non-Brand Solutions,205,11,4,1,0,0,476.08,0.0
+2025-07-09,Social Media,LinkedIn Lead Gen,362,16,8,1,0,0,244.37,0.0
+2025-07-09,Email Marketing,Lifecycle Nurture,116,7,5,3,2,1,26.95,3716.79
+2025-07-09,Referral,Partner Program,80,9,7,5,2,0,38.34,0.0
+2025-07-09,Direct Traffic,Brand Direct,102,3,1,1,1,0,0.0,0.0
+2025-07-10,Organic Search,Product Comparison Pages,263,12,6,3,1,1,41.37,3879.15
+2025-07-10,Paid Search,Brand Search,203,15,7,3,3,0,217.93,0.0
+2025-07-10,Social Media,Paid Social Awareness,303,12,4,2,1,0,218.16,0.0
+2025-07-10,Email Marketing,Monthly Newsletter,122,7,4,3,1,0,24.21,0.0
+2025-07-10,Referral,Customer Referrals,59,4,3,2,2,1,24.0,5862.1
+2025-07-10,Direct Traffic,Brand Direct,119,2,1,1,1,0,0.0,0.0
+2025-07-11,Organic Search,SEO Core Blog,313,10,6,3,1,2,48.84,0.0
+2025-07-11,Paid Search,Non-Brand Solutions,199,13,7,4,3,1,451.46,4383.81
+2025-07-11,Social Media,LinkedIn Lead Gen,350,14,4,1,1,0,272.89,0.0
+2025-07-11,Email Marketing,Lifecycle Nurture,117,13,8,5,3,2,26.29,9931.23
+2025-07-11,Referral,Partner Program,62,2,1,1,1,1,26.87,5884.26
+2025-07-11,Direct Traffic,Brand Direct,94,4,4,2,0,0,0.0,0.0
+2025-07-12,Organic Search,Product Comparison Pages,171,10,6,2,0,0,21.78,0.0
+2025-07-12,Paid Search,Brand Search,123,6,2,1,0,0,151.5,0.0
+2025-07-12,Social Media,Paid Social Awareness,175,7,0,0,0,0,121.55,0.0
+2025-07-12,Email Marketing,Monthly Newsletter,86,5,4,2,1,0,16.93,0.0
+2025-07-12,Referral,Customer Referrals,26,1,1,1,0,0,11.01,0.0
+2025-07-12,Direct Traffic,Brand Direct,72,5,2,0,0,0,0.0,0.0
+2025-07-13,Organic Search,SEO Core Blog,185,3,2,1,1,1,28.73,3430.2
+2025-07-13,Paid Search,Non-Brand Solutions,128,4,2,0,0,0,336.69,0.0
+2025-07-13,Social Media,LinkedIn Lead Gen,219,8,1,1,1,0,174.99,0.0
+2025-07-13,Email Marketing,Lifecycle Nurture,58,4,2,2,2,2,12.63,10549.94
+2025-07-13,Referral,Partner Program,36,5,3,2,1,1,15.67,6285.87
+2025-07-13,Direct Traffic,Brand Direct,70,5,2,2,2,0,0.0,0.0
+2025-07-14,Organic Search,Product Comparison Pages,272,10,6,4,4,3,42.05,12878.81
+2025-07-14,Paid Search,Brand Search,216,7,2,0,0,0,228.29,0.0
+2025-07-14,Social Media,Paid Social Awareness,278,17,7,2,2,0,190.9,0.0
+2025-07-14,Email Marketing,Monthly Newsletter,129,9,5,4,3,1,25.36,3835.42
+2025-07-14,Referral,Customer Referrals,57,5,3,3,3,2,27.5,10907.87
+2025-07-14,Direct Traffic,Brand Direct,100,4,4,3,1,1,0.0,4300.53
+2025-07-15,Organic Search,SEO Core Blog,277,9,7,6,4,1,41.08,4821.82
+2025-07-15,Paid Search,Non-Brand Solutions,229,8,3,2,2,0,542.85,0.0
+2025-07-15,Social Media,,345,16,7,2,0,0,235.62,0.0
+2025-07-15,Email Marketing,Lifecycle Nurture,102,8,5,2,2,0,25.21,0.0
+2025-07-15,Referral,Partner Program,64,1,0,0,0,0,28.72,0.0
+2025-07-15,Direct Traffic,Brand Direct,118,5,2,1,1,0,0.0,0.0
+2025-07-16,Organic Search,Product Comparison Pages,229,12,8,1,1,0,35.95,0.0
+2025-07-16,Paid Search,Brand Search,240,12,3,3,0,0,289.22,0.0
+2025-07-16,Social Media,Paid Social Awareness,298,13,1,0,0,0,205.63,0.0
+2025-07-16,Email Marketing,Monthly Newsletter,114,10,5,4,4,1,28.02,5513.92
+2025-07-16,Referral,Customer Referrals,61,3,3,3,3,2,28.54,11269.01
+2025-07-16,Direct Traffic,Brand Direct,118,3,0,0,0,0,0.0,0.0
+2025-07-17,Organic Search,SEO Core Blog,308,13,8,2,2,1,40.45,3946.65
+2025-07-17,Paid Search,Non-Brand Solutions,183,10,4,3,1,0,447.11,0.0
+2025-07-17,Social Media,LinkedIn Lead Gen,312,9,3,2,2,1,211.09,2842.35
+2025-07-17,Email Marketing,Lifecycle Nurture,104,4,2,2,1,1,26.0,4768.85
+2025-07-17,Referral,Partner Program,75,5,5,3,2,1,32.48,5150.19
+2025-07-17,Direct Traffic,Brand Direct,111,5,4,1,1,0,0.0,0.0
+2025-07-18,Organic Search,Product Comparison Pages,252,5,4,3,2,1,31.19,5251.73
+2025-07-18,Paid Search,Brand Search,219,7,3,3,1,0,278.22,0.0
+2025-07-18,Social Media,Paid Social Awareness,303,11,4,3,2,1,231.73,2853.25
+2025-07-18,Email Marketing,Monthly Newsletter,138,16,10,7,5,2,32.16,10857.45
+2025-07-18,Referral,Customer Referrals,72,1,0,0,0,0,28.8,0.0
+2025-07-18,Direct Traffic,Brand Direct,101,4,3,2,0,0,0.0,0.0
+2025-07-19,Organic Search,SEO Core Blog,184,4,2,1,1,0,26.07,0.0
+2025-07-19,Paid Search,Non-Brand Solutions,142,9,4,1,1,1,390.04,4913.68
+2025-07-19,Social Media,LinkedIn Lead Gen,201,6,1,0,0,0,135.05,0.0
+2025-07-19,Email Marketing,Lifecycle Nurture,77,3,2,1,0,0,15.29,0.0
+2025-07-19,Referral,Partner Program,48,0,0,0,0,0,22.13,0.0
+2025-07-19,Direct Traffic,Brand Direct,70,1,0,0,0,0,0.0,0.0
+2025-07-20,Organic Search,Product Comparison Pages,179,8,3,2,1,1,25.97,5072.95
+2025-07-20,Paid Search,Brand Search,158,7,3,1,1,1,160.47,3761.58
+2025-07-20,Social Media,Paid Social Awareness,182,8,0,0,0,0,135.2,0.0
+2025-07-20,Email Marketing,Monthly Newsletter,76,7,6,2,1,0,18.6,0.0
+2025-07-20,Referral,Customer Referrals,35,2,2,2,2,0,15.66,0.0
+2025-07-20,Direct Traffic,Brand Direct,61,3,2,1,1,0,0.0,0.0
+2025-07-21,Organic Search,SEO Core Blog,280,6,4,4,3,2,43.35,8294.54
+2025-07-21,Paid Search,Non-Brand Solutions,218,6,0,0,0,0,576.19,0.0
+2025-07-21,Social Media,LinkedIn Lead Gen,305,15,5,2,1,1,216.98,4156.16
+2025-07-21,Email Marketing,Lifecycle Nurture,94,9,7,5,3,1,21.65,4470.19
+2025-07-21,Referral,Partner Program,66,1,0,0,0,0,28.05,0.0
+2025-07-21,Direct Traffic,Brand Direct,117,5,3,2,1,0,0.0,0.0
+2025-07-22,Organic Search,Product Comparison Pages,246,6,6,5,4,3,36.12,11347.05
+2025-07-22,Paid Search,Brand Search,257,14,5,3,2,0,278.14,0.0
+2025-07-22,Social Media,Paid Social Awareness,270,12,4,2,1,0,213.6,0.0
+2025-07-22,Email Marketing,Monthly Newsletter,108,7,4,2,1,1,26.23,3066.75
+2025-07-22,Referral,Customer Referrals,59,2,2,1,1,1,25.76,6699.6
+2025-07-22,Direct Traffic,Brand Direct,101,1,1,1,1,1,0.0,3599.8
+2025-07-23,Organic Search,SEO Core Blog,319,7,2,1,0,0,47.52,0.0
+2025-07-23,Paid Search,Non-Brand Solutions,199,10,5,1,1,0,478.69,0.0
+2025-07-23,Social Media,LinkedIn Lead Gen,353,10,3,0,0,0,246.04,0.0
+2025-07-23,Email Marketing,Lifecycle Nurture,122,9,4,2,2,2,27.42,9489.88
+2025-07-23,Referral,Partner Program,72,2,2,2,1,0,34.54,0.0
+2025-07-23,Direct Traffic,Brand Direct,111,3,2,0,0,0,0.0,0.0
+2025-07-24,Organic Search,Product Comparison Pages,237,8,4,1,0,0,35.34,0.0
+2025-07-24,Paid Search,Brand Search,246,11,6,2,1,0,311.45,0.0
+2025-07-24,Social Media,,277,17,4,3,1,0,183.03,0.0
+2025-07-24,Email Marketing,Monthly Newsletter,137,13,9,4,2,1,30.95,3651.14
+2025-07-24,Referral,Customer Referrals,53,3,3,2,0,0,26.95,0.0
+2025-07-24,Direct Traffic,Brand Direct,101,7,5,2,1,0,0.0,0.0
+2025-07-25,Organic Search,SEO Core Blog,271,9,6,3,1,1,37.15,3426.36
+2025-07-25,Paid Search,Non-Brand Solutions,200,7,4,2,1,1,459.39,4350.62
+2025-07-25,Social Media,LinkedIn Lead Gen,302,9,3,0,0,0,199.85,0.0
+2025-07-25,Email Marketing,Lifecycle Nurture,112,8,6,3,3,2,23.22,10223.79
+2025-07-25,Referral,Partner Program,63,5,3,2,2,0,27.26,0.0
+2025-07-25,Direct Traffic,Brand Direct,115,4,3,3,2,1,0.0,4533.19
+2025-07-26,Organic Search,Product Comparison Pages,165,9,3,2,2,0,25.53,0.0
+2025-07-26,Paid Search,Brand Search,142,7,2,0,0,0,183.67,0.0
+2025-07-26,Social Media,Paid Social Awareness,184,2,0,0,0,0,117.51,0.0
+2025-07-26,Email Marketing,Monthly Newsletter,66,2,1,1,0,0,16.46,0.0
+2025-07-26,Referral,Customer Referrals,44,5,4,4,3,0,21.16,0.0
+2025-07-26,Direct Traffic,Brand Direct,68,0,0,0,0,0,0.0,0.0
+2025-07-27,Organic Search,SEO Core Blog,172,4,1,1,1,1,22.99,4820.27
+2025-07-27,Paid Search,Non-Brand Solutions,147,6,3,1,1,0,324.07,0.0
+2025-07-27,Social Media,LinkedIn Lead Gen,238,5,1,1,0,0,161.13,0.0
+2025-07-27,Email Marketing,Lifecycle Nurture,71,6,3,2,1,0,16.1,0.0
+2025-07-27,Referral,Partner Program,53,2,2,2,2,2,25.22,10838.98
+2025-07-27,Direct Traffic,Brand Direct,69,4,3,1,0,0,0.0,0.0
+2025-07-28,Organic Search,Product Comparison Pages,213,7,2,2,2,1,27.2,5217.13
+2025-07-28,Paid Search,Brand Search,230,8,5,4,3,0,280.01,0.0
+2025-07-28,Social Media,Paid Social Awareness,296,8,1,1,1,0,211.34,0.0
+2025-07-28,Email Marketing,Monthly Newsletter,139,9,5,3,1,0,33.19,0.0
+2025-07-28,Referral,Customer Referrals,67,6,4,3,2,2,32.02,9808.22
+2025-07-28,Direct Traffic,Brand Direct,102,6,2,0,0,0,0.0,0.0
+2025-07-29,Organic Search,SEO Core Blog,271,13,8,4,2,1,33.96,4258.34
+2025-07-29,Paid Search,Non-Brand Solutions,175,5,3,2,1,0,410.87,0.0
+2025-07-29,Social Media,LinkedIn Lead Gen,309,9,3,1,1,0,247.58,0.0
+2025-07-29,Email Marketing,Lifecycle Nurture,107,9,6,3,2,0,25.59,0.0
+2025-07-29,Referral,Partner Program,84,4,2,2,2,1,35.52,5209.94
+2025-07-29,Direct Traffic,Brand Direct,90,1,0,0,0,0,0.0,0.0
+2025-07-30,Organic Search,Product Comparison Pages,254,7,2,0,0,0,38.46,0.0
+2025-07-30,Paid Search,Brand Search,220,9,4,1,0,0,236.8,0.0
+2025-07-30,Social Media,Paid Social Awareness,296,14,3,1,1,0,190.64,0.0
+2025-07-30,Email Marketing,Monthly Newsletter,157,13,9,5,4,1,38.94,4559.45
+2025-07-30,Referral,Customer Referrals,66,9,5,5,3,2,30.96,9643.46
+2025-07-30,Direct Traffic,Brand Direct,94,0,0,0,0,0,0.0,0.0
+2025-07-31,Organic Search,SEO Core Blog,297,6,3,1,1,0,42.61,0.0
+2025-07-31,Paid Search,Non-Brand Solutions,208,7,2,1,1,1,475.36,5610.42
+2025-07-31,Social Media,LinkedIn Lead Gen,327,11,0,0,0,0,240.78,0.0
+2025-07-31,Email Marketing,Lifecycle Nurture,109,7,4,1,0,0,25.59,0.0
+2025-07-31,Referral,Partner Program,62,1,1,0,0,0,25.6,0.0
+2025-07-31,Direct Traffic,Brand Direct,107,2,1,1,0,0,0.0,0.0
+2025-08-01,Organic Search,Product Comparison Pages,243,11,7,4,1,1,32.09,4984.41
+2025-08-01,Paid Search,Brand Search,259,12,3,3,1,0,264.3,0.0
+2025-08-01,Social Media,Paid Social Awareness,310,17,3,0,0,0,205.74,0.0
+2025-08-01,Email Marketing,Monthly Newsletter,125,11,11,9,4,2,28.71,10556.37
+2025-08-01,Referral,Customer Referrals,58,4,4,3,1,1,28.07,4436.87
+2025-08-01,Direct Traffic,Brand Direct,99,6,4,3,1,0,0.0,0.0
+2025-08-02,Organic Search,SEO Core Blog,223,8,4,4,2,1,30.36,3629.62
+2025-08-02,Paid Search,Non-Brand Solutions,143,6,2,1,1,0,354.83,0.0
+2025-08-02,Social Media,LinkedIn Lead Gen,208,10,3,0,0,0,158.07,0.0
+2025-08-02,Email Marketing,Lifecycle Nurture,58,2,1,1,1,0,11.27,0.0
+2025-08-02,Referral,Partner Program,43,5,5,3,1,1,20.64,4289.37
+2025-08-02,Direct Traffic,Brand Direct,74,0,0,0,0,0,0.0,0.0
+2025-08-03,Organic Search,Product Comparison Pages,135,6,1,0,0,0,19.0,0.0
+2025-08-03,Paid Search,Brand Search,150,9,4,2,1,1,156.76,3713.99
+2025-08-03,Social Media,Paid Social Awareness,179,3,0,0,0,0,142.81,0.0
+2025-08-03,Email Marketing,Monthly Newsletter,99,7,6,5,4,3,21.15,12032.1
+2025-08-03,Referral,Customer Referrals,43,7,3,0,0,0,20.32,0.0
+2025-08-03,Direct Traffic,Brand Direct,55,1,1,1,0,0,0.0,0.0
+2025-08-04,Organic Search,SEO Core Blog,304,14,12,8,5,3,38.44,15697.66
+2025-08-04,Paid Search,Non-Brand Solutions,217,12,4,0,0,0,535.7,0.0
+2025-08-04,Social Media,LinkedIn Lead Gen,315,20,0,0,0,0,233.08,0.0
+2025-08-04,Email Marketing,Lifecycle Nurture,99,11,8,3,1,0,24.26,0.0
+2025-08-04,Referral,Partner Program,55,6,4,4,3,3,23.8,15701.9
+2025-08-04,Direct Traffic,Brand Direct,115,4,2,2,1,1,0.0,3531.11
+2025-08-05,Organic Search,Product Comparison Pages,241,7,4,3,1,0,38.25,0.0
+2025-08-05,Paid Search,Brand Search,236,8,4,2,1,0,271.9,0.0
+2025-08-05,Social Media,Paid Social Awareness,318,8,2,0,0,0,210.65,0.0
+2025-08-05,Email Marketing,Monthly Newsletter,135,8,2,1,1,0,31.92,0.0
+2025-08-05,Referral,Customer Referrals,59,2,2,1,1,0,26.4,0.0
+2025-08-05,Direct Traffic,Brand Direct,115,2,1,0,0,0,0.0,0.0
+2025-08-06,Organic Search,SEO Core Blog,278,12,3,0,0,0,40.58,0.0
+2025-08-06,Paid Search,Non-Brand Solutions,212,7,2,2,1,1,523.39,5328.32
+2025-08-06,Social Media,LinkedIn Lead Gen,326,13,5,2,2,0,265.17,0.0
+2025-08-06,Email Marketing,Lifecycle Nurture,126,9,7,5,1,1,26.42,3846.49
+2025-08-06,Referral,Partner Program,48,2,2,2,2,1,22.92,6893.13
+2025-08-06,Direct Traffic,Brand Direct,116,0,0,0,0,0,0.0,0.0
+2025-08-07,Organic Search,Product Comparison Pages,265,15,11,8,7,5,39.34,24070.28
+2025-08-07,Paid Search,Brand Search,225,15,7,2,1,1,290.24,4388.89
+2025-08-07,Social Media,Paid Social Awareness,301,11,2,1,0,0,213.77,0.0
+2025-08-07,Email Marketing,Monthly Newsletter,134,6,4,3,2,0,27.47,0.0
+2025-08-07,Referral,Customer Referrals,54,1,1,0,0,0,22.99,0.0
+2025-08-07,Direct Traffic,Brand Direct,134,4,1,1,1,1,0.0,5005.23
+2025-08-08,Organic Search,SEO Core Blog,292,14,7,2,1,0,36.28,0.0
+2025-08-08,Paid Search,Non-Brand Solutions,194,14,5,5,3,1,449.7,3187.67
+2025-08-08,Social Media,LinkedIn Lead Gen,328,11,3,2,1,0,238.68,0.0
+2025-08-08,Email Marketing,Lifecycle Nurture,101,8,5,3,2,1,22.06,4895.29
+2025-08-08,Referral,Partner Program,60,2,2,0,0,0,27.62,0.0
+2025-08-08,Direct Traffic,Brand Direct,122,2,1,0,0,0,0.0,0.0
+2025-08-09,Organic Search,Product Comparison Pages,176,6,4,2,0,0,26.85,0.0
+2025-08-09,Paid Search,Brand Search,132,3,1,0,0,0,165.85,0.0
+2025-08-09,Social Media,Paid Social Awareness,192,4,1,1,0,0,138.58,0.0
+2025-08-09,Email Marketing,Monthly Newsletter,86,6,3,2,1,0,17.43,0.0
+2025-08-09,Referral,Customer Referrals,54,2,2,0,0,0,26.18,0.0
+2025-08-09,Direct Traffic,Brand Direct,68,5,2,0,0,0,0.0,0.0
+2025-08-10,Organic Search,SEO Core Blog,195,6,3,1,1,0,25.06,0.0
+2025-08-10,Paid Search,Non-Brand Solutions,116,9,5,1,1,0,300.0,0.0
+2025-08-10,Social Media,LinkedIn Lead Gen,206,4,2,0,0,0,131.3,0.0
+2025-08-10,Email Marketing,Lifecycle Nurture,70,6,3,2,2,2,15.4,8603.26
+2025-08-10,Referral,Partner Program,42,2,1,1,0,0,17.44,0.0
+2025-08-10,Direct Traffic,Brand Direct,63,7,5,2,2,1,0.0,5045.12
+2025-08-11,Organic Search,Product Comparison Pages,258,6,3,2,2,1,36.39,3922.21
+2025-08-11,Paid Search,Brand Search,235,11,6,5,2,1,268.46,4657.65
+2025-08-11,Social Media,Paid Social Awareness,301,9,1,0,0,0,233.31,0.0
+2025-08-11,Email Marketing,Monthly Newsletter,118,6,4,3,2,0,28.43,0.0
+2025-08-11,Referral,Customer Referrals,52,1,1,0,0,0,21.84,0.0
+2025-08-11,Direct Traffic,Brand Direct,107,5,2,2,2,0,0.0,0.0
+2025-08-12,Organic Search,SEO Core Blog,311,11,6,5,3,2,43.74,8485.7
+2025-08-12,Paid Search,Non-Brand Solutions,227,8,6,5,3,0,568.81,0.0
+2025-08-12,Social Media,LinkedIn Lead Gen,349,15,8,4,1,0,273.0,0.0
+2025-08-12,Email Marketing,Lifecycle Nurture,104,4,3,1,0,0,23.61,0.0
+2025-08-12,Referral,Partner Program,70,7,3,2,2,0,28.02,0.0
+2025-08-12,Direct Traffic,Brand Direct,110,6,2,0,0,0,0.0,0.0
+2025-08-13,Organic Search,Product Comparison Pages,254,10,3,2,1,0,33.41,0.0
+2025-08-13,Paid Search,Brand Search,250,16,5,2,1,0,291.04,0.0
+2025-08-13,Social Media,Paid Social Awareness,276,7,2,0,0,0,221.75,0.0
+2025-08-13,Email Marketing,Monthly Newsletter,121,7,3,3,0,0,23.64,0.0
+2025-08-13,Referral,Customer Referrals,67,6,5,4,4,2,29.13,11451.04
+2025-08-13,Direct Traffic,Brand Direct,93,6,1,1,1,0,0.0,0.0
+2025-08-14,Organic Search,SEO Core Blog,316,14,7,3,3,1,45.16,5985.14
+2025-08-14,Paid Search,Non-Brand Solutions,158,2,1,1,1,0,377.09,0.0
+2025-08-14,Social Media,LinkedIn Lead Gen,340,12,2,2,1,0,221.01,0.0
+2025-08-14,Email Marketing,Lifecycle Nurture,121,8,7,6,4,2,27.91,10422.03
+2025-08-14,Referral,Partner Program,57,6,5,4,2,1,25.3,4612.91
+2025-08-14,Direct Traffic,Brand Direct,133,5,3,3,2,0,0.0,0.0
+2025-08-15,Organic Search,Product Comparison Pages,254,9,5,3,2,1,35.55,4372.54
+2025-08-15,Paid Search,Brand Search,222,8,3,2,2,1,285.4,5425.78
+2025-08-15,Social Media,Paid Social Awareness,319,11,3,2,2,1,245.45,2950.61
+2025-08-15,Email Marketing,Monthly Newsletter,144,9,3,2,1,1,32.86,3566.63
+2025-08-15,Referral,Customer Referrals,61,7,6,2,2,1,25.22,6496.59
+2025-08-15,Direct Traffic,Brand Direct,96,4,2,1,1,0,0.0,0.0
+2025-08-16,Organic Search,SEO Core Blog,190,7,3,2,1,0,26.42,0.0
+2025-08-16,Paid Search,Non-Brand Solutions,132,5,3,2,2,0,362.77,0.0
+2025-08-16,Social Media,LinkedIn Lead Gen,243,14,5,3,1,0,195.29,0.0
+2025-08-16,Email Marketing,Lifecycle Nurture,75,6,3,1,1,0,16.0,0.0
+2025-08-16,Referral,Partner Program,52,2,1,1,1,1,23.89,5877.49
+2025-08-16,Direct Traffic,Brand Direct,71,1,1,0,0,0,0.0,0.0
+2025-08-17,Organic Search,Product Comparison Pages,182,9,5,5,1,0,28.79,0.0
+2025-08-17,Paid Search,Brand Search,161,4,2,0,0,0,192.68,0.0
+2025-08-17,Social Media,Paid Social Awareness,178,8,0,0,0,0,138.98,0.0
+2025-08-17,Email Marketing,Monthly Newsletter,70,3,1,0,0,0,17.29,0.0
+2025-08-17,Referral,Customer Referrals,37,2,2,1,1,0,16.27,0.0
+2025-08-17,Direct Traffic,Brand Direct,67,2,0,0,0,0,0.0,0.0
+2025-08-18,Organic Search,SEO Core Blog,279,13,3,2,2,0,37.83,0.0
+2025-08-18,Paid Search,Non-Brand Solutions,215,12,7,4,3,2,579.37,8975.44
+2025-08-18,Social Media,LinkedIn Lead Gen,325,18,7,1,0,0,252.63,0.0
+2025-08-18,Email Marketing,Lifecycle Nurture,117,9,6,6,3,2,23.23,10039.27
+2025-08-18,Referral,Partner Program,78,1,1,1,0,0,34.67,0.0
+2025-08-18,Direct Traffic,Brand Direct,103,2,2,2,1,0,0.0,0.0
+2025-08-19,Organic Search,Product Comparison Pages,299,12,6,5,1,1,37.07,4032.48
+2025-08-19,Paid Search,Brand Search,245,11,2,2,2,1,309.39,5010.05
+2025-08-19,Social Media,Paid Social Awareness,300,13,2,1,1,0,229.28,0.0
+2025-08-19,Email Marketing,Monthly Newsletter,142,8,4,2,1,0,31.14,0.0
+2025-08-19,Referral,Customer Referrals,68,3,2,2,2,0,30.18,0.0
+2025-08-19,Direct Traffic,Brand Direct,110,5,3,2,0,0,0.0,0.0
+2025-08-20,Organic Search,SEO Core Blog,292,10,8,4,1,0,41.52,0.0
+2025-08-20,Paid Search,Non-Brand Solutions,204,17,7,7,4,1,448.34,4374.43
+2025-08-20,Social Media,LinkedIn Lead Gen,329,7,3,0,0,0,244.73,0.0
+2025-08-20,Email Marketing,Lifecycle Nurture,135,9,3,0,0,0,26.93,0.0
+2025-08-20,Referral,Partner Program,73,3,3,3,1,0,30.93,0.0
+2025-08-20,Direct Traffic,Brand Direct,91,8,4,1,0,0,0.0,0.0
+2025-08-21,Organic Search,Product Comparison Pages,266,10,8,3,1,0,35.27,0.0
+2025-08-21,Paid Search,Brand Search,240,13,3,2,2,1,266.31,4882.8
+2025-08-21,Social Media,Paid Social Awareness,272,11,2,1,0,0,192.37,0.0
+2025-08-21,Email Marketing,Monthly Newsletter,146,10,7,3,1,1,34.88,4495.85
+2025-08-21,Referral,Customer Referrals,77,4,4,2,2,1,33.08,5599.84
+2025-08-21,Direct Traffic,Brand Direct,110,2,0,0,0,0,0.0,0.0
+2025-08-22,Organic Search,SEO Core Blog,312,11,7,5,4,2,42.05,8579.08
+2025-08-22,Paid Search,Non-Brand Solutions,208,13,5,3,2,1,530.7,3272.53
+2025-08-22,Social Media,LinkedIn Lead Gen,316,14,2,1,0,0,226.09,0.0
+2025-08-22,Email Marketing,Lifecycle Nurture,116,13,9,7,3,2,23.61,8648.46
+2025-08-22,Referral,Partner Program,66,3,3,0,0,0,29.45,0.0
+2025-08-22,Direct Traffic,Brand Direct,106,2,1,0,0,0,0.0,0.0
+2025-08-23,Organic Search,Product Comparison Pages,185,11,6,4,3,2,24.22,9702.83
+2025-08-23,Paid Search,Brand Search,146,7,1,0,0,0,157.34,0.0
+2025-08-23,Social Media,Paid Social Awareness,203,13,4,1,0,0,150.79,0.0
+2025-08-23,Email Marketing,Monthly Newsletter,85,0,0,0,0,0,17.77,0.0
+2025-08-23,Referral,Customer Referrals,39,2,1,1,0,0,15.63,0.0
+2025-08-23,Direct Traffic,Brand Direct,61,0,0,0,0,0,0.0,0.0
+2025-08-24,Organic Search,SEO Core Blog,210,6,4,3,1,1,31.5,3661.38
+2025-08-24,Paid Search,Non-Brand Solutions,152,10,2,1,0,0,380.52,0.0
+2025-08-24,Social Media,LinkedIn Lead Gen,209,7,0,0,0,0,165.49,0.0
+2025-08-24,Email Marketing,Lifecycle Nurture,78,7,5,3,2,1,18.38,5068.39
+2025-08-24,Referral,Partner Program,47,4,2,1,1,1,21.26,4954.86
+2025-08-24,Direct Traffic,Brand Direct,70,1,0,0,0,0,0.0,0.0
+2025-08-25,Organic Search,Product Comparison Pages,250,8,2,2,1,0,33.96,0.0
+2025-08-25,Paid Search,Brand Search,236,8,5,1,0,0,279.63,0.0
+2025-08-25,Social Media,Paid Social Awareness,306,11,2,1,0,0,238.64,0.0
+2025-08-25,Email Marketing,Monthly Newsletter,121,8,4,2,2,0,27.62,0.0
+2025-08-25,Referral,Customer Referrals,75,3,2,1,1,0,37.78,0.0
+2025-08-25,Direct Traffic,Brand Direct,118,3,3,2,1,1,0.0,4870.99
+2025-08-26,Organic Search,SEO Core Blog,318,10,7,7,3,1,46.37,4775.78
+2025-08-26,Paid Search,Non-Brand Solutions,233,16,6,2,2,1,608.38,4192.04
+2025-08-26,Social Media,LinkedIn Lead Gen,345,12,2,0,0,0,231.08,0.0
+2025-08-26,Email Marketing,Lifecycle Nurture,121,7,4,4,1,0,27.86,0.0
+2025-08-26,Referral,Partner Program,56,4,3,2,1,0,26.03,0.0
+2025-08-26,Direct Traffic,Brand Direct,119,6,3,2,2,0,0.0,0.0
+2025-08-27,Organic Search,Product Comparison Pages,231,9,7,2,2,0,32.45,0.0
+2025-08-27,Paid Search,Brand Search,248,6,2,2,1,0,269.66,0.0
+2025-08-27,Social Media,Paid Social Awareness,304,17,7,0,0,0,203.58,0.0
+2025-08-27,Email Marketing,Monthly Newsletter,140,13,6,3,1,1,35.11,4037.94
+2025-08-27,Referral,Customer Referrals,53,6,2,0,0,0,22.0,0.0
+2025-08-27,Direct Traffic,Brand Direct,98,2,2,2,2,1,0.0,3964.17
+2025-08-28,Organic Search,SEO Core Blog,288,7,3,2,1,1,41.65,4898.72
+2025-08-28,Paid Search,Non-Brand Solutions,210,8,4,2,1,1,533.68,5105.85
+2025-08-28,Social Media,LinkedIn Lead Gen,330,12,0,0,0,0,269.53,0.0
+2025-08-28,Email Marketing,Lifecycle Nurture,114,8,5,2,2,1,24.7,3920.59
+2025-08-28,Referral,Partner Program,62,8,3,2,2,0,27.18,0.0
+2025-08-28,Direct Traffic,Brand Direct,115,3,2,0,0,0,0.0,0.0
+2025-08-29,Organic Search,Product Comparison Pages,257,7,1,0,0,0,36.02,0.0
+2025-08-29,Paid Search,Brand Search,248,8,4,3,2,0,276.31,0.0
+2025-08-29,Social Media,Paid Social Awareness,336,15,5,0,0,0,252.44,0.0
+2025-08-29,Email Marketing,Monthly Newsletter,129,6,4,3,1,1,26.66,4870.99
+2025-08-29,Referral,Customer Referrals,55,1,1,1,1,0,22.96,0.0
+2025-08-29,Direct Traffic,Brand Direct,121,1,0,0,0,0,0.0,0.0
+2025-08-30,Organic Search,,197,7,4,1,0,0,25.5,0.0
+2025-08-30,Paid Search,Non-Brand Solutions,148,10,5,3,1,0,353.92,0.0
+2025-08-30,Social Media,LinkedIn Lead Gen,223,11,4,1,0,0,169.87,0.0
+2025-08-30,Email Marketing,Lifecycle Nurture,60,4,4,2,2,1,13.44,4819.07
+2025-08-30,Referral,Partner Program,32,2,2,1,0,0,15.07,0.0
+2025-08-30,Direct Traffic,Brand Direct,55,3,1,1,1,1,0.0,3973.61
+2025-08-31,Organic Search,Product Comparison Pages,185,4,3,3,2,1,22.81,4134.15
+2025-08-31,Paid Search,Brand Search,155,10,3,3,2,2,163.78,8630.8
+2025-08-31,Social Media,Paid Social Awareness,188,6,0,0,0,0,141.24,0.0
+2025-08-31,Email Marketing,Monthly Newsletter,85,8,6,4,3,1,18.16,5553.26
+2025-08-31,Referral,Customer Referrals,49,6,4,3,2,0,24.95,0.0
+2025-08-31,Direct Traffic,Brand Direct,62,2,0,0,0,0,0.0,0.0
+2025-09-01,Organic Search,SEO Core Blog,336,8,3,2,0,0,53.2,0.0
+2025-09-01,Paid Search,Non-Brand Solutions,252,19,9,4,2,0,687.99,0.0
+2025-09-01,Social Media,LinkedIn Lead Gen,379,17,1,0,0,0,258.8,0.0
+2025-09-01,Email Marketing,Lifecycle Nurture,141,15,4,1,1,0,29.53,0.0
+2025-09-01,Referral,Partner Program,83,3,3,3,2,1,34.2,4334.42
+2025-09-01,Direct Traffic,Brand Direct,136,4,1,0,0,0,0.0,0.0
+2025-09-02,Organic Search,Product Comparison Pages,290,10,7,4,2,1,44.67,4397.59
+2025-09-02,Paid Search,Brand Search,280,14,9,6,6,2,356.14,9839.49
+2025-09-02,Social Media,Paid Social Awareness,366,18,2,1,1,1,233.22,2107.58
+2025-09-02,Email Marketing,Monthly Newsletter,131,12,7,2,1,0,29.22,0.0
+2025-09-02,Referral,Customer Referrals,82,10,7,3,2,2,41.03,12802.7
+2025-09-02,Direct Traffic,Brand Direct,109,3,1,1,1,0,0.0,0.0
+2025-09-03,Organic Search,SEO Core Blog,337,11,8,6,5,2,51.74,8666.37
+2025-09-03,Paid Search,Non-Brand Solutions,248,5,1,1,1,0,614.15,0.0
+2025-09-03,Social Media,LinkedIn Lead Gen,384,22,6,1,1,0,314.48,0.0
+2025-09-03,Email Marketing,Lifecycle Nurture,124,9,8,6,3,2,29.1,9138.27
+2025-09-03,Referral,Partner Program,74,6,2,1,0,0,36.0,0.0
+2025-09-03,Direct Traffic,Brand Direct,115,5,2,1,0,0,0.0,0.0
+2025-09-04,Organic Search,Product Comparison Pages,286,8,3,2,1,0,39.01,0.0
+2025-09-04,Paid Search,Brand Search,278,19,6,2,2,1,289.86,5386.85
+2025-09-04,Social Media,Paid Social Awareness,323,5,2,0,0,0,206.52,0.0
+2025-09-04,Email Marketing,Monthly Newsletter,130,6,3,3,3,2,26.22,7639.79
+2025-09-04,Referral,Customer Referrals,76,1,1,0,0,0,36.76,0.0
+2025-09-04,Direct Traffic,Brand Direct,127,5,5,5,3,1,0.0,3764.6
+2025-09-05,Organic Search,SEO Core Blog,339,9,4,1,1,0,50.88,0.0
+2025-09-05,Paid Search,Non-Brand Solutions,249,11,6,3,1,1,559.64,4764.65
+2025-09-05,Social Media,LinkedIn Lead Gen,368,16,2,0,0,0,298.01,0.0
+2025-09-05,Email Marketing,Lifecycle Nurture,121,8,8,5,2,2,29.91,8094.74
+2025-09-05,Referral,Partner Program,87,3,2,1,1,0,37.27,0.0
+2025-09-05,Direct Traffic,Brand Direct,116,1,1,1,0,0,0.0,0.0
+2025-09-06,Organic Search,Product Comparison Pages,188,6,4,3,3,1,29.83,4165.1
+2025-09-06,Paid Search,Brand Search,173,10,4,3,1,0,213.11,0.0
+2025-09-06,Social Media,Paid Social Awareness,190,9,2,0,0,0,121.1,0.0
+2025-09-06,Email Marketing,Monthly Newsletter,83,5,5,4,0,0,18.55,0.0
+2025-09-06,Referral,Customer Referrals,46,3,2,2,1,0,19.9,0.0
+2025-09-06,Direct Traffic,Brand Direct,80,5,3,3,2,0,0.0,0.0
+2025-09-07,Organic Search,SEO Core Blog,228,12,5,4,3,1,31.86,5438.57
+2025-09-07,Paid Search,Non-Brand Solutions,156,13,2,0,0,0,404.56,0.0
+2025-09-07,Social Media,LinkedIn Lead Gen,256,6,1,0,0,0,207.11,0.0
+2025-09-07,Email Marketing,Lifecycle Nurture,96,7,4,1,1,0,19.49,0.0
+2025-09-07,Referral,Partner Program,38,0,0,0,0,0,17.23,0.0
+2025-09-07,Direct Traffic,Brand Direct,60,0,0,0,0,0,0.0,0.0
+2025-09-08,Organic Search,Product Comparison Pages,325,18,10,4,3,0,45.56,0.0
+2025-09-08,Paid Search,Brand Search,291,8,4,3,2,0,375.85,0.0
+2025-09-08,Social Media,Paid Social Awareness,338,13,3,2,2,0,223.73,0.0
+2025-09-08,Email Marketing,Monthly Newsletter,136,12,6,3,2,1,31.87,3039.82
+2025-09-08,Referral,Customer Referrals,72,4,1,1,1,1,34.52,3742.11
+2025-09-08,Direct Traffic,Brand Direct,127,1,1,1,1,0,0.0,0.0
+2025-09-09,Organic Search,SEO Core Blog,306,6,2,2,1,0,46.82,0.0
+2025-09-09,Paid Search,Non-Brand Solutions,247,10,5,1,0,0,664.42,0.0
+2025-09-09,Social Media,LinkedIn Lead Gen,392,17,5,0,0,0,292.66,0.0
+2025-09-09,Email Marketing,Lifecycle Nurture,129,11,6,4,3,1,25.61,4787.52
+2025-09-09,Referral,Partner Program,74,3,3,3,3,1,31.99,4942.35
+2025-09-09,Direct Traffic,Brand Direct,113,1,0,0,0,0,0.0,0.0
+2025-09-10,Organic Search,Product Comparison Pages,286,7,4,1,0,0,45.0,0.0
+2025-09-10,Paid Search,Brand Search,281,16,6,3,1,1,285.66,3577.22
+2025-09-10,Social Media,Paid Social Awareness,329,10,3,1,0,0,262.72,0.0
+2025-09-10,Email Marketing,Monthly Newsletter,155,12,10,5,3,1,37.93,4324.28
+2025-09-10,Referral,Customer Referrals,60,6,2,1,1,1,24.46,4742.82
+2025-09-10,Direct Traffic,Brand Direct,128,3,1,0,0,0,0.0,0.0
+2025-09-11,Organic Search,SEO Core Blog,346,20,11,4,1,0,49.05,0.0
+2025-09-11,Paid Search,Non-Brand Solutions,265,12,2,1,1,1,618.34,4358.45
+2025-09-11,Social Media,LinkedIn Lead Gen,378,17,3,1,0,0,302.51,0.0
+2025-09-11,Email Marketing,Lifecycle Nurture,136,4,2,1,1,1,32.5,4788.42
+2025-09-11,Referral,Partner Program,88,7,5,2,0,0,44.35,0.0
+2025-09-11,Direct Traffic,Brand Direct,142,5,1,1,0,0,0.0,0.0
+2025-09-12,Organic Search,Product Comparison Pages,290,9,5,2,2,1,40.84,4364.42
+2025-09-12,Paid Search,Brand Search,265,5,2,1,0,0,322.23,0.0
+2025-09-12,Social Media,Paid Social Awareness,359,11,3,0,0,0,245.82,0.0
+2025-09-12,Email Marketing,Monthly Newsletter,147,5,4,4,2,2,33.74,9643.86
+2025-09-12,Referral,Customer Referrals,64,2,2,1,0,0,25.44,0.0
+2025-09-12,Direct Traffic,Brand Direct,135,6,5,1,1,1,0.0,4257.48
+2025-09-13,Organic Search,SEO Core Blog,218,6,3,1,0,0,33.14,0.0
+2025-09-13,Paid Search,Non-Brand Solutions,164,8,3,1,1,0,385.12,0.0
+2025-09-13,Social Media,LinkedIn Lead Gen,240,16,3,1,1,0,195.22,0.0
+2025-09-13,Email Marketing,Lifecycle Nurture,72,3,1,1,0,0,14.38,0.0
+2025-09-13,Referral,Partner Program,39,3,3,3,2,1,18.28,5132.44
+2025-09-13,Direct Traffic,Brand Direct,79,3,2,2,1,1,0.0,3911.67
+2025-09-14,Organic Search,Product Comparison Pages,193,9,4,3,2,0,30.71,0.0
+2025-09-14,Paid Search,Brand Search,187,6,0,0,0,0,213.51,0.0
+2025-09-14,Social Media,Paid Social Awareness,238,8,1,0,0,0,184.25,0.0
+2025-09-14,Email Marketing,Monthly Newsletter,87,7,4,4,4,1,17.44,5265.26
+2025-09-14,Referral,Customer Referrals,44,4,2,1,0,0,17.61,0.0
+2025-09-14,Direct Traffic,Brand Direct,82,0,0,0,0,0,0.0,0.0
+2025-09-15,Organic Search,SEO Core Blog,348,8,6,1,1,0,48.53,0.0
+2025-09-15,Paid Search,Non-Brand Solutions,223,9,2,2,1,0,480.79,0.0
+2025-09-15,Social Media,LinkedIn Lead Gen,406,12,1,0,0,0,303.06,0.0
+2025-09-15,Email Marketing,Lifecycle Nurture,137,10,6,6,3,1,32.56,4132.5
+2025-09-15,Referral,Partner Program,81,2,1,1,1,0,34.19,0.0
+2025-09-15,Direct Traffic,Brand Direct,136,4,2,0,0,0,0.0,0.0
+2025-09-16,Organic Search,Product Comparison Pages,302,15,9,7,4,1,45.12,4484.23
+2025-09-16,Paid Search,Brand Search,267,10,4,1,0,0,270.21,0.0
+2025-09-16,Social Media,Paid Social Awareness,338,11,2,1,1,0,262.39,0.0
+2025-09-16,Email Marketing,Monthly Newsletter,162,16,6,6,3,1,36.75,3397.63
+2025-09-16,Referral,Customer Referrals,74,4,3,2,2,1,30.88,4526.45
+2025-09-16,Direct Traffic,Brand Direct,122,2,1,0,0,0,0.0,0.0
+2025-09-17,Organic Search,SEO Core Blog,302,12,9,5,3,0,44.66,0.0
+2025-09-17,Paid Search,Non-Brand Solutions,232,8,6,1,1,0,603.2,0.0
+2025-09-17,Social Media,LinkedIn Lead Gen,381,16,5,3,2,1,260.19,2776.04
+2025-09-17,Email Marketing,Lifecycle Nurture,132,13,10,4,2,2,30.62,7229.71
+2025-09-17,Referral,Partner Program,78,4,2,1,0,0,35.52,0.0
+2025-09-17,Direct Traffic,Brand Direct,133,3,2,2,2,1,0.0,4588.77
+2025-09-18,organic ,Product Comparison Pages,294,20,11,4,3,2,41.35,9412.96
+2025-09-18,Paid Search,Brand Search,290,14,6,4,3,2,359.31,9324.39
+2025-09-18,Social Media,Paid Social Awareness,336,20,9,2,0,0,250.79,0.0
+2025-09-18,Email Marketing,Monthly Newsletter,138,7,6,3,1,0,32.08,0.0
+2025-09-18,Referral,Customer Referrals,61,5,3,2,2,1,24.93,4717.39
+2025-09-18,Direct Traffic,Brand Direct,115,2,1,0,0,0,0.0,0.0
+2025-09-19,Organic Search,SEO Core Blog,323,13,9,3,2,0,40.69,0.0
+2025-09-19,Paid Search,Non-Brand Solutions,253,4,1,1,1,0,583.78,0.0
+2025-09-19,Social Media,LinkedIn Lead Gen,411,14,1,0,0,0,263.94,0.0
+2025-09-19,Email Marketing,Lifecycle Nurture,113,7,3,1,0,0,28.21,0.0
+2025-09-19,Referral,Partner Program,73,5,5,3,2,1,30.27,6546.58
+2025-09-19,Direct Traffic,Brand Direct,117,4,0,0,0,0,0.0,0.0
+2025-09-20,Organic Search,Product Comparison Pages,191,9,3,1,1,0,29.55,0.0
+2025-09-20,Paid Search,Brand Search,181,4,3,0,0,0,221.8,0.0
+2025-09-20,Social Media,Paid Social Awareness,215,10,1,0,0,0,172.19,0.0
+2025-09-20,email,Monthly Newsletter,104,12,7,4,1,1,20.36,5272.89
+2025-09-20,Referral,Customer Referrals,41,4,3,2,2,1,18.21,4362.95
+2025-09-20,Direct Traffic,Brand Direct,75,2,0,0,0,0,0.0,0.0
+2025-09-21,Organic Search,SEO Core Blog,225,11,8,3,3,1,29.83,4482.02
+2025-09-21,Paid Search,Non-Brand Solutions,152,9,6,1,1,0,364.56,0.0
+2025-09-21,Social Media,LinkedIn Lead Gen,269,12,4,1,0,0,178.2,0.0
+2025-09-21,Email Marketing,Lifecycle Nurture,75,5,4,0,0,0,18.0,0.0
+2025-09-21,Referral,Partner Program,42,2,1,1,1,0,21.38,0.0
+2025-09-21,Direct Traffic,Brand Direct,82,4,3,1,1,0,0.0,0.0
+2025-09-22,Organic Search,Product Comparison Pages,311,17,7,4,1,1,41.71,4395.06
+2025-09-22,Paid Search,Brand Search,245,14,4,4,2,1,262.83,4825.69
+2025-09-22,Social Media,Paid Social Awareness,328,16,2,0,0,0,267.91,0.0
+2025-09-22,Email Marketing,Monthly Newsletter,143,5,2,2,1,0,34.32,0.0
+2025-09-22,Referral,Customer Referrals,70,7,6,3,1,1,29.1,5194.55
+2025-09-22,Direct Traffic,Brand Direct,126,1,1,1,1,1,0.0,3599.0
+2025-09-23,Organic Search,SEO Core Blog,283,4,3,0,0,0,36.64,0.0
+2025-09-23,Paid Search,Non-Brand Solutions,262,9,5,2,1,0,614.28,0.0
+2025-09-23,Social Media,LinkedIn Lead Gen,393,12,0,0,0,0,322.52,0.0
+2025-09-23,Email Marketing,Lifecycle Nurture,120,11,8,5,1,0,23.7,0.0
+2025-09-23,Referral,Partner Program,80,4,4,3,2,2,35.51,12490.38
+2025-09-23,Direct Traffic,Brand Direct,128,2,0,0,0,0,0.0,0.0
+2025-09-24,Organic Search,Product Comparison Pages,287,18,12,6,3,1,38.11,3540.06
+2025-09-24,Paid Search,Brand Search,266,11,4,0,0,0,302.03,0.0
+2025-09-24,Social Media,Paid Social Awareness,326,14,4,1,0,0,260.7,0.0
+2025-09-24,Email Marketing,Monthly Newsletter,145,8,6,6,4,1,34.1,4153.52
+2025-09-24,Referral,Customer Referrals,71,3,1,1,1,0,29.22,0.0
+2025-09-24,Direct Traffic,Brand Direct,122,5,2,1,1,0,0.0,0.0
+2025-09-25,Organic Search,SEO Core Blog,350,10,5,4,3,1,46.2,5210.63
+2025-09-25,Paid Search,Non-Brand Solutions,231,18,7,4,3,1,544.89,4230.79
+2025-09-25,Social Media,LinkedIn Lead Gen,402,13,4,2,1,0,314.98,0.0
+2025-09-25,Email Marketing,Lifecycle Nurture,111,8,6,3,1,1,24.12,4538.95
+2025-09-25,Referral,Partner Program,67,5,4,2,1,0,32.64,0.0
+2025-09-25,Direct Traffic,Brand Direct,103,0,0,0,0,0,0.0,0.0
+2025-09-26,Organic Search,Product Comparison Pages,276,6,2,2,2,0,43.09,0.0
+2025-09-26,Paid Search,Brand Search,292,13,4,3,3,0,342.8,0.0
+2025-09-26,Social media ,Paid Social Awareness,343,9,1,0,0,0,248.11,0.0
+2025-09-26,Email Marketing,Monthly Newsletter,142,6,5,3,1,0,27.98,0.0
+2025-09-26,Referral,Customer Referrals,78,10,7,5,4,2,37.82,12237.26
+2025-09-26,Direct Traffic,Brand Direct,124,10,6,4,2,1,0.0,4010.86
+2025-09-27,Organic Search,,232,7,3,1,1,1,36.79,4585.63
+2025-09-27,Paid Search,Non-Brand Solutions,153,10,4,3,3,2,391.95,8924.44
+2025-09-27,Social Media,LinkedIn Lead Gen,223,7,0,0,0,0,,0.0
+2025-09-27,Email Marketing,Lifecycle Nurture,84,5,2,1,1,0,17.66,0.0
+2025-09-27,Referral,Partner Program,46,2,0,0,0,0,21.55,0.0
+2025-09-27,Direct Traffic,Brand Direct,74,1,1,1,1,0,0.0,0.0
+2025-09-28,Organic Search,Product Comparison Pages,204,3,1,0,0,0,32.32,0.0
+2025-09-28,Paid Search,Brand Search,155,13,3,1,0,0,162.32,0.0
+2025-09-28,Social Media,Paid Social Awareness,206,10,2,1,0,0,168.81,0.0
+2025-09-28,Email Marketing,Monthly Newsletter,74,7,6,2,1,0,17.24,0.0
+2025-09-28,Referral,Customer Referrals,49,4,2,2,1,1,21.92,5469.93
+2025-09-28,Direct Traffic,Brand Direct,82,2,1,0,0,0,0.0,0.0
+2025-09-29,Organic Search,SEO Core Blog,359,16,7,7,4,2,51.89,9428.74
+2025-09-29,Paid Search,Non-Brand Solutions,241,10,3,1,0,0,654.73,0.0
+2025-09-29,Social Media,LinkedIn Lead Gen,413,18,3,1,0,0,300.6,0.0
+2025-09-29,Email Marketing,Lifecycle Nurture,136,9,6,4,4,1,29.15,4817.11
+2025-09-29,Referral,Partner Program,89,6,3,3,3,3,42.19,19042.69
+2025-09-29,Direct Traffic,Brand Direct,122,5,4,0,0,0,0.0,0.0
+2025-09-30,Organic Search,Product Comparison Pages,289,17,8,6,4,1,45.97,4659.89
+2025-09-30,Paid Search,Brand Search,331,13,7,1,1,0,346.64,0.0
+2025-09-30,Social Media,Paid Social Awareness,331,13,4,1,1,1,232.52,2420.75
+2025-09-30,Email Marketing,Monthly Newsletter,143,8,5,2,0,0,33.28,0.0
+2025-09-30,Referral,Customer Referrals,62,1,0,0,0,0,30.59,0.0
+2025-09-30,Direct Traffic,Brand Direct,116,0,0,0,0,0,0.0,0.0
+2025-10-01,Organic Search,SEO Core Blog,373,11,6,5,3,0,58.49,0.0
+2025-10-01,Paid Search,Non-Brand Solutions,297,18,10,5,1,0,718.73,0.0
+2025-10-01,Social Media,LinkedIn Lead Gen,494,13,3,1,0,0,351.59,0.0
+2025-10-01,Email Marketing,Lifecycle Nurture,157,14,7,3,1,1,31.38,5369.25
+2025-10-01,Referral,Partner Program,102,7,5,3,3,2,43.96,9843.61
+2025-10-01,Direct Traffic,Brand Direct,167,10,6,2,2,1,0.0,4563.24
+2025-10-02,Organic Search,Product Comparison Pages,357,18,9,5,2,1,47.18,5094.19
+2025-10-02,Paid Search,Brand Search,366,14,6,5,2,0,423.15,0.0
+2025-10-02,Social Media,Paid Social Awareness,451,7,2,0,0,0,364.53,0.0
+2025-10-02,Email Marketing,Monthly Newsletter,191,16,7,3,2,1,37.0,3702.98
+2025-10-02,Referral,Customer Referrals,92,3,1,1,1,0,45.4,0.0
+2025-10-02,Direct Traffic,Brand Direct,164,7,4,1,1,1,0.0,4271.04
+2025-10-03,Organic Search,SEO Core Blog,460,24,14,9,7,1,64.72,4229.49
+2025-10-03,Paid Search,Non-Brand Solutions,332,17,5,4,3,1,739.5,5115.57
+2025-10-03,Social Media,LinkedIn Lead Gen,498,14,2,1,0,0,370.2,0.0
+2025-10-03,Email Marketing,Lifecycle Nurture,131,13,6,4,4,2,29.04,8599.7
+2025-10-03,Referral,Partner Program,78,9,5,3,3,2,32.0,10703.09
+2025-10-03,Direct Traffic,Brand Direct,149,3,1,0,0,0,0.0,0.0
+2025-10-04,Organic Search,Product Comparison Pages,242,9,7,4,1,0,34.45,0.0
+2025-10-04,Paid Search,Brand Search,218,9,8,6,3,1,223.03,3074.29
+2025-10-04,Social Media,Paid Social Awareness,252,12,3,0,0,0,181.31,0.0
+2025-10-04,Email Marketing,Monthly Newsletter,135,13,10,6,3,2,31.16,10057.48
+2025-10-04,Referral,Customer Referrals,56,5,2,1,0,0,24.65,0.0
+2025-10-04,Direct Traffic,Brand Direct,105,2,2,0,0,0,0.0,0.0
+2025-10-05,Organic Search,SEO Core Blog,257,5,4,1,0,0,39.72,0.0
+2025-10-05,Paid Search,Non-Brand Solutions,200,9,4,3,3,2,470.59,9646.7
+2025-10-05,Social Media,LinkedIn Lead Gen,309,12,1,1,0,0,207.73,0.0
+2025-10-05,Email Marketing,Lifecycle Nurture,100,7,2,0,0,0,24.49,0.0
+2025-10-05,Referral,Partner Program,67,8,7,4,4,3,29.11,17034.03
+2025-10-05,Direct Traffic,Brand Direct,90,1,0,0,0,0,0.0,0.0
+2025-10-06,Organic Search,Product Comparison Pages,375,12,6,3,2,1,50.24,4054.6
+2025-10-06,Paid Search,Brand Search,334,14,6,1,0,0,416.99,0.0
+2025-10-06,Social Media,Paid Social Awareness,387,15,9,3,2,0,248.42,0.0
+2025-10-06,Email Marketing,Monthly Newsletter,189,21,14,8,5,2,46.76,6956.59
+2025-10-06,Referral,Customer Referrals,84,1,0,0,0,0,34.11,0.0
+2025-10-06,Direct Traffic,Brand Direct,148,2,1,1,1,0,0.0,0.0
+2025-10-07,Organic Search,SEO Core Blog,411,16,6,3,2,0,64.11,0.0
+2025-10-07,Paid Search,Non-Brand Solutions,299,11,7,5,3,0,739.49,0.0
+2025-10-07,Social Media,LinkedIn Lead Gen,521,19,5,2,0,0,425.08,0.0
+2025-10-07,Email Marketing,Lifecycle Nurture,150,14,7,6,4,4,34.38,17199.66
+2025-10-07,Referral,Partner Program,105,4,1,1,0,0,45.56,0.0
+2025-10-07,Direct Traffic,Brand Direct,133,3,2,0,0,0,0.0,0.0
+2025-10-08,Organic Search,Product Comparison Pages,354,6,6,3,2,0,51.23,0.0
+2025-10-08,Paid Search,Brand Search,358,11,8,4,1,0,454.61,0.0
+2025-10-08,Social Media,Paid Social Awareness,427,15,5,4,2,1,323.23,2255.58
+2025-10-08,Email Marketing,Monthly Newsletter,207,15,8,7,4,0,43.21,0.0
+2025-10-08,Referral,Customer Referrals,84,5,4,0,0,0,37.96,0.0
+2025-10-08,Direct Traffic,Brand Direct,164,8,4,2,2,2,0.0,8628.58
+2025-10-09,Organic Search,SEO Core Blog,396,18,6,3,2,1,52.34,4497.13
+2025-10-09,Paid Search,Non-Brand Solutions,274,16,11,8,5,0,730.59,0.0
+2025-10-09,Social Media,LinkedIn Lead Gen,514,23,5,2,2,0,374.73,0.0
+2025-10-09,Email Marketing,Lifecycle Nurture,147,10,6,3,2,0,32.69,0.0
+2025-10-09,Referral,Partner Program,92,10,8,6,6,3,46.2,13756.58
+2025-10-09,Direct Traffic,Brand Direct,174,6,4,2,1,0,0.0,0.0
+2025-10-10,Organic Search,Product Comparison Pages,400,9,7,3,1,0,50.58,0.0
+2025-10-10,Paid Search,Brand Search,329,16,8,3,1,0,399.07,0.0
+2025-10-10,Social Media,Paid Social Awareness,417,11,2,0,0,0,272.91,0.0
+2025-10-10,Email Marketing,Monthly Newsletter,162,4,0,0,0,0,34.48,0.0
+2025-10-10,Referral,Customer Referrals,76,5,2,1,1,1,30.36,4950.47
+2025-10-10,Direct Traffic,Brand Direct,146,3,1,1,1,0,0.0,0.0
+2025-10-11,Organic Search,SEO Core Blog,270,8,6,5,2,0,40.02,0.0
+2025-10-11,Paid Search,Non-Brand Solutions,188,7,1,0,0,0,476.74,0.0
+2025-10-11,Social Media,LinkedIn Lead Gen,296,12,3,2,0,0,240.05,0.0
+2025-10-11,Email Marketing,Lifecycle Nurture,98,11,8,5,3,1,21.87,4331.03
+2025-10-11,Referral,Partner Program,50,6,6,2,1,1,22.83,4815.34
+2025-10-11,Direct Traffic,Brand Direct,97,4,2,2,2,0,0.0,0.0
+2025-10-12,Organic Search,Product Comparison Pages,206,10,5,3,2,0,29.15,0.0
+2025-10-12,Paid Search,Brand Search,196,6,2,2,1,0,241.3,0.0
+2025-10-12,Social Media,Paid Social Awareness,277,9,4,2,2,0,,0.0
+2025-10-12,Email Marketing,Monthly Newsletter,107,7,4,4,3,2,24.11,7570.31
+2025-10-12,Referral,Customer Referrals,57,5,3,2,2,1,25.56,5410.09
+2025-10-12,Direct Traffic,Brand Direct,85,1,0,0,0,0,0.0,0.0
+2025-10-13,Organic Search,SEO Core Blog,377,13,10,7,4,2,46.65,8618.85
+2025-10-13,Paid Search,Non-Brand Solutions,307,15,4,1,1,0,803.66,0.0
+2025-10-13,Social Media,LinkedIn Lead Gen,467,17,3,1,0,0,342.73,0.0
+2025-10-13,Email Marketing,Lifecycle Nurture,165,15,7,6,5,2,32.23,9100.21
+2025-10-13,Referral,Partner Program,97,6,4,3,3,2,38.55,9968.31
+2025-10-13,Direct Traffic,Brand Direct,152,7,4,3,2,1,0.0,3918.4
+2025-10-14,Organic Search,Product Comparison Pages,363,14,11,6,6,4,56.06,14815.22
+2025-10-14,Paid Search,Brand Search,331,13,3,1,0,0,388.05,0.0
+2025-10-14,Social Media,Paid Social Awareness,414,19,7,3,2,0,322.31,0.0
+2025-10-14,Email Marketing,Monthly Newsletter,160,13,9,4,3,0,35.17,0.0
+2025-10-14,Referral,Customer Referrals,78,6,6,4,3,2,37.29,9569.31
+2025-10-14,Direct Traffic,Brand Direct,142,4,3,1,1,0,0.0,0.0
+2025-10-15,Organic Search,SEO Core Blog,385,7,5,3,2,0,54.42,0.0
+2025-10-15,Paid Search,Non-Brand Solutions,297,12,4,3,2,1,682.25,4493.42
+2025-10-15,Social Media,LinkedIn Lead Gen,506,15,7,2,1,0,367.34,0.0
+2025-10-15,Email Marketing,Lifecycle Nurture,155,15,10,5,3,0,32.62,0.0
+2025-10-15,Referral,Partner Program,98,6,6,5,4,2,48.89,8990.65
+2025-10-15,Direct Traffic,Brand Direct,127,4,3,3,2,1,0.0,3560.24
+2025-10-16,Organic Search,Product Comparison Pages,387,14,6,6,3,1,56.69,3780.89
+2025-10-16,Paid Search,Brand Search,362,13,7,4,3,0,472.27,0.0
+2025-10-16,Social Media,Paid Social Awareness,447,21,7,4,3,0,360.77,0.0
+2025-10-16,Email Marketing,Monthly Newsletter,177,11,7,6,4,0,35.91,0.0
+2025-10-16,Referral,Customer Referrals,94,7,6,4,3,2,39.18,10538.81
+2025-10-16,Direct Traffic,Brand Direct,151,5,1,1,0,0,0.0,0.0
+2025-10-17,Organic Search,SEO Core Blog,444,18,12,8,5,0,63.85,0.0
+2025-10-17,Paid Search,Non-Brand Solutions,304,6,2,1,0,0,806.3,0.0
+2025-10-17,Social Media,LinkedIn Lead Gen,500,23,7,4,2,1,346.95,3993.3
+2025-10-17,Email Marketing,Lifecycle Nurture,136,7,3,2,1,0,28.32,0.0
+2025-10-17,Referral,Partner Program,97,2,1,1,0,0,44.27,0.0
+2025-10-17,Direct Traffic,Brand Direct,137,4,1,0,0,0,0.0,0.0
+2025-10-18,Organic Search,Product Comparison Pages,240,10,3,2,1,0,32.9,0.0
+2025-10-18,Paid Search,Brand Search,224,10,5,5,3,0,243.76,0.0
+2025-10-18,Social Media,Paid Social Awareness,268,12,5,2,0,0,178.23,0.0
+2025-10-18,Email Marketing,Monthly Newsletter,105,8,6,3,2,0,24.11,0.0
+2025-10-18,Referral,Customer Referrals,64,4,2,0,0,0,32.02,0.0
+2025-10-18,Direct Traffic,Brand Direct,118,6,3,1,0,0,0.0,0.0
+2025-10-19,Organic Search,SEO Core Blog,253,8,5,4,2,0,31.92,0.0
+2025-10-19,Paid Search,Non-Brand Solutions,176,9,4,2,2,0,396.49,0.0
+2025-10-19,Social Media,LinkedIn Lead Gen,280,9,1,1,1,0,223.23,0.0
+2025-10-19,Email Marketing,Lifecycle Nurture,101,6,5,2,2,1,25.31,5340.89
+2025-10-19,Referral,Partner Program,49,1,1,1,1,0,23.18,0.0
+2025-10-19,Direct Traffic,Brand Direct,94,2,0,0,0,0,0.0,0.0
+2025-10-20,Organic Search,Product Comparison Pages,359,15,9,8,4,1,47.93,4084.63
+2025-10-20,Paid Search,Brand Search,345,17,4,1,1,0,,0.0
+2025-10-20,Social Media,Paid Social Awareness,391,17,2,1,0,0,304.3,0.0
+2025-10-20,Email Marketing,Monthly Newsletter,172,7,3,2,1,0,41.65,0.0
+2025-10-20,Referral,Customer Referrals,74,4,2,0,0,0,34.46,0.0
+2025-10-20,Direct Traffic,Brand Direct,157,5,4,3,2,0,0.0,0.0
+2025-10-21,Organic Search,SEO Core Blog,449,9,6,4,4,2,67.28,9603.35
+2025-10-21,Paid Search,Non-Brand Solutions,281,17,9,3,2,1,701.09,4530.84
+2025-10-21,Social Media,LinkedIn Lead Gen,460,23,7,4,1,0,310.56,0.0
+2025-10-21,Email Marketing,Lifecycle Nurture,154,15,10,8,3,2,33.41,8707.39
+2025-10-21,Referral,Partner Program,112,8,7,2,1,1,50.67,4818.41
+2025-10-21,Direct Traffic,Brand Direct,154,5,3,3,1,0,0.0,0.0
+2025-10-22,Organic Search,Product Comparison Pages,366,18,13,8,5,2,58.31,7105.26
+2025-10-22,Paid Search,Brand Search,330,3,2,1,1,1,416.65,4327.25
+2025-10-22,Social Media,Paid Social Awareness,418,19,6,2,2,0,290.16,0.0
+2025-10-22,Email Marketing,Monthly Newsletter,183,10,5,3,2,0,43.57,0.0
+2025-10-22,Referral,Customer Referrals,89,4,4,4,4,1,37.26,5537.67
+2025-10-22,Direct Traffic,Brand Direct,152,6,3,2,1,1,0.0,4321.43
+2025-10-23,Organic Search,SEO Core Blog,433,9,6,2,2,0,66.43,0.0
+2025-10-23,Paid Search,Non-Brand Solutions,332,21,12,4,3,1,780.27,5942.36
+2025-10-23,Social Media,LinkedIn Lead Gen,473,22,3,2,1,1,330.43,2236.29
+2025-10-23,Email Marketing,Lifecycle Nurture,175,16,7,6,4,3,43.24,11815.54
+2025-10-23,Referral,Partner Program,89,5,5,3,1,0,40.41,0.0
+2025-10-23,Direct Traffic,Brand Direct,155,4,3,2,1,0,0.0,0.0
+2025-10-24,Organic Search,Product Comparison Pages,378,16,10,9,8,3,53.88,13311.61
+2025-10-24,Paid Search,Brand Search,349,13,8,2,1,0,428.44,0.0
+2025-10-24,Social Media,Paid Social Awareness,403,13,2,0,0,0,287.69,0.0
+2025-10-24,Email Marketing,Monthly Newsletter,164,13,10,8,5,4,39.18,17208.27
+2025-10-24,Referral,Customer Referrals,86,2,2,2,1,0,38.95,0.0
+2025-10-24,Direct Traffic,Brand Direct,148,5,2,1,1,0,0.0,0.0
+2025-10-25,Organic Search,SEO Core Blog,252,5,2,2,0,0,39.82,0.0
+2025-10-25,Paid Search,Non-Brand Solutions,196,7,3,2,1,0,496.46,0.0
+2025-10-25,Social Media,LinkedIn Lead Gen,330,13,2,1,0,0,224.56,0.0
+2025-10-25,Email Marketing,Lifecycle Nurture,110,6,5,2,1,0,23.7,0.0
+2025-10-25,Referral,Partner Program,54,6,6,4,2,1,24.35,4584.86
+2025-10-25,Direct Traffic,Brand Direct,107,5,2,1,1,1,0.0,3584.5
+2025-10-26,Organic Search,Product Comparison Pages,248,10,2,2,2,1,32.06,4821.34
+2025-10-26,Paid Search,Brand Search,220,13,7,2,2,2,277.02,10845.89
+2025-10-26,Social Media,Paid Social Awareness,288,10,1,0,0,0,225.3,0.0
+2025-10-26,Email Marketing,Monthly Newsletter,132,6,5,5,4,3,32.62,13665.58
+2025-10-26,Referral,Customer Referrals,61,5,3,1,1,0,25.0,0.0
+2025-10-26,Direct Traffic,Brand Direct,102,1,1,0,0,0,0.0,0.0
+2025-10-27,Organic Search,SEO Core Blog,415,21,6,2,2,2,59.69,7660.65
+2025-10-27,Paid Search,Non-Brand Solutions,332,13,6,4,1,1,847.26,4796.46
+2025-10-27,Social Media,LinkedIn Lead Gen,449,26,6,3,2,1,303.78,2265.13
+2025-10-27,Email Marketing,Lifecycle Nurture,145,10,7,4,2,0,30.46,0.0
+2025-10-27,Referral,Partner Program,92,2,1,0,0,0,43.09,0.0
+2025-10-27,Direct Traffic,Brand Direct,157,3,3,1,1,0,0.0,0.0
+2025-10-28,Organic Search,Product Comparison Pages,339,16,7,3,1,0,42.27,0.0
+2025-10-28,Paid Search,Brand Search,321,19,10,4,2,0,346.2,0.0
+2025-10-28,Social Media,Paid Social Awareness,408,20,6,4,3,1,286.07,3608.33
+2025-10-28,Email Marketing,Monthly Newsletter,192,15,7,4,3,2,39.61,8683.67
+2025-10-28,Referral,Customer Referrals,71,6,6,3,2,1,34.67,6734.4
+2025-10-28,Direct Traffic,Brand Direct,144,3,1,0,0,0,0.0,0.0
+2025-10-29,Organic Search,SEO Core Blog,386,20,11,6,3,1,53.34,5153.69
+2025-10-29,Paid Search,Non-Brand Solutions,294,9,2,2,1,1,765.16,4820.87
+2025-10-29,Social Media,LinkedIn Lead Gen,488,26,7,3,1,0,382.05,0.0
+2025-10-29,Email Marketing,Lifecycle Nurture,165,6,2,2,2,1,35.82,3881.23
+2025-10-29,Referral,Partner Program,96,4,2,2,1,1,41.12,5404.56
+2025-10-29,Direct Traffic,Brand Direct,163,7,5,3,2,1,0.0,4215.27
+2025-10-30,Organic Search,Product Comparison Pages,380,13,6,5,2,0,48.28,0.0
+2025-10-30,Paid Search,Brand Search,354,14,9,3,1,1,453.07,5039.5
+2025-10-30,Social Media,Paid Social Awareness,418,11,2,1,1,0,287.56,0.0
+2025-10-30,Email Marketing,Monthly Newsletter,198,12,11,8,7,0,49.58,0.0
+2025-10-30,Referral,Customer Referrals,90,8,4,4,2,0,39.89,0.0
+2025-10-30,Direct Traffic,Brand Direct,140,5,3,1,0,0,0.0,0.0
+2025-10-31,Organic Search,SEO Core Blog,447,11,5,3,1,1,67.51,4789.69
+2025-10-31,Paid Search,Non-Brand Solutions,312,13,3,2,1,0,824.54,0.0
+2025-10-31,Social Media,LinkedIn Lead Gen,481,22,4,1,0,0,319.16,0.0
+2025-10-31,Email Marketing,Lifecycle Nurture,145,12,10,4,2,1,31.71,4151.34
+2025-10-31,Referral,Partner Program,92,5,3,2,2,2,42.77,11829.02
+2025-10-31,Direct Traffic,Brand Direct,155,3,0,0,0,0,0.0,0.0
+2025-11-01,Organic Search,Product Comparison Pages,228,9,7,6,5,2,32.15,8453.11
+2025-11-01,Paid Search,Brand Search,213,9,1,1,0,0,267.73,0.0
+2025-11-01,Social Media,Paid Social Awareness,284,10,2,1,0,0,180.87,0.0
+2025-11-01,Email Marketing,Monthly Newsletter,133,12,8,6,5,2,27.53,7879.67
+2025-11-01,Referral,Customer Referrals,53,4,3,2,2,0,22.56,0.0
+2025-11-01,Direct Traffic,Brand Direct,97,3,2,1,1,0,0.0,0.0
+2025-11-02,Organic Search,SEO Core Blog,284,9,6,3,2,1,38.16,4532.66
+2025-11-02,Paid Search,Non-Brand Solutions,193,5,2,1,0,0,469.58,0.0
+2025-11-02,Social Media,LinkedIn Lead Gen,307,12,2,1,0,0,214.87,0.0
+2025-11-02,Email Marketing,Lifecycle Nurture,98,8,5,3,2,0,23.1,0.0
+2025-11-02,Referral,Partner Program,67,1,1,1,0,0,29.01,0.0
+2025-11-02,Direct Traffic,Brand Direct,94,4,2,2,1,0,0.0,0.0
+2025-11-03,Organic Search,Product Comparison Pages,364,15,10,6,5,4,51.89,18560.31
+2025-11-03,Paid Search,Brand Search,322,12,6,0,0,0,326.52,0.0
+2025-11-03,Social Media,Paid Social Awareness,409,22,9,3,1,0,311.25,0.0
+2025-11-03,Email Marketing,Monthly Newsletter,175,11,5,3,1,0,37.45,0.0
+2025-11-03,Referral,Customer Referrals,90,6,5,4,2,1,42.12,5437.36
+2025-11-03,Direct Traffic,Brand Direct,161,8,3,2,1,0,0.0,0.0
+2025-11-04,Organic Search,SEO Core Blog,454,13,10,7,5,1,71.13,5215.8
+2025-11-04,Paid Search,Non-Brand Solutions,296,12,7,4,1,0,727.31,0.0
+2025-11-04,Social Media,LinkedIn Lead Gen,501,20,8,3,0,0,361.49,0.0
+2025-11-04,Email Marketing,Lifecycle Nurture,168,18,8,8,6,3,39.13,15353.99
+2025-11-04,Referral,Partner Program,104,6,4,3,3,2,45.29,11845.36
+2025-11-04,Direct Traffic,Brand Direct,170,5,2,1,1,1,0.0,3114.35
+2025-11-05,Organic Search,Product Comparison Pages,390,22,12,8,7,1,48.97,3823.7
+2025-11-05,Paid Search,Brand Search,340,13,6,2,0,0,394.47,0.0
+2025-11-05,Social Media,Paid Social Awareness,398,17,4,1,0,0,292.02,0.0
+2025-11-05,Email Marketing,Monthly Newsletter,177,16,6,5,1,1,40.78,4267.99
+2025-11-05,Referral,Customer Referrals,82,5,5,3,2,0,33.13,0.0
+2025-11-05,Direct Traffic,Brand Direct,162,1,1,1,1,1,0.0,4656.46
+2025-11-06,Organic Search,SEO Core Blog,448,18,9,5,3,1,57.82,4944.77
+2025-11-06,Paid Search,Non-Brand Solutions,307,7,1,1,0,0,785.19,0.0
+2025-11-06,Social Media,LinkedIn Lead Gen,467,9,3,1,0,0,300.98,0.0
+2025-11-06,Email Marketing,Lifecycle Nurture,146,10,5,2,2,1,34.32,4377.02
+2025-11-06,Referral,Partner Program,71,2,1,0,0,0,35.75,0.0
+2025-11-06,Direct Traffic,Brand Direct,144,6,3,1,1,0,0.0,0.0
+2025-11-07,Organic Search,Product Comparison Pages,383,12,5,4,2,0,54.77,0.0
+2025-11-07,Paid Search,Brand Search,358,13,4,1,1,1,402.31,4554.3
+2025-11-07,Social Media,Paid Social Awareness,449,17,2,0,0,0,333.39,0.0
+2025-11-07,Email Marketing,Monthly Newsletter,199,13,9,4,1,0,40.38,0.0
+2025-11-07,Referral,Customer Referrals,109,7,5,5,2,1,46.15,4820.58
+2025-11-07,Direct Traffic,Brand Direct,152,2,0,0,0,0,0.0,0.0
+2025-11-08,Organic Search,SEO Core Blog,258,6,3,3,3,0,32.32,0.0
+2025-11-08,Paid Search,Non-Brand Solutions,185,7,5,4,3,0,410.42,0.0
+2025-11-08,Social Media,LinkedIn Lead Gen,319,10,1,1,1,0,223.07,0.0
+2025-11-08,Email Marketing,Lifecycle Nurture,107,4,2,1,1,1,24.74,3786.15
+2025-11-08,Referral,Partner Program,60,6,4,3,2,1,25.87,5011.33
+2025-11-08,Direct Traffic,Brand Direct,94,3,2,1,0,0,0.0,0.0
+2025-11-09,Organic Search,Product Comparison Pages,261,7,2,2,1,1,36.02,5411.12
+2025-11-09,Paid Search,Brand Search,211,5,1,1,0,0,222.95,0.0
+2025-11-09,Social Media,Paid Social Awareness,269,11,5,1,0,0,185.71,0.0
+2025-11-09,Email Marketing,Monthly Newsletter,113,11,8,2,1,0,23.56,0.0
+2025-11-09,Referral,Customer Referrals,50,1,0,0,0,0,22.08,0.0
+2025-11-09,Direct Traffic,Brand Direct,106,5,2,1,0,0,0.0,0.0
+2025-11-10,Organic Search,SEO Core Blog,412,20,9,2,1,1,56.21,5566.15
+2025-11-10,Paid Search,Non-Brand Solutions,328,18,7,1,1,1,710.03,5386.43
+2025-11-10,Social Media,LinkedIn Lead Gen,509,16,5,1,0,0,383.45,0.0
+2025-11-10,Email Marketing,Lifecycle Nurture,169,5,4,3,1,0,40.06,0.0
+2025-11-10,Referral,Partner Program,96,11,4,4,2,1,48.89,5156.34
+2025-11-10,Direct Traffic,Brand Direct,138,4,2,1,1,0,0.0,0.0
+2025-11-11,Organic Search,Product Comparison Pages,366,11,4,1,1,0,56.09,0.0
+2025-11-11,Paid Search,Brand Search,312,17,8,7,6,1,337.95,3822.51
+2025-11-11,Social Media,Paid Social Awareness,399,17,4,1,0,0,324.28,0.0
+2025-11-11,Email Marketing,Monthly Newsletter,193,14,12,7,5,2,46.98,7466.76
+2025-11-11,Referral,Customer Referrals,92,5,1,0,0,0,39.9,0.0
+2025-11-11,Direct Traffic,Brand Direct,153,2,2,1,0,0,0.0,0.0
+2025-11-12,Organic Search,SEO Core Blog,420,19,13,8,6,4,64.68,17554.67
+2025-11-12,Paid Search,Non-Brand Solutions,286,10,3,2,0,0,661.7,0.0
+2025-11-12,Social Media,LinkedIn Lead Gen,459,13,1,0,0,0,350.66,0.0
+2025-11-12,Email Marketing,Lifecycle Nurture,143,9,6,1,1,0,31.13,0.0
+2025-11-12,Referral,Partner Program,103,4,2,2,1,1,44.66,6034.72
+2025-11-12,Direct Traffic,Brand Direct,147,6,2,1,1,1,0.0,4030.56
+2025-11-13,Organic Search,Product Comparison Pages,354,10,8,2,1,0,53.04,0.0
+2025-11-13,Paid Search,Brand Search,355,15,10,2,1,0,398.08,0.0
+2025-11-13,Social Media,Paid Social Awareness,429,23,7,2,2,0,277.69,0.0
+2025-11-13,Email Marketing,Monthly Newsletter,165,5,3,2,1,0,40.2,0.0
+2025-11-13,Referral,Customer Referrals,83,6,5,2,2,2,39.95,12566.97
+2025-11-13,Direct Traffic,Brand Direct,167,7,4,3,1,0,0.0,0.0
+2025-11-14,Organic Search,SEO Core Blog,435,14,8,3,3,0,53.64,0.0
+2025-11-14,Paid Search,Non-Brand Solutions,305,20,11,3,2,0,755.1,0.0
+2025-11-14,Social Media,LinkedIn Lead Gen,478,17,4,1,1,0,375.94,0.0
+2025-11-14,Email Marketing,Lifecycle Nurture,148,13,5,3,2,0,31.06,0.0
+2025-11-14,Referral,Partner Program,104,5,3,2,1,1,43.68,5342.53
+2025-11-14,Direct Traffic,Brand Direct,147,7,1,1,0,0,0.0,0.0
+2025-11-15,organic ,Product Comparison Pages,224,9,4,0,0,0,35.46,0.0
+2025-11-15,Paid Search,Brand Search,217,8,0,0,0,0,257.25,0.0
+2025-11-15,Social Media,Paid Social Awareness,288,7,1,0,0,0,235.06,0.0
+2025-11-15,Email Marketing,Monthly Newsletter,124,4,2,1,1,1,30.89,4109.44
+2025-11-15,Referral,Customer Referrals,58,2,0,0,0,0,23.07,0.0
+2025-11-15,Direct Traffic,Brand Direct,99,2,2,1,0,0,0.0,0.0
+2025-11-16,Organic Search,SEO Core Blog,272,11,5,3,2,0,34.7,0.0
+2025-11-16,Paid Search,Non-Brand Solutions,205,11,6,3,2,0,559.18,0.0
+2025-11-16,Social Media,LinkedIn Lead Gen,297,18,4,1,0,0,202.8,0.0
+2025-11-16,Email Marketing,Lifecycle Nurture,82,7,5,1,1,1,19.84,3044.9
+2025-11-16,Referral,Partner Program,53,3,2,0,0,0,22.17,0.0
+2025-11-16,Direct Traffic,Brand Direct,114,6,5,2,2,0,0.0,0.0
+2025-11-17,Organic Search,Product Comparison Pages,357,10,3,2,2,0,45.88,0.0
+2025-11-17,Paid Search,Brand Search,360,17,5,2,1,0,371.57,0.0
+2025-11-17,Social Media,Paid Social Awareness,447,7,2,1,0,0,342.63,0.0
+2025-11-17,Email Marketing,Monthly Newsletter,184,15,12,10,10,4,35.94,17156.09
+2025-11-17,Referral,Customer Referrals,89,2,1,1,1,0,37.76,0.0
+2025-11-17,Direct Traffic,Brand Direct,126,3,1,1,1,0,0.0,0.0
+2025-11-18,Organic Search,SEO Core Blog,435,13,12,8,8,2,60.97,6945.9
+2025-11-18,Paid Search,Non-Brand Solutions,328,19,6,3,1,0,796.68,0.0
+2025-11-18,Social media ,LinkedIn Lead Gen,518,23,5,0,0,0,370.45,0.0
+2025-11-18,Email Marketing,Lifecycle Nurture,172,11,9,7,5,2,42.9,8323.38
+2025-11-18,Referral,Partner Program,86,3,1,0,0,0,42.47,0.0
+2025-11-18,Direct Traffic,Brand Direct,151,10,6,0,0,0,0.0,0.0
+2025-11-19,Organic Search,Product Comparison Pages,360,12,5,3,2,2,55.38,9358.71
+2025-11-19,Paid Search,Brand Search,354,15,8,5,2,0,383.69,0.0
+2025-11-19,Social Media,Paid Social Awareness,430,18,4,0,0,0,303.87,0.0
+2025-11-19,Email Marketing,Monthly Newsletter,176,13,9,5,3,1,39.78,4296.94
+2025-11-19,Referral,Customer Referrals,82,8,3,3,3,1,41.44,5573.05
+2025-11-19,Direct Traffic,Brand Direct,150,5,2,0,0,0,0.0,0.0
+2025-11-20,Organic Search,SEO Core Blog,432,13,9,4,3,0,57.99,0.0
+2025-11-20,Paid Search,Non-Brand Solutions,285,15,7,5,0,0,761.22,0.0
+2025-11-20,Social Media,LinkedIn Lead Gen,472,24,5,1,0,0,352.07,0.0
+2025-11-20,Email Marketing,Lifecycle Nurture,157,9,6,5,2,0,33.63,0.0
+2025-11-20,Referral,Partner Program,95,10,3,2,2,1,38.95,3973.65
+2025-11-20,Direct Traffic,Brand Direct,146,4,4,3,1,0,0.0,0.0
+2025-11-21,Organic Search,Product Comparison Pages,355,14,9,8,4,1,50.46,2705.8
+2025-11-21,Paid Search,Brand Search,381,13,5,4,3,1,444.82,5003.56
+2025-11-21,Social Media,Paid Social Awareness,462,20,4,1,1,0,323.55,0.0
+2025-11-21,Email Marketing,Monthly Newsletter,191,6,5,2,1,1,38.98,5243.38
+2025-11-21,Referral,Customer Referrals,97,3,3,3,3,1,39.29,4744.25
+2025-11-21,Direct Traffic,Brand Direct,147,10,7,3,2,1,0.0,2649.37
+2025-11-22,Organic Search,SEO Core Blog,290,11,5,4,4,1,37.37,4468.31
+2025-11-22,Paid Search,Non-Brand Solutions,203,8,4,1,1,1,521.86,5304.52
+2025-11-22,Social Media,LinkedIn Lead Gen,313,8,4,3,2,0,250.99,0.0
+2025-11-22,Email Marketing,Lifecycle Nurture,98,10,7,4,4,3,21.63,14454.79
+2025-11-22,Referral,Partner Program,64,3,3,2,1,1,31.35,4272.95
+2025-11-22,Direct Traffic,Brand Direct,103,3,2,1,0,0,0.0,0.0
+2025-11-23,Organic Search,Product Comparison Pages,228,13,9,8,6,2,32.5,7888.51
+2025-11-23,Paid Search,Brand Search,210,10,4,1,1,1,265.41,4382.11
+2025-11-23,Social Media,Paid Social Awareness,268,9,2,2,0,0,191.05,0.0
+2025-11-23,Email Marketing,Monthly Newsletter,116,10,8,5,4,1,24.56,4157.47
+2025-11-23,Referral,Customer Referrals,65,2,2,1,0,0,27.16,0.0
+2025-11-23,Direct Traffic,Brand Direct,106,2,0,0,0,0,0.0,0.0
+2025-11-24,Organic Search,SEO Core Blog,417,22,11,8,4,2,52.35,7667.43
+2025-11-24,Paid Search,Non-Brand Solutions,294,10,5,3,1,1,803.82,5389.09
+2025-11-24,Social Media,LinkedIn Lead Gen,502,18,5,0,0,0,,0.0
+2025-11-24,Email Marketing,Lifecycle Nurture,158,9,4,2,0,0,31.87,0.0
+2025-11-24,Referral,Partner Program,122,5,3,3,3,2,61.97,10189.56
+2025-11-24,Direct Traffic,Brand Direct,146,6,2,2,1,0,0.0,0.0
+2025-11-25,Organic Search,Product Comparison Pages,373,11,9,6,5,2,53.2,8485.75
+2025-11-25,Paid Search,Brand Search,368,10,5,1,1,1,442.49,4670.2
+2025-11-25,Social Media,Paid Social Awareness,445,19,4,2,0,0,314.86,0.0
+2025-11-25,Email Marketing,Monthly Newsletter,193,11,4,3,2,0,47.37,0.0
+2025-11-25,Referral,Customer Referrals,87,3,3,2,2,2,42.67,10701.69
+2025-11-25,Direct Traffic,Brand Direct,170,6,2,0,0,0,0.0,0.0
+2025-11-26,Organic Search,SEO Core Blog,443,13,4,4,3,0,68.25,0.0
+2025-11-26,Paid Search,Non-Brand Solutions,307,14,7,4,3,0,732.0,0.0
+2025-11-26,Social Media,LinkedIn Lead Gen,480,27,6,2,1,0,321.53,0.0
+2025-11-26,Email Marketing,Lifecycle Nurture,158,11,4,1,1,0,37.0,0.0
+2025-11-26,Referral,Partner Program,106,9,3,1,1,1,53.41,5100.1
+2025-11-26,Direct Traffic,Brand Direct,156,4,2,1,1,0,0.0,0.0
+2025-11-27,Organic Search,Product Comparison Pages,373,12,7,4,4,2,58.28,9069.07
+2025-11-27,Paid Search,Brand Search,390,24,7,5,4,2,471.28,9637.64
+2025-11-27,Social Media,Paid Social Awareness,438,20,7,1,0,0,302.75,0.0
+2025-11-27,Email Marketing,Monthly Newsletter,176,9,5,0,0,0,36.93,0.0
+2025-11-27,Referral,Customer Referrals,68,4,2,1,1,0,30.12,0.0
+2025-11-27,Direct Traffic,Brand Direct,149,4,1,1,1,1,0.0,4363.66
+2025-11-28,Organic Search,SEO Core Blog,430,13,8,5,4,1,60.01,3515.51
+2025-11-28,Paid Search,Non-Brand Solutions,329,15,5,4,3,0,843.96,0.0
+2025-11-28,Social Media,LinkedIn Lead Gen,481,19,9,4,2,0,383.91,0.0
+2025-11-28,Email Marketing,Lifecycle Nurture,173,9,6,2,1,0,34.87,0.0
+2025-11-28,Referral,Partner Program,108,12,9,4,1,1,48.26,6073.1
+2025-11-28,Direct Traffic,Brand Direct,155,4,2,2,2,0,0.0,0.0
+2025-11-29,Organic Search,Product Comparison Pages,225,10,9,5,5,4,31.02,15721.05
+2025-11-29,Paid Search,Brand Search,222,11,3,1,1,0,249.71,0.0
+2025-11-29,Social Media,Paid Social Awareness,289,10,2,0,0,0,210.89,0.0
+2025-11-29,Email Marketing,Monthly Newsletter,110,9,7,7,5,1,21.78,3650.82
+2025-11-29,Referral,Customer Referrals,59,5,4,4,4,1,24.4,5171.89
+2025-11-29,Direct Traffic,Brand Direct,87,4,1,0,0,0,0.0,0.0
+2025-11-30,Organic Search,SEO Core Blog,261,9,4,3,2,1,39.62,3280.19
+2025-11-30,Paid Search,Non-Brand Solutions,199,7,2,1,1,0,455.76,0.0
+2025-11-30,Social Media,LinkedIn Lead Gen,297,10,2,0,0,0,215.05,0.0
+2025-11-30,Email Marketing,Lifecycle Nurture,97,9,4,1,1,0,23.94,0.0
+2025-11-30,Referral,Partner Program,58,2,1,0,0,0,26.79,0.0
+2025-11-30,Direct Traffic,Brand Direct,91,3,1,0,0,0,0.0,0.0
+2025-12-01,Organic Search,Product Comparison Pages,289,7,2,1,1,0,38.35,0.0
+2025-12-01,Paid Search,Brand Search,308,15,4,1,0,0,379.81,0.0
+2025-12-01,Social Media,Paid Social Awareness,348,10,4,1,0,0,274.72,0.0
+2025-12-01,Email Marketing,Monthly Newsletter,168,15,12,6,3,1,32.78,3663.5
+2025-12-01,Referral,Customer Referrals,73,2,1,0,0,0,31.17,0.0
+2025-12-01,Direct Traffic,Brand Direct,130,4,2,2,1,0,0.0,0.0
+2025-12-02,Organic Search,SEO Core Blog,322,11,4,4,4,3,45.03,14061.1
+2025-12-02,Paid Search,Non-Brand Solutions,254,14,8,3,1,0,623.54,0.0
+2025-12-02,Social Media,LinkedIn Lead Gen,445,20,6,2,1,0,297.64,0.0
+2025-12-02,Email Marketing,Lifecycle Nurture,128,10,9,5,3,2,27.58,8485.55
+2025-12-02,Referral,Partner Program,85,7,5,3,2,1,35.02,5658.44
+2025-12-02,Direct Traffic,Brand Direct,125,0,0,0,0,0,0.0,0.0
+2025-12-03,Organic Search,Product Comparison Pages,302,11,3,2,1,1,44.64,4114.36
+2025-12-03,Paid Search,Brand Search,275,10,4,3,1,0,343.42,0.0
+2025-12-03,Social Media,Paid Social Awareness,341,17,3,2,1,0,260.01,0.0
+2025-12-03,Email Marketing,Monthly Newsletter,151,2,2,2,0,0,30.17,0.0
+2025-12-03,Referral,Customer Referrals,68,3,2,2,2,0,28.1,0.0
+2025-12-03,Direct Traffic,Brand Direct,103,3,2,2,1,0,0.0,0.0
+2025-12-04,Organic Search,SEO Core Blog,344,8,5,5,2,1,44.32,5295.08
+2025-12-04,Paid Search,Non-Brand Solutions,238,3,1,0,0,0,606.48,0.0
+2025-12-04,Social Media,LinkedIn Lead Gen,399,17,2,0,0,0,305.01,0.0
+2025-12-04,Email Marketing,Lifecycle Nurture,129,8,4,3,2,0,26.08,0.0
+2025-12-04,Referral,Partner Program,96,3,2,2,2,2,43.9,9574.91
+2025-12-04,Direct Traffic,Brand Direct,139,3,2,1,1,0,0.0,0.0
+2025-12-05,Organic Search,Product Comparison Pages,295,9,7,6,2,1,45.63,3480.93
+2025-12-05,Paid Search,Brand Search,316,16,6,2,0,0,323.32,0.0
+2025-12-05,Social Media,Paid Social Awareness,356,10,2,0,0,0,245.14,0.0
+2025-12-05,Email Marketing,Monthly Newsletter,165,11,9,8,4,2,35.09,9530.05
+2025-12-05,Referral,Customer Referrals,61,5,3,2,1,0,31.14,0.0
+2025-12-05,Direct Traffic,Brand Direct,125,0,0,0,0,0,0.0,0.0
+2025-12-06,Organic Search,SEO Core Blog,227,5,3,2,0,0,30.9,0.0
+2025-12-06,Paid Search,Non-Brand Solutions,167,10,5,2,1,0,461.86,0.0
+2025-12-06,Social Media,LinkedIn Lead Gen,275,9,3,2,2,1,219.63,2351.8
+2025-12-06,Email Marketing,Lifecycle Nurture,78,1,1,1,0,0,16.92,0.0
+2025-12-06,Referral,Partner Program,56,8,4,4,2,2,27.06,10275.41
+2025-12-06,Direct Traffic,Brand Direct,73,2,0,0,0,0,0.0,0.0
+2025-12-07,Organic Search,Product Comparison Pages,198,7,4,4,2,1,29.53,4396.78
+2025-12-07,Paid Search,Brand Search,166,9,7,3,3,1,175.29,4906.1
+2025-12-07,Social Media,Paid Social Awareness,251,15,1,1,1,0,201.46,0.0
+2025-12-07,Email Marketing,Monthly Newsletter,96,9,8,3,1,0,19.73,0.0
+2025-12-07,Referral,Customer Referrals,45,5,2,2,2,2,19.49,8911.78
+2025-12-07,Direct Traffic,Brand Direct,66,1,1,0,0,0,0.0,0.0
+2025-12-08,Organic Search,SEO Core Blog,369,18,6,5,4,1,48.31,4907.45
+2025-12-08,Paid Search,Non-Brand Solutions,254,11,5,2,1,0,625.74,0.0
+2025-12-08,Social Media,LinkedIn Lead Gen,401,16,4,3,2,0,314.7,0.0
+2025-12-08,Email Marketing,Lifecycle Nurture,153,11,6,3,2,1,35.43,4921.76
+2025-12-08,Referral,Partner Program,89,3,2,2,2,0,42.58,0.0
+2025-12-08,Direct Traffic,Brand Direct,113,3,1,1,0,0,0.0,0.0
+2025-12-09,Organic Search,Product Comparison Pages,328,11,8,6,3,0,47.14,0.0
+2025-12-09,Paid Search,Brand Search,303,4,4,1,0,0,350.78,0.0
+2025-12-09,Social Media,Paid Social Awareness,331,11,1,0,0,0,234.3,0.0
+2025-12-09,Email Marketing,Monthly Newsletter,123,3,1,1,0,0,28.58,0.0
+2025-12-09,Referral,Customer Referrals,73,7,3,3,1,0,36.21,0.0
+2025-12-09,Direct Traffic,Brand Direct,128,2,2,2,2,1,0.0,3681.52
+2025-12-10,Organic Search,SEO Core Blog,309,13,8,6,3,1,44.11,4492.9
+2025-12-10,Paid Search,Non-Brand Solutions,252,13,4,2,1,0,545.4,0.0
+2025-12-10,Social Media,LinkedIn Lead Gen,388,12,4,0,0,0,251.3,0.0
+2025-12-10,Email Marketing,Lifecycle Nurture,128,7,4,3,3,1,25.89,5114.3
+2025-12-10,Referral,Partner Program,79,6,3,3,3,2,31.32,10708.05
+2025-12-10,Direct Traffic,Brand Direct,115,3,2,1,0,0,0.0,0.0
+2025-12-11,Organic Search,Product Comparison Pages,329,13,8,4,1,1,46.11,3667.79
+2025-12-11,Paid Search,Brand Search,299,13,7,0,0,0,363.72,0.0
+2025-12-11,Social Media,Paid Social Awareness,336,7,3,1,1,0,258.42,0.0
+2025-12-11,Email Marketing,Monthly Newsletter,169,6,4,4,3,1,36.21,4430.28
+2025-12-11,Referral,Customer Referrals,69,3,2,2,2,0,33.61,0.0
+2025-12-11,Direct Traffic,Brand Direct,134,4,2,1,0,0,0.0,0.0
+2025-12-12,Organic Search,SEO Core Blog,341,15,9,8,5,1,53.69,4753.19
+2025-12-12,Paid Search,Non-Brand Solutions,250,10,6,2,1,0,647.75,0.0
+2025-12-12,Social Media,LinkedIn Lead Gen,373,10,0,0,0,0,238.54,0.0
+2025-12-12,Email Marketing,Lifecycle Nurture,126,6,3,3,2,1,26.38,5079.57
+2025-12-12,Referral,Partner Program,87,3,2,1,0,0,36.69,0.0
+2025-12-12,Direct Traffic,Brand Direct,110,4,1,0,0,0,0.0,0.0
+2025-12-13,Organic Search,Product Comparison Pages,173,5,2,2,2,1,23.97,4660.37
+2025-12-13,Paid Search,Brand Search,199,5,3,1,0,0,214.8,0.0
+2025-12-13,Social Media,Paid Social Awareness,238,9,3,0,0,0,175.36,0.0
+2025-12-13,Email Marketing,Monthly Newsletter,101,9,5,4,2,2,19.78,8311.78
+2025-12-13,Referral,Customer Referrals,53,1,0,0,0,0,23.2,0.0
+2025-12-13,Direct Traffic,Brand Direct,78,4,2,0,0,0,0.0,0.0
+2025-12-14,Organic Search,SEO Core Blog,224,2,1,1,1,0,32.16,0.0
+2025-12-14,Paid Search,Non-Brand Solutions,168,11,3,2,1,0,393.08,0.0
+2025-12-14,Social Media,LinkedIn Lead Gen,244,10,2,1,1,1,168.43,2493.55
+2025-12-14,Email Marketing,Lifecycle Nurture,101,8,5,3,2,0,23.67,0.0
+2025-12-14,Referral,Partner Program,54,6,3,2,2,2,24.05,9329.13
+2025-12-14,Direct Traffic,Brand Direct,68,3,3,1,1,0,0.0,0.0
+2025-12-15,Organic Search,Product Comparison Pages,299,14,10,8,5,2,42.01,7628.38
+2025-12-15,Paid Search,Brand Search,270,16,8,5,4,1,343.76,5148.45
+2025-12-15,Social Media,Paid Social Awareness,357,21,2,0,0,0,233.18,0.0
+2025-12-15,Email Marketing,Monthly Newsletter,158,9,4,3,1,0,36.23,0.0
+2025-12-15,Referral,Customer Referrals,67,3,2,2,1,0,28.9,0.0
+2025-12-15,Direct Traffic,Brand Direct,136,3,1,0,0,0,0.0,0.0
+2025-12-16,Organic Search,SEO Core Blog,381,11,8,6,5,3,53.94,12062.64
+2025-12-16,Paid Search,Non-Brand Solutions,259,9,4,2,1,0,703.36,0.0
+2025-12-16,Social Media,LinkedIn Lead Gen,407,11,1,1,1,0,329.14,0.0
+2025-12-16,Email Marketing,Lifecycle Nurture,122,11,5,3,2,1,24.99,5003.71
+2025-12-16,Referral,Partner Program,72,2,1,1,1,1,33.82,6624.83
+2025-12-16,Direct Traffic,Brand Direct,123,2,2,1,1,0,0.0,0.0
+2025-12-17,Organic Search,Product Comparison Pages,309,13,7,3,1,0,42.12,0.0
+2025-12-17,Paid Search,Brand Search,293,9,5,3,1,0,369.51,0.0
+2025-12-17,Social Media,Paid Social Awareness,346,12,2,1,1,0,232.14,0.0
+2025-12-17,Email Marketing,Monthly Newsletter,145,12,9,5,4,0,28.15,0.0
+2025-12-17,Referral,Customer Referrals,83,3,3,2,2,2,40.2,9822.27
+2025-12-17,Direct Traffic,Brand Direct,140,4,3,2,2,0,0.0,0.0
+2025-12-18,Organic Search,SEO Core Blog,375,11,7,3,3,1,46.45,3942.18
+2025-12-18,Paid Search,Non-Brand Solutions,232,23,8,5,3,2,505.34,9562.55
+2025-12-18,Social Media,LinkedIn Lead Gen,406,19,8,4,2,1,315.31,3610.45
+2025-12-18,Email Marketing,Lifecycle Nurture,123,9,6,3,2,1,24.64,4152.78
+2025-12-18,Referral,Partner Program,96,6,3,0,0,0,40.96,0.0
+2025-12-18,Direct Traffic,Brand Direct,141,3,3,2,1,1,0.0,3540.7
+2025-12-19,Organic Search,Product Comparison Pages,287,11,6,2,1,0,37.38,0.0
+2025-12-19,Paid Search,Brand Search,303,12,6,0,0,0,356.29,0.0
+2025-12-19,Social Media,Paid Social Awareness,349,12,3,1,0,0,240.93,0.0
+2025-12-19,Email Marketing,Monthly Newsletter,146,6,5,3,3,0,36.59,0.0
+2025-12-19,Referral,Customer Referrals,72,4,3,1,0,0,29.77,0.0
+2025-12-19,Direct Traffic,Brand Direct,130,7,2,1,1,0,0.0,0.0
+2025-12-20,Organic Search,SEO Core Blog,169,3,2,2,2,0,26.11,0.0
+2025-12-20,Paid Search,Non-Brand Solutions,108,4,0,0,0,0,274.45,0.0
+2025-12-20,Social Media,LinkedIn Lead Gen,163,8,2,0,0,0,112.74,0.0
+2025-12-20,Email Marketing,Lifecycle Nurture,64,2,0,0,0,0,13.53,0.0
+2025-12-20,Referral,Partner Program,35,2,1,1,0,0,15.97,0.0
+2025-12-20,Direct Traffic,Brand Direct,72,3,1,0,0,0,0.0,0.0
+2025-12-21,Organic Search,Product Comparison Pages,155,6,4,3,3,0,24.01,0.0
+2025-12-21,Paid Search,Brand Search,123,5,3,1,1,0,141.55,0.0
+2025-12-21,Social Media,Paid Social Awareness,155,6,2,1,0,0,117.09,0.0
+2025-12-21,Email Marketing,Monthly Newsletter,67,7,3,0,0,0,14.89,0.0
+2025-12-21,Referral,Customer Referrals,32,3,2,1,1,1,15.59,3283.92
+2025-12-21,Direct Traffic,Brand Direct,58,1,1,1,1,1,0.0,3709.02
+2025-12-22,Organic Search,SEO Core Blog,248,9,6,3,1,1,39.52,4804.96
+2025-12-22,Paid Search,Non-Brand Solutions,198,9,2,0,0,0,548.58,0.0
+2025-12-22,Social Media,,292,13,2,0,0,0,196.18,0.0
+2025-12-22,Email Marketing,Lifecycle Nurture,103,8,5,0,0,0,23.82,0.0
+2025-12-22,Referral,Partner Program,67,0,0,0,0,0,31.76,0.0
+2025-12-22,Direct Traffic,Brand Direct,76,2,1,0,0,0,0.0,0.0
+2025-12-23,Organic Search,Product Comparison Pages,214,7,7,4,3,1,27.87,4458.93
+2025-12-23,Paid Search,Brand Search,214,11,2,2,1,1,265.47,2807.31
+2025-12-23,Social Media,Paid Social Awareness,240,7,1,0,0,0,185.02,0.0
+2025-12-23,Email Marketing,Monthly Newsletter,113,4,3,2,1,0,24.45,0.0
+2025-12-23,Referral,Customer Referrals,55,5,4,2,2,1,23.75,6138.59
+2025-12-23,Direct Traffic,Brand Direct,86,3,2,1,0,0,0.0,0.0
+2025-12-24,Organic Search,SEO Core Blog,267,9,6,5,1,0,36.38,0.0
+2025-12-24,Paid Search,Non-Brand Solutions,162,6,3,1,0,0,400.73,0.0
+2025-12-24,Social Media,LinkedIn Lead Gen,258,12,1,1,0,0,206.78,0.0
+2025-12-24,Email Marketing,Lifecycle Nurture,99,8,0,0,0,0,23.61,0.0
+2025-12-24,Referral,Partner Program,61,0,0,0,0,0,24.32,0.0
+2025-12-24,Direct Traffic,Brand Direct,99,3,1,1,1,0,0.0,0.0
+2025-12-25,Organic Search,Product Comparison Pages,220,13,9,6,5,1,28.92,4286.18
+2025-12-25,Paid Search,Brand Search,239,12,7,4,4,2,292.28,8840.95
+2025-12-25,Social Media,Paid Social Awareness,254,8,1,0,0,0,202.8,0.0
+2025-12-25,Email Marketing,Monthly Newsletter,119,6,4,4,4,2,26.65,9484.4
+2025-12-25,Referral,Customer Referrals,57,4,2,2,2,1,26.89,4221.09
+2025-12-25,Direct Traffic,Brand Direct,84,1,0,0,0,0,0.0,0.0
+2025-12-26,Organic Search,SEO Core Blog,225,10,6,4,0,0,31.49,0.0
+2025-12-26,Paid Search,Non-Brand Solutions,179,6,3,1,0,0,386.16,0.0
+2025-12-26,Social Media,LinkedIn Lead Gen,307,8,1,0,0,0,228.86,0.0
+2025-12-26,Email Marketing,Lifecycle Nurture,91,5,4,2,1,1,17.91,3670.87
+2025-12-26,Referral,Partner Program,65,5,3,3,1,1,28.91,5820.58
+2025-12-26,Direct Traffic,Brand Direct,100,5,3,1,1,1,0.0,5205.45
+2025-12-27,Organic Search,Product Comparison Pages,128,3,2,2,2,0,17.43,0.0
+2025-12-27,Paid Search,Brand Search,125,6,1,0,0,0,143.77,0.0
+2025-12-27,Social Media,Paid Social Awareness,160,5,3,0,0,0,105.15,0.0
+2025-12-27,Email Marketing,Monthly Newsletter,62,3,2,1,0,0,13.99,0.0
+2025-12-27,Referral,Customer Referrals,39,1,1,0,0,0,17.12,0.0
+2025-12-27,Direct Traffic,Brand Direct,64,3,3,1,1,0,0.0,0.0
+2025-12-28,Organic Search,SEO Core Blog,135,4,3,1,1,0,21.43,0.0
+2025-12-28,Paid Search,Non-Brand Solutions,106,2,2,0,0,0,243.24,0.0
+2025-12-28,Social Media,LinkedIn Lead Gen,195,8,3,1,0,0,143.69,0.0
+2025-12-28,Email Marketing,Lifecycle Nurture,59,5,4,4,3,2,12.26,8441.25
+2025-12-28,Referral,Partner Program,42,2,2,0,0,0,19.72,0.0
+2025-12-28,Direct Traffic,Brand Direct,63,3,2,0,0,0,0.0,0.0
+2025-12-29,Organic Search,Product Comparison Pages,185,4,1,0,0,0,28.73,0.0
+2025-12-29,Paid Search,Brand Search,202,9,4,1,1,0,204.49,0.0
+2025-12-29,Social Media,Paid Social Awareness,246,7,2,1,1,0,166.78,0.0
+2025-12-29,Email Marketing,Monthly Newsletter,104,7,5,1,0,0,20.39,0.0
+2025-12-29,Referral,Customer Referrals,47,3,2,2,1,0,20.8,0.0
+2025-12-29,Direct Traffic,Brand Direct,80,4,0,0,0,0,0.0,0.0
+2025-12-30,Organic Search,SEO Core Blog,256,13,8,7,5,3,33.29,13567.63
+2025-12-30,Paid Search,Non-Brand Solutions,179,9,3,1,1,0,427.21,0.0
+2025-12-30,Social Media,LinkedIn Lead Gen,279,5,1,1,0,0,199.31,0.0
+2025-12-30,Email Marketing,Lifecycle Nurture,97,10,5,3,1,1,23.86,5592.0
+2025-12-30,Referral,Partner Program,50,4,3,2,1,0,23.48,0.0
+2025-12-30,Direct Traffic,Brand Direct,113,3,2,1,1,1,0.0,3687.72
+2025-12-31,Organic Search,Product Comparison Pages,232,3,2,1,1,1,31.52,3815.33
+2025-12-31,Paid Search,Brand Search,219,7,4,1,0,0,255.56,0.0
+2025-12-31,Social Media,Paid Social Awareness,259,8,0,0,0,0,179.11,0.0
+2025-12-31,Email Marketing,Monthly Newsletter,111,2,1,0,0,0,22.94,0.0
+2025-12-31,Referral,Customer Referrals,50,3,3,3,1,0,23.22,0.0
+2025-12-31,Direct Traffic,Brand Direct,88,2,1,1,0,0,0.0,0.0
+2025-07-26,Social Media,Paid Social Awareness,184,2,0,0,0,0,117.51,0.0
+2025-10-09,Social Media,LinkedIn Lead Gen,514,23,5,2,2,0,374.73,0.0
+2025-01-02,Paid Search,Non-Brand Solutions,208,9,3,0,0,0,544.16,0.0
+2025-03-08,Referral,Customer Referrals,48,4,4,3,3,2,20.37,10555.07
+2025-06-26,Social Media,Paid Social Awareness,306,11,2,1,1,0,241.28,0.0
+2025-02-06,Paid Search,Brand Search,252,10,5,3,2,0,292.94,0.0
+2025-04-28,Direct Traffic,Brand Direct,118,2,0,0,0,0,0.0,0.0
+2025-02-04,Social Media,Paid Social Awareness,291,13,3,1,0,0,220.06,0.0
+2025-06-29,Email Marketing,Lifecycle Nurture,95,6,4,0,0,0,19.7,0.0
+2025-01-10,Organic Search,SEO Core Blog,251,13,6,6,2,0,38.71,0.0

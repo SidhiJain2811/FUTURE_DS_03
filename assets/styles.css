@@ -1,0 +1,498 @@
+/* Clean BI dashboard theme: dark navy sidebar, light canvas, blue & purple accents */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.stApp {
+    background-color: #F4F6FA;
+    color: #142033;
+}
+
+/* Main workspace spacing */
+.block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 2.5rem;
+    max-width: 1320px;
+}
+
+/* Dark navy sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #0F1C2E;
+    border-right: 1px solid #1E2E47;
+}
+
+section[data-testid="stSidebar"] .block-container {
+    padding-top: 1.25rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3,
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] label,
+section[data-testid="stSidebar"] span,
+section[data-testid="stSidebar"] div[data-testid="stMarkdownContainer"] {
+    color: #E2E8F0;
+}
+
+section[data-testid="stSidebar"] hr {
+    border-color: #243550;
+    margin: 0.75rem 0;
+}
+
+/* Sidebar brand header */
+.sidebar-brand {
+    padding: 0.25rem 0 0.85rem 0;
+    border-bottom: 1px solid #243550;
+    margin-bottom: 0.9rem;
+}
+
+.sidebar-brand .brand-tag {
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #8BA4C7;
+    margin-bottom: 0.2rem;
+}
+
+.sidebar-brand .brand-title {
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    line-height: 1.25;
+}
+
+.sidebar-section-label {
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #8BA4C7;
+    margin: 0.6rem 0 0.35rem 0;
+}
+
+/* Sidebar navigation radio styling */
+section[data-testid="stSidebar"] div[role="radiogroup"] > label {
+    background: transparent;
+    border-radius: 7px;
+    padding: 0.42rem 0.65rem;
+    margin-bottom: 0.15rem;
+    border: 1px solid transparent;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] > label:hover {
+    background-color: #182942;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] > label:has(input:checked) {
+    background-color: #1D3557;
+    border-color: #3B82F6;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] > label > div:first-child {
+    display: none;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] p {
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: #E2E8F0;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] > label:has(input:checked) p {
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+/* Sidebar inputs readable against dark background */
+section[data-testid="stSidebar"] [data-baseweb="select"] > div,
+section[data-testid="stSidebar"] [data-baseweb="input"] > div,
+section[data-testid="stSidebar"] input {
+    background-color: #16263D !important;
+    border-color: #2A3F5F !important;
+    color: #F1F5F9 !important;
+}
+
+section[data-testid="stSidebar"] [data-baseweb="select"] span,
+section[data-testid="stSidebar"] [data-baseweb="select"] svg {
+    color: #E2E8F0 !important;
+    fill: #CBD5E1 !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stDateInput"] svg {
+    color: #CBD5E1 !important;
+    fill: #CBD5E1 !important;
+}
+
+section[data-testid="stSidebar"] [data-baseweb="tag"] {
+    background-color: #2563EB !important;
+    color: #FFFFFF !important;
+}
+
+section[data-testid="stSidebar"] [data-baseweb="tag"] span {
+    color: #FFFFFF !important;
+}
+
+/* File uploader contrast inside dark sidebar */
+section[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] {
+    background-color: #16263D !important;
+    border: 1px dashed #3B82F6 !important;
+    border-radius: 8px !important;
+    color: #E2E8F0 !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] small,
+section[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] span {
+    color: #CBD5E1 !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] button {
+    background-color: #2563EB !important;
+    color: #FFFFFF !important;
+    border: none !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] button:hover {
+    background-color: #1D4ED8 !important;
+}
+
+/* Sidebar help tooltip icons readable */
+section[data-testid="stSidebar"] [data-testid="stTooltipHoverTarget"] svg {
+    color: #94A3B8 !important;
+}
+
+/* Clean tab bar styling */
+button[data-baseweb="tab"] {
+    font-weight: 500;
+    font-size: 0.88rem;
+    color: #475569;
+    padding-bottom: 0.55rem;
+}
+
+button[data-baseweb="tab"][aria-selected="true"] {
+    color: #1D4ED8;
+    font-weight: 600;
+}
+
+/* Expander header polish */
+details[data-testid="stExpander"] {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 9px;
+}
+
+/* Keep main workspace alert boxes crisp */
+div[data-testid="stAlert"] {
+    border-radius: 8px;
+}
+
+/* Hide extraneous footer & deploy button while keeping sidebar toggle */
+footer { visibility: hidden; }
+.stDeployButton { display: none; }
+
+section[data-testid="stSidebar"] button[kind="secondary"] {
+    background-color: #182942;
+    color: #E2E8F0;
+    border: 1px solid #2D4466;
+    font-weight: 500;
+}
+
+section[data-testid="stSidebar"] button[kind="secondary"]:hover {
+    background-color: #213756;
+    border-color: #60A5FA;
+    color: #FFFFFF;
+}
+
+section[data-testid="stSidebar"] [data-testid="stDownloadButton"] button {
+    background-color: #1E3A5F;
+    color: #F8FAFC;
+    border: 1px solid #3B82F6;
+    font-size: 0.82rem;
+    font-weight: 500;
+}
+
+section[data-testid="stSidebar"] [data-testid="stDownloadButton"] button:hover {
+    background-color: #2563EB;
+    color: #FFFFFF;
+}
+
+/* Page header */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1rem;
+    padding-bottom: 0.85rem;
+    border-bottom: 1px solid #E2E8F0;
+    margin-bottom: 1.2rem;
+}
+
+.page-header h1 {
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: #0F1C2E;
+    margin: 0;
+    letter-spacing: -0.02em;
+}
+
+.page-header .page-subtitle {
+    font-size: 0.88rem;
+    color: #5B6B82;
+    margin-top: 0.22rem;
+}
+
+.source-pill {
+    display: inline-block;
+    background: #FFFFFF;
+    border: 1px solid #D8E1EC;
+    border-radius: 6px;
+    padding: 0.3rem 0.65rem;
+    font-size: 0.76rem;
+    color: #334155;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+/* KPI cards */
+.kpi-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 0.95rem 1.05rem 0.9rem 1.05rem;
+    box-shadow: 0 1px 2px rgba(15, 28, 46, 0.04);
+    height: 100%;
+    border-top: 3px solid #2563EB;
+    transition: box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.kpi-card:hover {
+    box-shadow: 0 4px 12px rgba(15, 28, 46, 0.07);
+}
+
+.kpi-card.accent-purple {
+    border-top-color: #6D28D9;
+}
+
+.kpi-card.accent-navy {
+    border-top-color: #0F1C2E;
+}
+
+.kpi-card.accent-muted {
+    border-top-color: #94A3B8;
+}
+
+.kpi-card .kpi-label {
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748B;
+    margin-bottom: 0.35rem;
+}
+
+.kpi-card .kpi-value {
+    font-size: clamp(1.18rem, 1.55vw, 1.52rem);
+    font-weight: 700;
+    color: #0F1C2E;
+    line-height: 1.15;
+    font-variant-numeric: tabular-nums;
+    word-break: keep-all;
+}
+
+.kpi-card .kpi-note {
+    font-size: 0.74rem;
+    color: #64748B;
+    margin-top: 0.3rem;
+}
+
+/* Panel card container */
+.section-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 1rem 1.15rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 1px 2px rgba(15, 28, 46, 0.03);
+}
+
+.section-card-title {
+    font-size: 0.98rem;
+    font-weight: 600;
+    color: #0F1C2E;
+    margin-bottom: 0.25rem;
+}
+
+.section-card-sub {
+    font-size: 0.8rem;
+    color: #64748B;
+    margin-bottom: 0.6rem;
+}
+
+/* Callout banner for primary bottleneck / highlights */
+.callout-banner {
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-left: 4px solid #DC2626;
+    border-radius: 8px;
+    padding: 0.85rem 1.05rem;
+    margin-bottom: 1rem;
+}
+
+.callout-banner.info {
+    border-left-color: #2563EB;
+}
+
+.callout-banner .callout-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #B91C1C;
+    margin-bottom: 0.2rem;
+}
+
+.callout-banner.info .callout-label {
+    color: #1D4ED8;
+}
+
+.callout-banner .callout-text {
+    font-size: 0.92rem;
+    color: #1E293B;
+    line-height: 1.45;
+}
+
+/* Highlight mini-cards on Channel page */
+.highlight-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 9px;
+    padding: 0.82rem 0.95rem;
+    height: 100%;
+}
+
+.highlight-card .hl-tag {
+    font-size: 0.69rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #6D28D9;
+    margin-bottom: 0.25rem;
+}
+
+.highlight-card .hl-name {
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: #0F1C2E;
+}
+
+.highlight-card .hl-metric {
+    font-size: 0.79rem;
+    color: #475569;
+    margin-top: 0.18rem;
+}
+
+/* Recommendation cards */
+.rec-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-left: 4px solid #2563EB;
+    border-radius: 9px;
+    padding: 1rem 1.15rem;
+    margin-bottom: 0.85rem;
+    box-shadow: 0 1px 2px rgba(15, 28, 46, 0.03);
+}
+
+.rec-card.priority-high {
+    border-left-color: #DC2626;
+}
+
+.rec-card.priority-medium {
+    border-left-color: #D97706;
+}
+
+.rec-card.priority-low {
+    border-left-color: #2563EB;
+}
+
+.rec-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.55rem;
+}
+
+.rec-title {
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: #0F1C2E;
+}
+
+.rec-badge {
+    font-size: 0.69rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+.badge-high { background: #FEE2E2; color: #991B1B; }
+.badge-medium { background: #FEF3C7; color: #92400E; }
+.badge-low { background: #DBEAFE; color: #1E40AF; }
+
+.rec-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem 1.1rem;
+    font-size: 0.83rem;
+    color: #334155;
+    line-height: 1.42;
+}
+
+.rec-grid strong {
+    color: #0F1C2E;
+}
+
+.rec-metric-strip {
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 6px;
+    padding: 0.42rem 0.65rem;
+    font-size: 0.81rem;
+    color: #1E293B;
+    font-weight: 500;
+    margin-bottom: 0.55rem;
+}
+
+@media (max-width: 780px) {
+    .rec-grid {
+        grid-template-columns: 1fr;
+    }
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* DataFrames & subtle cleanup */
+div[data-testid="stDataFrame"] {
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #FFFFFF;
+}
+
+.muted-note {
+    font-size: 0.78rem;
+    color: #64748B;
+    margin-top: 0.3rem;
+}

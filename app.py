@@ -4,12 +4,107 @@ from __future__ import annotations
 
 import hashlib
 import html
+import importlib
+import sys
 from pathlib import Path
+
+# Anchor project root on sys.path so running `streamlit run path/to/app.py`
+# works reliably from any working directory.
+BASE_DIR = Path(__file__).resolve().parent
+if str(BASE_DIR) not in sys.path:
+    sys.path.insert(0, str(BASE_DIR))
+
+import streamlit as st
+
+st.set_page_config(
+    page_title="Marketing Funnel Analytics",
+    layout="wide",
+    initial_sidebar_state="expanded",
+)
+
+_MISSING_DEPS: list[str] = []
+for _pkg in ("pandas", "numpy", "plotly", "matplotlib", "openpyxl", "xlrd", "reportlab"):
+    try:
+        importlib.import_module(_pkg)
+    except ImportError:
+        _MISSING_DEPS.append(_pkg)
+
+if _MISSING_DEPS:
+    st.error(
+        "Missing required Python package(s): "
+        + ", ".join(_MISSING_DEPS)
+        + ". Install dependencies with `pip install -r requirements.txt` and restart the app."
+    )
+    st.stop()
 
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
-import streamlit as st
+
+
+# Reload local helper modules in dependency order if any file changed on disk
+# while Streamlit stayed running (prevents stale sys.modules ImportErrors).
+_LOCAL_MODULE_ORDER = (
+    "modules.column_mapping",
+    "modules.data_loader",
+    "modules.data_cleaning",
+    "modules.data_validation",
+    "modules.funnel_analysis",
+    "modules.channel_analysis",
+    "modules.trend_analysis",
+    "modules.recommendation_engine",
+    "modules.report_generator",
+)
+
+# Persist file mtimes across Streamlit reruns via a process-level dict attached to sys
+_MTIME_REGISTRY: dict[str, float] = getattr(sys, "_future_ds03_module_mtimes", {})
+if not hasattr(sys, "_future_ds03_module_mtimes"):
+    sys._future_ds03_module_mtimes = _MTIME_REGISTRY  # type: ignore[attr-defined]
+
+
+def _ensure_fresh_local_modules() -> bool:
+    """Reload changed local modules in strict dependency order; returns True if reloaded."""
+    changed = False
+    for mod_name in _LOCAL_MODULE_ORDER:
+        rel_path = BASE_DIR / (mod_name.replace(".", "/") + ".py")
+        if not rel_path.exists():
+            continue
+        mtime = rel_path.stat().st_mtime
+        prev_mtime = _MTIME_REGISTRY.get(mod_name)
+        if mod_name in sys.modules and prev_mtime is not None and mtime > prev_mtime:
+            changed = True
+            break
+
+    # Also detect a stale cached module loaded before this guard existed (e.g., missing new exports)
+    if not changed:
+        expected_symbols = {
+            "modules.channel_analysis": ("analyze_channels", "analyze_campaigns"),
+            "modules.trend_analysis": ("compute_trends", "compute_trends_by_channel"),
+            "modules.report_generator": ("generate_pdf_report", "generate_excel_report"),
+        }
+        for mod_name, symbols in expected_symbols.items():
+            mod = sys.modules.get(mod_name)
+            if mod is not None and any(not hasattr(mod, sym) for sym in symbols):
+                changed = True
+                break
+
+    if changed:
+        for mod_name in _LOCAL_MODULE_ORDER:
+            mod = sys.modules.get(mod_name)
+            if mod is not None:
+                importlib.reload(mod)
+        st.cache_data.clear()
+        # Reset dataclass instances that may reference pre-reload class definitions
+        st.session_state.pop("cleaning_options", None)
+
+    for mod_name in _LOCAL_MODULE_ORDER:
+        rel_path = BASE_DIR / (mod_name.replace(".", "/") + ".py")
+        if rel_path.exists():
+            _MTIME_REGISTRY[mod_name] = rel_path.stat().st_mtime
+    return changed
+
+
+_ensure_fresh_local_modules()
 
 from modules.channel_analysis import ChannelAnalysisResult, analyze_campaigns, analyze_channels
 from modules.column_mapping import (
@@ -33,7 +128,6 @@ from modules.report_generator import (
 from modules.trend_analysis import compute_trends, compute_trends_by_channel, summarize_period_change
 
 
-BASE_DIR = Path(__file__).resolve().parent
 CSS_PATH = BASE_DIR / "assets" / "styles.css"
 
 PAGES = [
@@ -67,13 +161,6 @@ CHANNEL_COLORS = [
     "#475569",
     "#D97706",
 ]
-
-
-st.set_page_config(
-    page_title="Marketing Funnel Analytics",
-    layout="wide",
-    initial_sidebar_state="expanded",
-)
 
 
 def _load_styles() -> None:
@@ -1491,4 +1578,14 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as exc:
+        if type(exc).__name__ in ("StopException", "RerunException", "ScriptControlException"):
+            raise
+        st.error(
+            f"An unexpected error occurred while running the dashboard: {exc}. "
+            "Check your uploaded dataset format or reset filters from the sidebar."
+        )
+        with st.expander("Technical details"):
+            st.exception(exc)

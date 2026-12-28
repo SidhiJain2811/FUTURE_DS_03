@@ -1,0 +1,5 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+norecursedirs = [".git", ".pytest_cache", "__pycache__", "reports", "assets", "data", "FUTURE_DS_03"]
+python_files = ["test_*.py"]
+addopts = "-ra"
